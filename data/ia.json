@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-29T20:35:24.736641+00:00",
+  "last_updated": "2026-11-30T08:30:07.536387+00:00",
   "items": [
     {
-      "titolo": "AI is creating a ‘future shock’ for businesses: 5 ways to adapt today",
-      "descrizione": "Rapid AI advancements are disrupting careers, businesses, and traditional technology planning. But all is not lost.",
-      "link": "https://www.zdnet.com/innovation/ai-future-shock-how-businesses-can-adapt/",
-      "fonte": "news – ZDNET",
-      "data": "2026-11-29T15:00:00+00:00",
+      "titolo": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "descrizione": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "fonte": "WIRED",
+      "data": "2026-11-30T07:00:00+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,11 +18,11 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Claude costruisce applicazioni per il computer: 5 idee da provare",
-      "descrizione": "Si chiede a Claude di creare un timer per le sessioni di lavoro concentrato e il chatbot realizza uno strumento perfettamente funzionante. È possibile personalizzare i colori, usare i pulsanti e persino ascoltare un suon",
-      "link": "https://www.punto-informatico.it/claude-costruisce-applicazioni-computer-5-idee-provare/",
-      "fonte": "Punto Informatico",
-      "data": "2026-11-27T16:30:58+00:00",
+      "titolo": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
+      "descrizione": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "fonte": "WIRED",
+      "data": "2026-11-30T07:00:00+00:00",
       "modello": "claude"
     }
   ]
