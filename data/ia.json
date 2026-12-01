@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-11-30T08:30:07.536387+00:00",
+  "last_updated": "2026-12-01T02:15:30.128371+00:00",
   "items": [
     {
-      "titolo": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "descrizione": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "fonte": "WIRED",
-      "data": "2026-11-30T07:00:00+00:00",
+      "titolo": "5 competenze gratuite per ottenere di più da ChatGPT e Claude",
+      "descrizione": "5 competenze gratuite per trasformare ChatGPT e Claude in strumenti che lavorano come si vuole senza rispiegare tutto da capo. The post 5 competenze gratuite per ottenere di più da ChatGPT e Claude appeared first on Punt",
+      "link": "https://www.punto-informatico.it/5-competenze-gratuite-ottenere-di-piu-chatgpt-claude/",
+      "fonte": "Punto Informatico",
+      "data": "2026-11-30T16:30:54+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "I gave Gemini access to my Wallet, and it immediately started saving me money",
-      "descrizione": "Gemini gave me a little tough love and told me what I needed to hear about my finances.",
-      "link": "https://www.zdnet.com/innovation/gemini-wallet-personal-intelligence/",
-      "fonte": "news – ZDNET",
-      "data": "2026-11-24T20:38:08+00:00",
+      "titolo": "Google Home per Android, in arrivo un nuovo restyling: tutti gli indizi",
+      "descrizione": "Novità soprattutto per la sezione Preferiti e per Gemini.",
+      "link": "https://www.hdblog.it/google/articoli/n678790/google-home-app-android-restyling-interfaccia/",
+      "fonte": "HDblog.it",
+      "data": "2026-11-30T15:15:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "‘Like Being Friends With Your Drug Dealer’: Inside AA for AI",
-      "descrizione": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a world increasingly built around the technology?",
-      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "titolo": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "descrizione": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
+      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
       "fonte": "WIRED",
-      "data": "2026-11-30T07:00:00+00:00",
+      "data": "2026-11-30T18:02:03+00:00",
       "modello": "claude"
     }
   ]
