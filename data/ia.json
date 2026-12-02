@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-01T02:15:30.128371+00:00",
+  "last_updated": "2026-12-02T02:42:19.693382+00:00",
   "items": [
     {
-      "titolo": "5 competenze gratuite per ottenere di più da ChatGPT e Claude",
-      "descrizione": "5 competenze gratuite per trasformare ChatGPT e Claude in strumenti che lavorano come si vuole senza rispiegare tutto da capo. The post 5 competenze gratuite per ottenere di più da ChatGPT e Claude appeared first on Punt",
-      "link": "https://www.punto-informatico.it/5-competenze-gratuite-ottenere-di-piu-chatgpt-claude/",
+      "titolo": "GPT 6.2 Astra risolve un mistero storico in 20 minuti",
+      "descrizione": "ChatGPT Astra ha identificato in 20 minuti l'autore di un taccuino di schizzi del 1808. Lo storico Mark Humphries racconta perché la cosa lo preoccupa. The post GPT 6.2 Astra risolve un mistero storico in 20 minuti appea",
+      "link": "https://www.punto-informatico.it/gpt-6-2-astra-risolve-mistero-storico-20-minuti/",
       "fonte": "Punto Informatico",
-      "data": "2026-11-30T16:30:54+00:00",
+      "data": "2026-12-01T15:28:37+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google Home per Android, in arrivo un nuovo restyling: tutti gli indizi",
-      "descrizione": "Novità soprattutto per la sezione Preferiti e per Gemini.",
-      "link": "https://www.hdblog.it/google/articoli/n678790/google-home-app-android-restyling-interfaccia/",
-      "fonte": "HDblog.it",
-      "data": "2026-11-30T15:15:00+00:00",
+      "titolo": "NUTELLA AI: Gemini non è mai stato così dolce",
+      "descrizione": "Google e Ferrero lanciano NUTELLA AI, un assistente basato su Gemini che suggerisce ricette, idee creative e decorazioni per le feste. The post NUTELLA AI: Gemini non è mai stato così dolce appeared first on Punto Inform",
+      "link": "https://www.punto-informatico.it/nutella-ai-gemini/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-01T14:57:21+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "descrizione": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption that’s widely used today.",
-      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "fonte": "WIRED",
-      "data": "2026-11-30T18:02:03+00:00",
+      "titolo": "Claude Code per tutti: 7 modi per usarlo senza saper programmare",
+      "descrizione": "Chi pensa che Claude Code serva solo a chi sa programmare si sta perdendo uno degli strumenti più pratici in circolazione. Ecco cosa si può fare. The post Claude Code per tutti: 7 modi per usarlo senza saper programmare",
+      "link": "https://www.punto-informatico.it/claude-code-per-tutti-7-modi-usarlo-senza-saper-programmare/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-01T16:30:38+00:00",
       "modello": "claude"
     }
   ]
