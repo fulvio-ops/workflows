@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-02T02:42:19.693382+00:00",
+  "last_updated": "2026-12-03T07:31:25.766718+00:00",
   "items": [
     {
-      "titolo": "GPT 6.2 Astra risolve un mistero storico in 20 minuti",
-      "descrizione": "ChatGPT Astra ha identificato in 20 minuti l'autore di un taccuino di schizzi del 1808. Lo storico Mark Humphries racconta perché la cosa lo preoccupa. The post GPT 6.2 Astra risolve un mistero storico in 20 minuti appea",
-      "link": "https://www.punto-informatico.it/gpt-6-2-astra-risolve-mistero-storico-20-minuti/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-01T15:28:37+00:00",
+      "titolo": "Fotocamera Pixel 11 arriva sui Pixel precedenti, aperta anche la beta",
+      "descrizione": "La Fotocamera Pixel 11 compare sul Pixel 9a con nuova icona e comandi di accesso rapido.",
+      "link": "https://www.hdblog.it/google/articoli/n679117/fotocamera-pixel-11-rollout-beta-pixel-9a/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-03T06:15:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "NUTELLA AI: Gemini non è mai stato così dolce",
-      "descrizione": "Google e Ferrero lanciano NUTELLA AI, un assistente basato su Gemini che suggerisce ricette, idee creative e decorazioni per le feste. The post NUTELLA AI: Gemini non è mai stato così dolce appeared first on Punto Inform",
-      "link": "https://www.punto-informatico.it/nutella-ai-gemini/",
+      "titolo": "Gemini 4 Live per gli scambi in tempo reale, anche su Android XR",
+      "descrizione": "Google aggiorna i suoi modelli AI per conversazioni e traduzioni in tempo reale: le novità introdotte da Gemini 4 Live e Live Translate. The post Gemini 4 Live per gli scambi in tempo reale, anche su Android XR appeared",
+      "link": "https://www.punto-informatico.it/gemini-4-live-scambi-tempo-reale-android-xr/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-01T14:57:21+00:00",
+      "data": "2026-12-03T07:09:56+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Claude Code per tutti: 7 modi per usarlo senza saper programmare",
-      "descrizione": "Chi pensa che Claude Code serva solo a chi sa programmare si sta perdendo uno degli strumenti più pratici in circolazione. Ecco cosa si può fare. The post Claude Code per tutti: 7 modi per usarlo senza saper programmare",
-      "link": "https://www.punto-informatico.it/claude-code-per-tutti-7-modi-usarlo-senza-saper-programmare/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-01T16:30:38+00:00",
+      "titolo": "Claude potrà girare nei data center delle aziende tramite AWS",
+      "descrizione": "AWS porterà Claude nei data center dei clienti e aggiungerà agenti gestiti su Bedrock.",
+      "link": "https://www.hdblog.it/amazon/articoli/n679122/anthropic-claude-aws-ai-factories-data-center/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-03T06:25:00+00:00",
       "modello": "claude"
     }
   ]
