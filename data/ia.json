@@ -1,28 +1,36 @@
 {
-  "last_updated": "2026-12-04T07:58:15.761670+00:00",
+  "last_updated": "2026-12-04T20:54:34.175630+00:00",
   "items": [
     {
-      "titolo": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
-      "descrizione": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
-      "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-03T17:46:26+00:00",
+      "titolo": "L’app che serve non esiste? Si può sviluppare con l’AI",
+      "descrizione": "L'AI permette di prendere un'applicazione, capire come funziona e aiutare a sviluppare una versione che funziona come si vuole davvero. The post L’app che serve non esiste? Si può sviluppare con l’AI appeared first on Pu",
+      "link": "https://www.punto-informatico.it/app-che-serve-non-esiste-si-puo-sviluppare-ai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-04T16:30:31+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google’s new ‘Favorites’ lets you control your Search, News, and Discover sources",
-      "descrizione": "Any website you tag as a favorite will appear across all Google AI search features as well as in Top Stories and your Discover feed.",
-      "link": "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-01T14:39:28+00:00",
+      "titolo": "ReLeak: furto di dati tramite Microsoft 365 Copilot",
+      "descrizione": "Tre vulnerabilità di Microsoft 365 Copilot (corrette) potevano essere sfruttare per eseguire istruzioni nascoste nelle email e rubare dati aziendali. The post ReLeak: furto di dati tramite Microsoft 365 Copilot appeared",
+      "link": "https://www.punto-informatico.it/releak-furto-dati-tramite-microsoft-365-copilot/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-04T17:02:25+00:00",
+      "modello": "copilot"
+    },
+    {
+      "titolo": "Gemini 4 Neon arriva in Google AI Mode, ma non per tutti",
+      "descrizione": "La AI Mode di Google integra ora il nuovo modello Gemini 4 Neon, ma per il momento è accessibile solo agli abbonati ai piani più costosi. The post Gemini 4 Neon arriva in Google AI Mode, ma non per tutti appeared first o",
+      "link": "https://www.punto-informatico.it/gemini-4-neon-google-ai-mode/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-04T13:35:51+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
-      "descrizione": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
-      "fonte": "WIRED",
-      "data": "2026-12-03T21:35:43+00:00",
+      "titolo": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
+      "descrizione": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-04T12:10:12+00:00",
       "modello": "claude"
     }
   ]
