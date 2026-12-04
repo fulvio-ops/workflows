@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-03T07:31:25.766718+00:00",
+  "last_updated": "2026-12-04T07:58:15.761670+00:00",
   "items": [
     {
-      "titolo": "Fotocamera Pixel 11 arriva sui Pixel precedenti, aperta anche la beta",
-      "descrizione": "La Fotocamera Pixel 11 compare sul Pixel 9a con nuova icona e comandi di accesso rapido.",
-      "link": "https://www.hdblog.it/google/articoli/n679117/fotocamera-pixel-11-rollout-beta-pixel-9a/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-03T06:15:00+00:00",
+      "titolo": "42% of LinkedIn posts are AI-generated, GPTZero tool shows – try it for yourself",
+      "descrizione": "The popular AI detection tool scanned Facebook, X, Reddit and YouTube, too. Here’s how to have GPTZero’s Chrome tool scan content as you scroll.",
+      "link": "https://www.zdnet.com/innovation/gptzero-detector-linkedin-posts-ai-generated/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-03T17:46:26+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Gemini 4 Live per gli scambi in tempo reale, anche su Android XR",
-      "descrizione": "Google aggiorna i suoi modelli AI per conversazioni e traduzioni in tempo reale: le novità introdotte da Gemini 4 Live e Live Translate. The post Gemini 4 Live per gli scambi in tempo reale, anche su Android XR appeared",
-      "link": "https://www.punto-informatico.it/gemini-4-live-scambi-tempo-reale-android-xr/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-03T07:09:56+00:00",
+      "titolo": "Google’s new ‘Favorites’ lets you control your Search, News, and Discover sources",
+      "descrizione": "Any website you tag as a favorite will appear across all Google AI search features as well as in Top Stories and your Discover feed.",
+      "link": "https://www.zdnet.com/innovation/google-ai-search-favorites-preferred-sources-discover/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-01T14:39:28+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Claude potrà girare nei data center delle aziende tramite AWS",
-      "descrizione": "AWS porterà Claude nei data center dei clienti e aggiungerà agenti gestiti su Bedrock.",
-      "link": "https://www.hdblog.it/amazon/articoli/n679122/anthropic-claude-aws-ai-factories-data-center/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-03T06:25:00+00:00",
+      "titolo": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "descrizione": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "fonte": "WIRED",
+      "data": "2026-12-03T21:35:43+00:00",
       "modello": "claude"
     }
   ]
