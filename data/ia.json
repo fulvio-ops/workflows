@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05T07:53:44.340492+00:00",
+  "last_updated": "2026-12-05T20:33:39.678344+00:00",
   "items": [
     {
       "titolo": "L’app che serve non esiste? Si può sviluppare con l’AI",
@@ -10,27 +10,27 @@
       "modello": "chatgpt"
     },
     {
-      "titolo": "ReLeak: furto di dati tramite Microsoft 365 Copilot",
-      "descrizione": "Tre vulnerabilità di Microsoft 365 Copilot (corrette) potevano essere sfruttare per eseguire istruzioni nascoste nelle email e rubare dati aziendali. The post ReLeak: furto di dati tramite Microsoft 365 Copilot appeared",
-      "link": "https://www.punto-informatico.it/releak-furto-dati-tramite-microsoft-365-copilot/",
+      "titolo": "Copilot Code disponibile in anteprima per gli abbonati",
+      "descrizione": "Copilot Code è disponibile in anteprima agli utenti iscritti al programma Insider di Windows 11 con abbonamento a Microsoft 365 Premium o Pro. The post Copilot Code disponibile in anteprima per gli abbonati appeared firs",
+      "link": "https://www.punto-informatico.it/copilot-code-disponibile-anteprima-abbonati/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-04T17:02:25+00:00",
+      "data": "2026-12-05T11:29:25+00:00",
       "modello": "copilot"
     },
     {
-      "titolo": "Gemini 4 Neon arriva in Google AI Mode, ma non per tutti",
-      "descrizione": "La AI Mode di Google integra ora il nuovo modello Gemini 4 Neon, ma per il momento è accessibile solo agli abbonati ai piani più costosi. The post Gemini 4 Neon arriva in Google AI Mode, ma non per tutti appeared first o",
-      "link": "https://www.punto-informatico.it/gemini-4-neon-google-ai-mode/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T13:35:51+00:00",
+      "titolo": "Gemini 4 Neon arriva nella modalità AI di Google Search",
+      "descrizione": "Gli abbonati Google AI Pro e Ultra possono ora selezionare Gemini 4 Neon nella Ricerca. Hydrogen resta il modello predefinito.",
+      "link": "https://www.hdblog.it/google/articoli/n679373/gemini-4-neon-modalita-ai-google-search-ricerca/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T10:25:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "32-year-old 1994 Jeep Cherokee transformed into an AI-controlled car with Claude-designed central computer",
-      "descrizione": "A YouTuber has added AI agents to his 1994 Jeep Cherokee, originally using it to pass an emissions test; it now can control the entire vehicle.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/1994-jeep-cherokee-hacked-with-claude-now-has-ai-controlled-electronics-chatgpt-or-any-ai-can-be-used-to-operate-wipers-and-lights-monitor-fuel-and-more",
+      "titolo": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+      "descrizione": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-04T12:10:12+00:00",
+      "data": "2026-12-05T12:42:33+00:00",
       "modello": "claude"
     }
   ]

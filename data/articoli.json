@@ -1,12 +1,159 @@
 {
-  "last_updated": "2026-12-05T07:53:39.795739+00:00",
+  "last_updated": "2026-12-05T20:33:33.950800+00:00",
   "items": [
+    {
+      "titolo": "Avviso ACN: passare subito alla crittografia post-quantistica",
+      "descrizione": "L'Agenzia per la Cybersicurezza Nazionale consiglia a pubbliche amministrazioni e aziende di accelerare il passaggio alla crittografia post-quantistica. The post Avviso ACN: passare subito alla crittografia post-quantist",
+      "link": "https://www.punto-informatico.it/avviso-acn-passare-subito-crittografia-post-quantistica/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-05T16:37:07+00:00"
+    },
+    {
+      "titolo": "Crittografia post-quantistica: novità per Chrome, Edge e Firefox",
+      "descrizione": "Google, Microsoft e Mozilla hanno illustrato i piani futuri relativi all'implementazione della crittografia post-quantistica in Chrome, Edge e Firefox. The post Crittografia post-quantistica: novità per Chrome, Edge e Fi",
+      "link": "https://www.punto-informatico.it/crittografia-post-quantistica-chrome-edge-firefox/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-05T13:55:03+00:00"
+    },
+    {
+      "titolo": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
+      "descrizione": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-05T12:42:33+00:00"
+    },
+    {
+      "titolo": "Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert",
+      "descrizione": "Il Caps Lock torna sui Googlebook. Big G permette di riassegnare Quick Insert. L'update porta anche un selettore di desktop e la GPU per Linux. The post Googlebook, torna il tasto Caps Lock e personalizzare Quick Insert",
+      "link": "https://www.punto-informatico.it/googlebook-torna-tasto-caps-lockpersonalizzare-quick-insert/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-05T12:09:18+00:00"
+    },
+    {
+      "titolo": "Micron exits mobile NAND storage business for smartphones after dropping its Crucial retail sales",
+      "descrizione": "Micron CEO admits that the company has largely exited mobile 3D NAND market and is now focused entirely on data center SSDs.",
+      "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-05T11:30:00+00:00"
+    },
+    {
+      "titolo": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
+      "descrizione": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
+      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
+      "fonte": "WIRED",
+      "data": "2026-12-05T11:30:00+00:00"
+    },
+    {
+      "titolo": "BYD, altro rinvio per la fabbrica in Ungheria: stavolta i tedeschi sono stati più veloci",
+      "descrizione": "Slitta ancora l’apertura della fabbrica ungherese di BYD. La produzione partirà nel 2027, mentre BMW costruisce già la nuova iX3 a Debrecen",
+      "link": "https://www.hdmotori.it/byd-rinvio-fabbrica-ungheria/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T11:00:27+00:00"
+    },
+    {
+      "titolo": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
+      "descrizione": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
+      "link": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-05T11:00:00+00:00"
+    },
+    {
+      "titolo": "Somebody Made a Better Desktop App for Spotify",
+      "descrizione": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
+      "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
+      "fonte": "WIRED",
+      "data": "2026-12-05T10:00:00+00:00"
+    },
+    {
+      "titolo": "Pompe di calore sotto zero: quanto consumano davvero? La nostra prova",
+      "descrizione": "A Farra d’Isonzo abbiamo seguito i consumi degli split per un mese. Quanto pesa il salotto e cosa cambia quando si anticipa il riscaldamento alle 16.",
+      "link": "https://www.hdblog.it/home/speciali/n679319/pompe-calore-sotto-zero-consumi-split-prova/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T09:55:00+00:00"
+    },
+    {
+      "titolo": "Xnulinux mostra il desktop di macOS su un computer Linux ARM64",
+      "descrizione": "Il progetto sperimentale fa girare il kernel XNU dentro Linux e mostra Finder e Dock su una macchina NVIDIA DGX Spark.",
+      "link": "https://www.hdblog.it/apple/articoli/n679374/xnulinux-macos-linux-arm64-kernel-ubuntu-nvidia-dgx-spark/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T09:15:00+00:00"
+    },
+    {
+      "titolo": "Hyundai Ioniq 5 Robotaxi: debutta su Uber a Las Vegas il servizio completamente autonomo",
+      "descrizione": "Motional avvia le corse senza conducente sulla piattaforma Uber con i robotaxi elettrici Hyundai",
+      "link": "https://www.hdmotori.it/hyundai-ioniq-5-robotaxi-uber-las-vegas/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T09:00:35+00:00"
+    },
+    {
+      "titolo": "Falsi rimborsi IRPEF, così ti svuotano la carta con un sito clone dell'Agenzia delle Entrate",
+      "descrizione": "Come difendersi dal raggiro che mette in pericolo i tuoi soldi",
+      "link": "https://www.hdblog.it/sicurezza/articoli/n678931/falsi-rimborsi-irpef-agenzia-entrate/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T08:55:00+00:00"
+    },
+    {
+      "titolo": "Batterie per droni che non temono il freddo: test in Ucraina molto promettenti",
+      "descrizione": "Un progetto ucraino esplora celle per droni che al freddo conservino più capacità e il recupero di materiali da batterie esauste.",
+      "link": "https://www.hdblog.it/droni/articoli/n679289/ucraina-batterie-droni-freddo-test-riciclo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T08:40:00+00:00"
+    },
+    {
+      "titolo": "iPhone, come prepararlo prima di venderlo o regalarlo: 7 cose da fare prima di inizializzarlo",
+      "descrizione": "L'inizializzazione dello smartphone è una delle ultime cose di cui ci si dovrebbe occupare.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679332/iphone-7-cose-da-fare-prima-venderlo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T08:20:00+00:00"
+    },
+    {
+      "titolo": "Halo 3 gira sulla prima Xbox a circa 15 fps con un porting amatoriale",
+      "descrizione": "Il progetto di Jack Tulli mostra Halo 3 in esecuzione sulla prima Xbox. Il crossplay con PC e Xbox 360 resta un obiettivo.",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679290/halo-3-xbox-originale-porting-15-fps-crossplay/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T08:15:00+00:00"
+    },
+    {
+      "titolo": "Cuffie wireless per un audio strepitoso: Sony WH-1000XM4C (-32%)",
+      "descrizione": "Le cuffie wireless Sony WH-1000XM4C offrono un suono potente e fedele all'originale con cancellazione del rumore e fino a 34 ore di autonomia. The post Cuffie wireless per un audio strepitoso: Sony WH-1000XM4C (-32%) app",
+      "link": "https://www.punto-informatico.it/cuffie-wireless-per-un-audio-strepitoso-sony-wh-1000xm4c-32/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-05T08:02:42+00:00"
+    },
+    {
+      "titolo": "Airbag Takata, il Tribunale di Torino accoglie la class action contro Stellantis e Groupe PSA",
+      "descrizione": "Riconosciuto ai proprietari delle Citroën C3 e DS3 coinvolte nel richiamo un risarcimento di 17,24 euro per ogni giorno di fermo del veicolo, oltre al rimborso delle spese sostenute per bollo e...",
+      "link": "https://www.hdmotori.it/airbag-takata-il-tribunale-di-torino-accoglie-la-class-action-contro-stellantis-e-groupe-psa/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T08:00:52+00:00"
+    },
+    {
+      "titolo": "Natale tech: da iPhone Air a Xiaomi 18 Pro, i 10 bestseller della settimana su HDshopping",
+      "descrizione": "I prodotti più venduti della settimana.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679285/hdshopping-top-10-settimana-dicembre-apple/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T07:55:00+00:00"
+    },
     {
       "titolo": "Tutto sotto controllo senza fastidio con Oura Ring 4, oggi in sconto al 47%",
       "descrizione": "Approfitta dello sconto su Amazon del 47% per avere l'utilissimo anello smart Oura Ring 4 e monitora sonno, frequenza cardiaca e stress. The post Tutto sotto controllo senza fastidio con Oura Ring 4, oggi in sconto al 47",
       "link": "https://www.punto-informatico.it/tutto-sotto-controllo-senza-fastidio-con-oura-ring-4-oggi-sconto-47/",
       "fonte": "Punto Informatico",
       "data": "2026-12-05T07:47:25+00:00"
+    },
+    {
+      "titolo": "Porsche Boxster, 30 anni di storia tra passato e futuro elettrico",
+      "descrizione": "Nel 1996 debuttava la prima generazione 986, una roadster che ha segnato una svolta nella storia della Casa di Stoccarda. Per celebrare l'anniversario, Porsche lancia una serie di quattro...",
+      "link": "https://www.hdmotori.it/porsche-boxster-30-anni-di-storia-tra-passato-e-futuro-elettrico/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T07:00:57+00:00"
+    },
+    {
+      "titolo": "Google, strana mossa nel periodo degli acquisti natalizi: rimossi gli annunci Shopping",
+      "descrizione": "Il provvedimento riguarda l'Italia",
+      "link": "https://www.hdblog.it/google/articoli/n679348/google-acquisti-natalizi-annunci-shopping/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-05T06:55:00+00:00"
     },
     {
       "titolo": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
@@ -21,153 +168,6 @@
       "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-04T20:44:46+00:00"
-    },
-    {
-      "titolo": "Cloud a vita con pCloud: fino a 1.600 euro di sconto con le offerte di dicembre",
-      "descrizione": "I piani per il cloud a vita di pCloud sono in sconto con la possibilità di risparmiare fino a 1.600 euro. Ecco tutte le promo attivabili oggi. The post Cloud a vita con pCloud: fino a 1.600 euro di sconto con le offerte",
-      "link": "https://www.punto-informatico.it/cloud-a-vita-con-pcloud-fino-a-1-600-euro-di-sconto-con-le-offerte-di-dicembre/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T18:50:44+00:00"
-    },
-    {
-      "titolo": "Ruba una ruota del rover VIPER e la mette in vendita",
-      "descrizione": "Un ex riservista della Air Force rischia fino a 10 anni di reclusione per aver rubato una ruota di VIPER e tentato di venderla su Facebook Marketplace. The post Ruba una ruota del rover VIPER e la mette in vendita appear",
-      "link": "https://www.punto-informatico.it/ruba-ruota-rover-viper-vendita-facebook-marketplace/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T18:05:12+00:00"
-    },
-    {
-      "titolo": "Audi Nuvolari, il design del futuro nasce da una matita italiana e fa già incetta di premi",
-      "descrizione": "Audi Nuvolari eletta Production Car of the Year ai Car Design News People Awards 2026. La sportiva porterà su strada il nuovo stile Audi nel 2027",
-      "link": "https://www.hdmotori.it/audi-nuvolari-premio-design/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T17:30:00+00:00"
-    },
-    {
-      "titolo": "Meta ragiona su un dispositivo stile smartphone e torna sugli smartwatch",
-      "descrizione": "Andrew Bosworth spiega perché Muse riapre il discorso sugli smartwatch e su un dispositivo con schermo più grande.",
-      "link": "https://www.hdblog.it/indossabili/articoli/n679287/meta-dispositivo-smartphone-smartwatch-muse-bosworth/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T17:15:00+00:00"
-    },
-    {
-      "titolo": "A che punto siamo con il Galaxy Z TriFold 2? Samsung si mette finalmente all'opera",
-      "descrizione": "Samsung inizia concretamente a lavorare sul Galaxy Z TriFold 2, ma il lancio nel 2027 resta incerto.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679346/samsung-galaxy-z-trifold-2-uscita/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T17:05:00+00:00"
-    },
-    {
-      "titolo": "Stellantis ed Enel abbassano il costo della ricarica: 47 centesimi al kWh anche in ultrafast",
-      "descrizione": "Stellantis ed Enel lanciano una tariffa da 0,47 euro al kWh con un abbonamento mensile di 4,99 euro, valido su oltre 78.000 punti di ricarica in Italia",
-      "link": "https://www.hdmotori.it/stellantis-enel-abbassano-costo-ricarica-47-centesimi-kwh/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T17:00:35+00:00"
-    },
-    {
-      "titolo": "Windows 11, la patch di novembre può rendere illeggibili file Autodesk",
-      "descrizione": "Desktop Connector può indicare il completamento anche con una copia locale illeggibile.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n679238/windows-11-kb5132061-autodesk-desktop-connector-file-revit/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T16:55:00+00:00"
-    },
-    {
-      "titolo": "Leica Q3 43 Monochrom, cosa cambia rispetto alla Q3 da 28 mm",
-      "descrizione": "La nuova full frame in bianco e nero ha un 43 mm f/2 fisso. Prezzo da 7.490 euro.",
-      "link": "https://www.hdblog.it/fotografia/articoli/n679234/leica-q3-43-monochrom-confronto-28-mm-prezzi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T16:40:00+00:00"
-    },
-    {
-      "titolo": "Polestar 4 SUV, torna il lunotto e aumenta lo spazio: fino a 630 km di autonomia",
-      "descrizione": "Polestar 4 SUV arriva con una carrozzeria ridisegnata, un bagagliaio da 1.665 litri e potenze fino a 544 CV. Nuova sede per il marchio a Milano",
-      "link": "https://www.hdmotori.it/nuova-polestar-4/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T16:30:09+00:00"
-    },
-    {
-      "titolo": "Un orologio fai da te con quattro tubi VFD e un chip del 1973",
-      "descrizione": "Joshua Coleman ha costruito un orologio con quattro tubi fluorescenti IV-6, un chip National Semiconductor del 1973 e una batteria ricaricabile via USB-C.",
-      "link": "https://www.hdblog.it/home/articoli/n679375/orologio-fai-da-te-tubi-vfd-iv6-chip-1973/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T16:10:00+00:00"
-    },
-    {
-      "titolo": "Opel STX Concept, l'abbiamo vista dal vivo: imponente, futuristica, visionaria",
-      "descrizione": "Alle Officine de Rolandi abbiamo osservato da vicino il concept che anticipa le future station wagon del marchio tedesco: design radicale, cerchi da 22 pollici e (per ora) niente interni",
-      "link": "https://www.hdmotori.it/opel-stx-concept-station-wagon-elettrica-dal-vivo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T16:00:36+00:00"
-    },
-    {
-      "titolo": "Jensen Huang’s Testimony Was an Embarrassment",
-      "descrizione": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
-      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
-      "fonte": "WIRED",
-      "data": "2026-12-04T16:00:00+00:00"
-    },
-    {
-      "titolo": "Telegram down in Italia, cosa è successo | Risolto",
-      "descrizione": "Downdetector rileva un picco di segnalazioni in Italia. Tra i problemi più segnalati c’è la messaggistica.",
-      "link": "https://www.hdblog.it/mobile/articoli/n679379/telegram-down-italia-4-dicembre-2026/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T15:58:00+00:00"
-    },
-    {
-      "titolo": "NordVPN torna in sconto (-78%): è la migliore VPN da scegliere oggi",
-      "descrizione": "La migliore VPN da attivare nel corso del mese di dicembre è NordVPN, ora in sconto con il piano da 28 mesi: ecco l'offerta da attivare oggi. The post NordVPN torna in sconto (-78%): è la migliore VPN da scegliere oggi a",
-      "link": "https://www.punto-informatico.it/nordvpn-torna-in-sconto-78-e-la-migliore-vpn-da-scegliere-oggi/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T15:50:23+00:00"
-    },
-    {
-      "titolo": "Android Auto, finalmente arriva YouTube: ecco come funziona",
-      "descrizione": "YouTube inizia ad arrivare su Android Auto, mantenendo la promessa fatta da Google durante lo scorso I/O. L'app permette di riprodurre video direttamente sul display dell'auto, ma soltanto quando il...",
-      "link": "https://www.hdblog.it/android/articoli/n679378/youtube-arriva-su-android-auto/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T15:50:00+00:00"
-    },
-    {
-      "titolo": "Tesla Assisted Driving: Salvini chiama, Musk risponde col cuoricino",
-      "descrizione": "Il test drive della tecnologia Tesla a opera del ministro Matteo Salvini, poi il post di apprezzamento condiviso dal numero uno Elon Musk. The post Tesla Assisted Driving: Salvini chiama, Musk risponde col cuoricino appe",
-      "link": "https://www.punto-informatico.it/tesla-assisted-driving-salvini-musk/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T15:49:35+00:00"
-    },
-    {
-      "titolo": "Email marketing senza consenso: sanzioni per quattro società",
-      "descrizione": "Il Garante della privacy ha inflitto a quattro società una sanzione totale di 120.000 euro per aver inviato email di marketing senza consenso. The post Email marketing senza consenso: sanzioni per quattro società appeare",
-      "link": "https://www.punto-informatico.it/email-marketing-senza-consenso-sanzioni-quattro-societa/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T15:42:39+00:00"
-    },
-    {
-      "titolo": "Home Assistant 2026.12 cambia i comandi per tapparelle, pulsanti e voce",
-      "descrizione": "Nuovo pannello per le tapparelle, più azioni per i pulsanti e una prova del motore vocale. Home Assistant Cloud diventa Link.",
-      "link": "https://www.hdblog.it/domotica/articoli/n679366/home-assistant-2026-12-tapparelle-pulsanti-voce-link/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T15:40:00+00:00"
-    },
-    {
-      "titolo": "Uncrustables Is the Nvidia of Snacks",
-      "descrizione": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
-      "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
-      "fonte": "WIRED",
-      "data": "2026-12-04T15:39:27+00:00"
-    },
-    {
-      "titolo": "Miele porta in Italia le nuove lavatrici W2 e asciugatrici T2 della linea Platinum",
-      "descrizione": "Caratteristiche e prezzi.",
-      "link": "https://www.hdblog.it/home/articoli/n679365/miele-nuove-lavatrici-asciugatrici-w2-t2-italia/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-04T15:35:00+00:00"
-    },
-    {
-      "titolo": "Pagamenti contactless con sovrapprezzo: indagine su ATM",
-      "descrizione": "L'autorità antitrust ha avviato un'istruttoria nei confronti di ATM in relazione ai sovrapprezzi applicati quando l'utente usa il pagamento contactless. The post Pagamenti contactless con sovrapprezzo: indagine su ATM ap",
-      "link": "https://www.punto-informatico.it/pagamenti-contactless-sovrapprezzo-indagine-atm/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-04T14:38:46+00:00"
     }
   ]
 }
