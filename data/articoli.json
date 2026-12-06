@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-05T20:33:33.950800+00:00",
+  "last_updated": "2026-12-06T07:40:02.321340+00:00",
   "items": [
+    {
+      "titolo": "Chrome mostrerà un avviso per alcuni certificati HTTPS da marzo 2027",
+      "descrizione": "Google prevede di revocare la fiducia nelle chiavi ECDSA P-256 usate dalle autorità di certificazione dal 15 marzo 2027.",
+      "link": "https://www.hdblog.it/google/articoli/n679372/chrome-avviso-certificati-https-ecdsa-p256-marzo-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T06:35:00+00:00"
+    },
     {
       "titolo": "Avviso ACN: passare subito alla crittografia post-quantistica",
       "descrizione": "L'Agenzia per la Cybersicurezza Nazionale consiglia a pubbliche amministrazioni e aziende di accelerare il passaggio alla crittografia post-quantistica. The post Avviso ACN: passare subito alla crittografia post-quantist",
@@ -161,13 +168,6 @@
       "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-04T21:00:00+00:00"
-    },
-    {
-      "titolo": "Kioxia CD9P-R 7.68TB SSD Review: Rock-steady Gen 5 performance for read-heavy servers",
-      "descrizione": "The Kioxia CD9P-R 7.68TB E3.S data center SSD beats its rated speeds and holds a steady write rate, though sequential writes cap near 7.2 GB/s.",
-      "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-04T20:44:46+00:00"
     }
   ]
 }
