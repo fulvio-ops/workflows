@@ -1,6 +1,132 @@
 {
-  "last_updated": "2026-12-06T07:40:02.321340+00:00",
+  "last_updated": "2026-12-06T20:35:45.013112+00:00",
   "items": [
+    {
+      "titolo": "Appunti, addio: l’intelligenza artificiale ascolta e riassume al posto vostro",
+      "descrizione": "Auricolari, spille e schede tascabili promettono di sostituire carta e registratore in riunioni e interviste. Ma il salto vero è nell’AI che sta dietro",
+      "link": "https://www.ilsole24ore.com/art/appunti-addio-l-intelligenza-artificiale-ascolta-e-riassume-posto-vostro-AJAtYs2B",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-06T19:39:28+00:00"
+    },
+    {
+      "titolo": "Disney Plus a dicembre 2026: tutta la serie Mamma, ho perso l’aereo e molto altro",
+      "descrizione": "Tutta la saga di Mamma, ho perso l'aereo e molto altro con Disney Plus: ecco le promo disponibili a dicembre 2026 per accedere alla piattaforma. The post Disney Plus a dicembre 2026: tutta la serie Mamma, ho perso l’aere",
+      "link": "https://www.punto-informatico.it/disney-plus-a-dicembre-2026-tutta-la-serie-mamma-ho-perso-laereo-e-molto-altro/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-06T19:20:42+00:00"
+    },
+    {
+      "titolo": "Google rilascia la prima beta di Android 18",
+      "descrizione": "Google ha rilasciato la prima beta di Android 18 per gli sviluppatori e annunciato che gli aggiornamenti OTA verranno distribuiti ogni due settimane. The post Google rilascia la prima beta di Android 18 appeared first on",
+      "link": "https://www.punto-informatico.it/google-rilascia-prima-beta-android-18/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-06T16:50:54+00:00"
+    },
+    {
+      "titolo": "At least 300 companies routed $108 million in Nvidia GPUs to Russia despite sanctions",
+      "descrizione": "Over 300 companies have sent Nvidia chips into Russia, although most of them have only exported the products once.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/at-least-300-companies-routed-usd108-million-in-nvidia-gpus-to-russia-despite-sanctions-chips-later-found-in-ai-drones-and-cruise-missiles-jetson-chips-discovered-in-wreckage",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-06T16:06:54+00:00"
+    },
+    {
+      "titolo": "Edifier Hecate G5 Max review: Battery for weeks",
+      "descrizione": "The Edifier Hecate G5 Max offers quality sound and a giant battery at a reasonable price.",
+      "link": "https://www.tomshardware.com/peripherals/gaming-headsets/edifier-hecate-g5-max-review",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-06T16:00:00+00:00"
+    },
+    {
+      "titolo": "Un asteroide campionato, una mini-stazione privata e, forse, una nuova arma: la Cina avanza nello spazio",
+      "descrizione": "Nel giro di quattro giorni, la Cina ha messo a segno due prime volte che, lette insieme, raccontano ritmo e direzione della sua progressione spaziale. Sabato 5 dicembre, quando a...",
+      "link": "https://www.ilsole24ore.com/art/un-asteroide-campionato-mini-stazione-privata-e-forse-nuova-arma-cina-avanza-spazio-AJ2fifdC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-06T15:18:15+00:00"
+    },
+    {
+      "titolo": "U.S. nuclear missile base orders seven DJI drones despite Pentagon ban",
+      "descrizione": "The USAF will use the DJI drones to familiarize its security forces with their RF signature and flight characteristics.",
+      "link": "https://www.tomshardware.com/tech-industry/drones/u-s-nuclear-missile-base-orders-seven-dji-drones-despite-pentagon-ban-procurement-officer-wanted-specific-chinese-brand-to-make-up-red-force-for-counter-uas-training",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-06T15:05:00+00:00"
+    },
+    {
+      "titolo": "Enthusiast showcases their lavish 100+ graphics card collection",
+      "descrizione": "Graphics card collector Ornstein6990 has an enviable collection of boards, and doesn’t shy away from showcasing all 100+ of them.",
+      "link": "https://www.tomshardware.com/pc-components/gpus/enthusiast-showcases-their-lavish-100-graphics-card-collection-shelves-of-gpus-span-every-era-with-3dfx-ati-amd-intel-and-nvidia-samples",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-06T12:44:33+00:00"
+    },
+    {
+      "titolo": "Windows is getting the open-source Nvidia GPU driver that unlocks huge performance gains and locked features in Linux",
+      "descrizione": "Open-source Nvidia GPU driver on Linux gets a Windows fork focused on desktop and gaming use.",
+      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/windows-is-getting-the-open-source-nvidia-gpu-driver-that-unlocks-huge-performance-gains-and-locked-features-in-linux-targets-desktop-and-gaming-use-while-unlocking-software-limitations",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-06T12:00:00+00:00"
+    },
+    {
+      "titolo": "Taiwan flag in a GTA 6 auto shop angers Chinese gamers",
+      "descrizione": "Chinese gamers, who officially do not have access to the GTA franchise because it's not licensed in China, are complaining about the presence of a Taiwanese flag in a minor auto shop in Vice City.",
+      "link": "https://www.tomshardware.com/video-games/console-gaming/taiwan-flag-in-a-gta-6-auto-shop-angers-chinese-gamers-state-media-outlet-global-times-criticizes-a-game-thats-illegal-to-purchase-or-play-in-china",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-06T11:00:00+00:00"
+    },
+    {
+      "titolo": "Blaise Metreweli (MI6): cyberattacchi AI molto probabili",
+      "descrizione": "Blaise Metreweli (capo dell'MI6) ha evidenziato i rischi derivanti dall'uso dell'AI, tra cui la possibile interruzione dei servizi con cyberattacchi. The post Blaise Metreweli (MI6): cyberattacchi AI molto probabili appe",
+      "link": "https://www.punto-informatico.it/blaise-metreweli-mi6-cyberattacchi-ai-molto-probabili/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-06T10:54:36+00:00"
+    },
+    {
+      "titolo": "Ho creato un'app con l'AI, ma pubblicarla è un'altra storia | Parte 4",
+      "descrizione": "Dallo sviluppo con l'AI ai test per il Play Store: Foldrive affronta la prova più difficile.",
+      "link": "https://www.hdblog.it/android/speciali/n679354/foldrive-ai-play-store-parte-4/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T09:55:00+00:00"
+    },
+    {
+      "titolo": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+      "descrizione": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia ap",
+      "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-06T09:40:22+00:00"
+    },
+    {
+      "titolo": "Prime Air, Amazon dichiara 6.000 consegne al giorno con i droni negli USA",
+      "descrizione": "Amazon ha comunicato il dato durante una visita al centro di Etna, in Ohio, dopo l’incidente del drone finito sul tetto di un garage.",
+      "link": "https://www.hdblog.it/droni/articoli/n679370/amazon-prime-air-seimila-consegne-droni-giorno-usa/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T09:20:00+00:00"
+    },
+    {
+      "titolo": "Hanno preso un autobus e lo hanno trasformato in un camper con piscina e palestra",
+      "descrizione": "Marta e Lindolfo viaggiano da cinque anni in Sud America a bordo di un autobus di 14 metri trasformato in una casa con ogni comfort",
+      "link": "https://www.hdmotori.it/autobus-trasformato-camper-lusso-piscina/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T09:00:02+00:00"
+    },
+    {
+      "titolo": "Targa clonata e oltre 15mila euro di multe dall’Ungheria: l’incubo di un automobilista di Corropoli",
+      "descrizione": "Più di 55 sanzioni per eccesso di velocità e mancato pagamento dei pedaggi autostradali, tutte relative a infrazioni commesse in Ungheria. L'automobilista sostiene di essere...",
+      "link": "https://www.hdmotori.it/targa-clonata-15mila-euro-multe-da-ungheria/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T08:00:38+00:00"
+    },
+    {
+      "titolo": "Superconduttori, Suprema raccoglie 25 milioni per produrli vicino Roma",
+      "descrizione": "Lo spin-off ENEA userà il finanziamento per avviare uno stabilimento per i nastri superconduttori e assumere personale in Italia.",
+      "link": "https://www.hdblog.it/green/articoli/n679371/suprema-enea-25-milioni-nastri-superconduttori-impianto-roma/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T07:35:00+00:00"
+    },
+    {
+      "titolo": "Se una gomma scoppia a 130 km/h, la risposta di Leapmotor arriva in mezzo secondo",
+      "descrizione": "Leapmotor ha sviluppato un sistema che interviene su freni e sterzo in caso di scoppio di uno pneumatico. Le prime dimostrazioni sulla B10",
+      "link": "https://www.hdmotori.it/leapmotor-foratura-gomma-autostrada/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-06T07:00:00+00:00"
+    },
     {
       "titolo": "Chrome mostrerà un avviso per alcuni certificati HTTPS da marzo 2027",
       "descrizione": "Google prevede di revocare la fiducia nelle chiavi ECDSA P-256 usate dalle autorità di certificazione dal 15 marzo 2027.",
@@ -42,132 +168,6 @@
       "link": "https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-05T11:30:00+00:00"
-    },
-    {
-      "titolo": "Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed",
-      "descrizione": "Three months after being taken off shelves, Dyson’s calamitous AI toothbrush returns. The culprit for the delay? A part that only cost cents—but potentially lost the company millions of dollars.",
-      "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
-      "fonte": "WIRED",
-      "data": "2026-12-05T11:30:00+00:00"
-    },
-    {
-      "titolo": "BYD, altro rinvio per la fabbrica in Ungheria: stavolta i tedeschi sono stati più veloci",
-      "descrizione": "Slitta ancora l’apertura della fabbrica ungherese di BYD. La produzione partirà nel 2027, mentre BMW costruisce già la nuova iX3 a Debrecen",
-      "link": "https://www.hdmotori.it/byd-rinvio-fabbrica-ungheria/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T11:00:27+00:00"
-    },
-    {
-      "titolo": "Russian overclocker pushes Ryzen CPU to 5.4 GHz on a PC inside an inflatable kiddie pool on a balcony in -8.5C weather",
-      "descrizione": "Russian overclocker ilyakuz33 pushed their Ryzen 5 5600 to 5.3 GHz by setting the machine inside a kiddie pool sitting on a balcony in -8.5C weather.",
-      "link": "https://www.tomshardware.com/pc-components/overclocking/russian-overclocker-pushes-ryzen-5-5600-to-5-4-ghz-on-a-pc-inside-an-inflatable-kiddie-pool-on-a-balcony-in-8-5c-weather-chip-reaches-number-four-slot-on-cinebench-r23-leaderboard-in-its-class",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-05T11:00:00+00:00"
-    },
-    {
-      "titolo": "Somebody Made a Better Desktop App for Spotify",
-      "descrizione": "If you’re tired of wrestling with Spotify’s bloated official app, take the free (and unofficial) Spotifast for a spin.",
-      "link": "https://www.wired.com/story/somebody-made-a-better-desktop-app-for-spotify/",
-      "fonte": "WIRED",
-      "data": "2026-12-05T10:00:00+00:00"
-    },
-    {
-      "titolo": "Pompe di calore sotto zero: quanto consumano davvero? La nostra prova",
-      "descrizione": "A Farra d’Isonzo abbiamo seguito i consumi degli split per un mese. Quanto pesa il salotto e cosa cambia quando si anticipa il riscaldamento alle 16.",
-      "link": "https://www.hdblog.it/home/speciali/n679319/pompe-calore-sotto-zero-consumi-split-prova/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T09:55:00+00:00"
-    },
-    {
-      "titolo": "Xnulinux mostra il desktop di macOS su un computer Linux ARM64",
-      "descrizione": "Il progetto sperimentale fa girare il kernel XNU dentro Linux e mostra Finder e Dock su una macchina NVIDIA DGX Spark.",
-      "link": "https://www.hdblog.it/apple/articoli/n679374/xnulinux-macos-linux-arm64-kernel-ubuntu-nvidia-dgx-spark/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T09:15:00+00:00"
-    },
-    {
-      "titolo": "Hyundai Ioniq 5 Robotaxi: debutta su Uber a Las Vegas il servizio completamente autonomo",
-      "descrizione": "Motional avvia le corse senza conducente sulla piattaforma Uber con i robotaxi elettrici Hyundai",
-      "link": "https://www.hdmotori.it/hyundai-ioniq-5-robotaxi-uber-las-vegas/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T09:00:35+00:00"
-    },
-    {
-      "titolo": "Falsi rimborsi IRPEF, così ti svuotano la carta con un sito clone dell'Agenzia delle Entrate",
-      "descrizione": "Come difendersi dal raggiro che mette in pericolo i tuoi soldi",
-      "link": "https://www.hdblog.it/sicurezza/articoli/n678931/falsi-rimborsi-irpef-agenzia-entrate/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T08:55:00+00:00"
-    },
-    {
-      "titolo": "Batterie per droni che non temono il freddo: test in Ucraina molto promettenti",
-      "descrizione": "Un progetto ucraino esplora celle per droni che al freddo conservino più capacità e il recupero di materiali da batterie esauste.",
-      "link": "https://www.hdblog.it/droni/articoli/n679289/ucraina-batterie-droni-freddo-test-riciclo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T08:40:00+00:00"
-    },
-    {
-      "titolo": "iPhone, come prepararlo prima di venderlo o regalarlo: 7 cose da fare prima di inizializzarlo",
-      "descrizione": "L'inizializzazione dello smartphone è una delle ultime cose di cui ci si dovrebbe occupare.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679332/iphone-7-cose-da-fare-prima-venderlo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T08:20:00+00:00"
-    },
-    {
-      "titolo": "Halo 3 gira sulla prima Xbox a circa 15 fps con un porting amatoriale",
-      "descrizione": "Il progetto di Jack Tulli mostra Halo 3 in esecuzione sulla prima Xbox. Il crossplay con PC e Xbox 360 resta un obiettivo.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n679290/halo-3-xbox-originale-porting-15-fps-crossplay/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T08:15:00+00:00"
-    },
-    {
-      "titolo": "Cuffie wireless per un audio strepitoso: Sony WH-1000XM4C (-32%)",
-      "descrizione": "Le cuffie wireless Sony WH-1000XM4C offrono un suono potente e fedele all'originale con cancellazione del rumore e fino a 34 ore di autonomia. The post Cuffie wireless per un audio strepitoso: Sony WH-1000XM4C (-32%) app",
-      "link": "https://www.punto-informatico.it/cuffie-wireless-per-un-audio-strepitoso-sony-wh-1000xm4c-32/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-05T08:02:42+00:00"
-    },
-    {
-      "titolo": "Airbag Takata, il Tribunale di Torino accoglie la class action contro Stellantis e Groupe PSA",
-      "descrizione": "Riconosciuto ai proprietari delle Citroën C3 e DS3 coinvolte nel richiamo un risarcimento di 17,24 euro per ogni giorno di fermo del veicolo, oltre al rimborso delle spese sostenute per bollo e...",
-      "link": "https://www.hdmotori.it/airbag-takata-il-tribunale-di-torino-accoglie-la-class-action-contro-stellantis-e-groupe-psa/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T08:00:52+00:00"
-    },
-    {
-      "titolo": "Natale tech: da iPhone Air a Xiaomi 18 Pro, i 10 bestseller della settimana su HDshopping",
-      "descrizione": "I prodotti più venduti della settimana.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679285/hdshopping-top-10-settimana-dicembre-apple/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T07:55:00+00:00"
-    },
-    {
-      "titolo": "Tutto sotto controllo senza fastidio con Oura Ring 4, oggi in sconto al 47%",
-      "descrizione": "Approfitta dello sconto su Amazon del 47% per avere l'utilissimo anello smart Oura Ring 4 e monitora sonno, frequenza cardiaca e stress. The post Tutto sotto controllo senza fastidio con Oura Ring 4, oggi in sconto al 47",
-      "link": "https://www.punto-informatico.it/tutto-sotto-controllo-senza-fastidio-con-oura-ring-4-oggi-sconto-47/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-05T07:47:25+00:00"
-    },
-    {
-      "titolo": "Porsche Boxster, 30 anni di storia tra passato e futuro elettrico",
-      "descrizione": "Nel 1996 debuttava la prima generazione 986, una roadster che ha segnato una svolta nella storia della Casa di Stoccarda. Per celebrare l'anniversario, Porsche lancia una serie di quattro...",
-      "link": "https://www.hdmotori.it/porsche-boxster-30-anni-di-storia-tra-passato-e-futuro-elettrico/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T07:00:57+00:00"
-    },
-    {
-      "titolo": "Google, strana mossa nel periodo degli acquisti natalizi: rimossi gli annunci Shopping",
-      "descrizione": "Il provvedimento riguarda l'Italia",
-      "link": "https://www.hdblog.it/google/articoli/n679348/google-acquisti-natalizi-annunci-shopping/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-05T06:55:00+00:00"
-    },
-    {
-      "titolo": "Japanese artist creates 600 million fake records with AI to poison the well of stolen data sold online",
-      "descrizione": "Sogen Handa said that they built the website as a form of social activism.",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-04T21:00:00+00:00"
     }
   ]
 }

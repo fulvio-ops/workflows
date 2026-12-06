@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06T07:40:04.389745+00:00",
+  "last_updated": "2026-12-06T20:35:49.398305+00:00",
   "items": [
     {
-      "titolo": "L’app che serve non esiste? Si può sviluppare con l’AI",
-      "descrizione": "L'AI permette di prendere un'applicazione, capire come funziona e aiutare a sviluppare una versione che funziona come si vuole davvero. The post L’app che serve non esiste? Si può sviluppare con l’AI appeared first on Pu",
-      "link": "https://www.punto-informatico.it/app-che-serve-non-esiste-si-puo-sviluppare-ai/",
+      "titolo": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+      "descrizione": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia ap",
+      "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-04T16:30:31+00:00",
+      "data": "2026-12-06T09:40:22+00:00",
       "modello": "chatgpt"
     },
     {
@@ -26,11 +26,11 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Car owner uses Claude AI to correctly diagnose car problem from 2-minute audio recording",
-      "descrizione": "The AI tool used audio spectrography and NVH analysis to determine what's wrong with the car.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/car-owner-uses-claude-to-diagnose-car-problem-from-2-minute-audio-recording-ai-identifies-odd-throbbing-sound-qualified-mechanic-confirms-claudes-spectrogram-analysis-diagnosis",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-05T12:42:33+00:00",
+      "titolo": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
+      "descrizione": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia ap",
+      "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-06T09:40:22+00:00",
       "modello": "claude"
     }
   ]
