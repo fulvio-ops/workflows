@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-06T20:35:49.398305+00:00",
+  "last_updated": "2026-12-07T08:21:00.740555+00:00",
   "items": [
     {
-      "titolo": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
-      "descrizione": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia ap",
-      "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-06T09:40:22+00:00",
+      "titolo": "OpenAI e Anthropic, nuove falle nella crittografia: l’NSA valuta limiti",
+      "descrizione": "Secondo Reuters, la NSA valuta permessi per i ricercatori e accesso anticipato ai risultati.",
+      "link": "https://www.hdblog.it/sicurezza/articoli/n679464/nsa-limiti-ricerca-crittografia-ai-reuters/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-07T06:35:00+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,19 +18,19 @@
       "modello": "copilot"
     },
     {
-      "titolo": "Gemini 4 Neon arriva nella modalità AI di Google Search",
-      "descrizione": "Gli abbonati Google AI Pro e Ultra possono ora selezionare Gemini 4 Neon nella Ricerca. Hydrogen resta il modello predefinito.",
-      "link": "https://www.hdblog.it/google/articoli/n679373/gemini-4-neon-modalita-ai-google-search-ricerca/",
+      "titolo": "Google Antigravity, reset delle quote Gemini e più funzioni nel cloud",
+      "descrizione": "Google Antigravity raggiunge 5 milioni di utenti settimanali e potenzia gli agenti remoti.",
+      "link": "https://www.hdblog.it/google/articoli/n679460/google-antigravity-reset-quote-gemini-agenti-remoti/",
       "fonte": "HDblog.it",
-      "data": "2026-12-05T10:25:00+00:00",
+      "data": "2026-12-07T06:05:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic e OpenAI confermano vulnerabilità nella crittografia",
-      "descrizione": "Anthropic e OpenAI hanno trovato vulnerabilità in alcuni algoritmi crittografici usati per proteggere Internet, ma non c'è un pericolo immediato. The post Anthropic e OpenAI confermano vulnerabilità nella crittografia ap",
-      "link": "https://www.punto-informatico.it/anthropic-openai-confermano-vulnerabilita-crittografia/",
+      "titolo": "Cluade down: aggiornamenti sui problemi del 7 dicembre",
+      "descrizione": "Problemi in corso per Claude, l'AI di Anthropic risulta down e mostra messaggi di errore: confermati malfunzionamenti con diversi modelli. The post Cluade down: aggiornamenti sui problemi del 7 dicembre appeared first on",
+      "link": "https://www.punto-informatico.it/cluade-down-07122026/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-06T09:40:22+00:00",
+      "data": "2026-12-07T07:52:47+00:00",
       "modello": "claude"
     }
   ]
