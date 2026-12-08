@@ -1,36 +1,28 @@
 {
-  "last_updated": "2026-12-07T08:21:00.740555+00:00",
+  "last_updated": "2026-12-08T02:06:45.062765+00:00",
   "items": [
     {
-      "titolo": "OpenAI e Anthropic, nuove falle nella crittografia: l’NSA valuta limiti",
-      "descrizione": "Secondo Reuters, la NSA valuta permessi per i ricercatori e accesso anticipato ai risultati.",
-      "link": "https://www.hdblog.it/sicurezza/articoli/n679464/nsa-limiti-ricerca-crittografia-ai-reuters/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T06:35:00+00:00",
+      "titolo": "La classifica dei social più invasi dai contenuti AI, LinkedIn in testa",
+      "descrizione": "Secondo GPTZero, il 42% dei post su LinkedIn è generato dall'AI, contro il 25% di Facebook e il 13% di X. Cosa dice lo studio. The post La classifica dei social più invasi dai contenuti AI, LinkedIn in testa appeared fir",
+      "link": "https://www.punto-informatico.it/la-classifica-dei-social-piu-invasi-dai-contenuti-ai-linkedin-in-testa/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-07T17:01:26+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Copilot Code disponibile in anteprima per gli abbonati",
-      "descrizione": "Copilot Code è disponibile in anteprima agli utenti iscritti al programma Insider di Windows 11 con abbonamento a Microsoft 365 Premium o Pro. The post Copilot Code disponibile in anteprima per gli abbonati appeared firs",
-      "link": "https://www.punto-informatico.it/copilot-code-disponibile-anteprima-abbonati/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-05T11:29:25+00:00",
-      "modello": "copilot"
-    },
-    {
-      "titolo": "Google Antigravity, reset delle quote Gemini e più funzioni nel cloud",
-      "descrizione": "Google Antigravity raggiunge 5 milioni di utenti settimanali e potenzia gli agenti remoti.",
-      "link": "https://www.hdblog.it/google/articoli/n679460/google-antigravity-reset-quote-gemini-agenti-remoti/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T06:05:00+00:00",
+      "titolo": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+      "descrizione": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+      "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+      "fonte": "WIRED",
+      "data": "2026-12-04T10:00:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Cluade down: aggiornamenti sui problemi del 7 dicembre",
-      "descrizione": "Problemi in corso per Claude, l'AI di Anthropic risulta down e mostra messaggi di errore: confermati malfunzionamenti con diversi modelli. The post Cluade down: aggiornamenti sui problemi del 7 dicembre appeared first on",
-      "link": "https://www.punto-informatico.it/cluade-down-07122026/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-07T07:52:47+00:00",
+      "titolo": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
+      "descrizione": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-07T12:25:00+00:00",
       "modello": "claude"
     }
   ]
