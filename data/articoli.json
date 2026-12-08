@@ -1,173 +1,173 @@
 {
-  "last_updated": "2026-12-08T02:06:41.831350+00:00",
+  "last_updated": "2026-12-08T18:35:15.204572+00:00",
   "items": [
     {
-      "titolo": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-      "descrizione": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
-      "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+      "titolo": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
+      "descrizione": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T17:00:07+00:00"
+    },
+    {
+      "titolo": "TeamViewer rilascia patch per grave vulnerabilità",
+      "descrizione": "TeamViewer ha rilasciato nuove versioni del software per correggere una grave vulnerabilità che permette di eseguire codice remoto sul dispositivo. The post TeamViewer rilascia patch per grave vulnerabilità appeared firs",
+      "link": "https://www.punto-informatico.it/teamviewer-rilascia-patch-grave-vulnerabilita/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-08T16:55:23+00:00"
+    },
+    {
+      "titolo": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
+      "descrizione": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
+      "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T16:00:00+00:00"
+    },
+    {
+      "titolo": "Nancy Grace Roman Space Telescope: ecco le prime immagini",
+      "descrizione": "La NASA ha pubblicato le prime sette immagini catturate dal Nancy Grace Roman Space Telescope con i due strumenti installati a bordo. The post Nancy Grace Roman Space Telescope: ecco le prime immagini appeared first on P",
+      "link": "https://www.punto-informatico.it/nancy-grace-roman-space-telescope-prime-immagini/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-08T15:58:45+00:00"
+    },
+    {
+      "titolo": "Violazione di copyright: The New York Times denuncia SpaceXSI",
+      "descrizione": "Il New York Times ha denunciato SpaceXSI per aver addestrato i modelli Grok con gli articoli pubblicati, senza permesso e senza pagare un compenso. The post Violazione di copyright: The New York Times denuncia SpaceXSI a",
+      "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-08T14:47:08+00:00"
+    },
+    {
+      "titolo": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
+      "descrizione": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T14:29:54+00:00"
+    },
+    {
+      "titolo": "NordVPN attacca la sentenza sul calcio pirata: ‘Non è una vittoria’",
+      "descrizione": "Dopo la sentenza sul blocco dei siti, NordVPN prende posizione: la misura non fermerà la pirateria e rischia di danneggiare la privacy. The post NordVPN attacca la sentenza sul calcio pirata: ‘Non è una vittoria’ appeare",
+      "link": "https://www.punto-informatico.it/nordvpn-attacca-sentenza-calcio-pirata/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-08T14:17:05+00:00"
+    },
+    {
+      "titolo": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
+      "descrizione": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T14:00:00+00:00"
+    },
+    {
+      "titolo": "Rotonium, la startup italiana del quantum computing a temperatura ambiente è alla prova del mercato",
+      "descrizione": "Un processore quantistico a fotoni che lavora senza impianti criogenici apre la strada a computer quantistici compatti da integrare nei sistemi industriali. La tecnologia, sviluppata a Padova, deve ora dimostrare affidab",
+      "link": "https://www.ilsole24ore.com/art/rotonium-startup-italiana-quantum-computing-temperatura-ambiente-e-prova-mercato-AJk1sGZC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-08T13:25:00+00:00"
+    },
+    {
+      "titolo": "Facebook owner Meta abandons use of NDAs for AI data center building",
+      "descrizione": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T13:10:00+00:00"
+    },
+    {
+      "titolo": "Marchionne voleva unire FCA e General Motors, ma un consiglio di Buffett cambiò tutto",
+      "descrizione": "John Elkann racconta perché lui e Sergio Marchionne rinunciarono alla fusione tra FCA e General Motors dopo averne discusso con Warren Buffett",
+      "link": "https://www.hdmotori.it/marchionne-voleva-unire-fca-general-motors-consiglio-buffet/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-08T13:00:20+00:00"
+    },
+    {
+      "titolo": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
+      "descrizione": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
+      "link": "https://www.wired.com/review/commodore-callback-8020/",
       "fonte": "WIRED",
-      "data": "2026-12-08T00:15:08+00:00"
+      "data": "2026-12-08T13:00:00+00:00"
     },
     {
-      "titolo": "Synology NAS unit gets hacked via an exploit whose fix was only one day old — owner forced to yank out network cables a few minutes after intrusion",
-      "descrizione": "Synology published a fix for the exploit just a day before one user's NAS was hacked and had a backdoor installed.",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/synology-nas-unit-gets-hacked-via-an-exploit-whose-fix-was-only-one-day-old-owner-forced-to-yank-out-network-cables-a-few-minutes-after-intrusion",
+      "titolo": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
+      "descrizione": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
+      "link": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-07T22:30:00+00:00"
+      "data": "2026-12-08T12:40:00+00:00"
     },
     {
-      "titolo": "Investor reportedly sues Nvidia over Jensen Huang’s reinstatement, claiming he lied to the board for a year",
-      "descrizione": "An investor has filed a complaint against Nvidia's board, claiming they acted under pressure from the Trump administration and Jensen Huang's own wishes.",
-      "link": "https://www.tomshardware.com/tech-industry/investor-reportedly-sues-nvidia-over-jensen-huangs-reinstatement-claiming-he-lied-to-the-board-for-a-year-the-board-acts-at-his-direction-the-complaint-alleges",
+      "titolo": "KDE Plasma 6.9 permetterà di riordinare le icone nell’area di sistema",
+      "descrizione": "KDE Plasma 6.9 permetterà di cambiare l’ordine delle icone nell’area di sistema. La funzione è entrata nel ramo di sviluppo del desktop.",
+      "link": "https://www.hdblog.it/linux/articoli/n679528/kde-plasma-6-9-riordinare-icone-area-sistema/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-08T12:35:00+00:00"
+    },
+    {
+      "titolo": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
+      "descrizione": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
+      "link": "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-07T22:00:00+00:00"
+      "data": "2026-12-08T12:10:00+00:00"
     },
     {
-      "titolo": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
-      "descrizione": "The DOJ kept the full details of its deal with TikTok under wraps—even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.",
-      "link": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+      "titolo": "Maserati Day: le indiscrezioni, i teaser del concept e le sinergie con la Cina",
+      "descrizione": "Il 10 dicembre a Modena arriva il concept: tra teaser, piani Stellantis su Levante e Quattroporte, ruolo di Cassino e voci sulle sinergie con JAC e Huawei",
+      "link": "https://www.hdmotori.it/nuovo-concept-maserati-teaser-piani-futuri-modena/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-08T12:00:37+00:00"
+    },
+    {
+      "titolo": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame",
+      "descrizione": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
+      "link": "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T11:40:00+00:00"
+    },
+    {
+      "titolo": "XPeng IRON, il robot umanoide potrebbe superare i 300.000 yuan",
+      "descrizione": "Il CEO di XPeng ha indicato 300.000 yuan come soglia che il robot umanoide IRON potrebbe superare. Il prezzo di listino deve ancora essere annunciato.",
+      "link": "https://www.hdblog.it/robotica/articoli/n679523/xpeng-iron-robot-umanoide-prezzo-300000-yuan/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-08T11:35:00+00:00"
+    },
+    {
+      "titolo": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+      "descrizione": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
+      "link": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
       "fonte": "WIRED",
-      "data": "2026-12-07T19:39:53+00:00"
+      "data": "2026-12-08T11:30:00+00:00"
     },
     {
-      "titolo": "Vivo S70 series nelle prime immagini ufficiali: c'è anche un accessorio particolare",
-      "descrizione": "Ecco di cosa si tratta.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679565/vivo-s70-flagship-edition-design-video-foto-leak/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T17:05:00+00:00"
-    },
-    {
-      "titolo": "La classifica dei social più invasi dai contenuti AI, LinkedIn in testa",
-      "descrizione": "Secondo GPTZero, il 42% dei post su LinkedIn è generato dall'AI, contro il 25% di Facebook e il 13% di X. Cosa dice lo studio. The post La classifica dei social più invasi dai contenuti AI, LinkedIn in testa appeared fir",
-      "link": "https://www.punto-informatico.it/la-classifica-dei-social-piu-invasi-dai-contenuti-ai-linkedin-in-testa/",
+      "titolo": "Social media: ban under 16 nel Regno Unito per 200 servizi?",
+      "descrizione": "Il governo britannico vuole introdurre il divieto per i minori di 16 anni a partire dal 26 maggio 2027 e potrebbe interessare fino a 200 servizi. The post Social media: ban under 16 nel Regno Unito per 200 servizi? appea",
+      "link": "https://www.punto-informatico.it/social-media-ban-under-16-regno-unito-200-servizi/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-07T17:01:26+00:00"
+      "data": "2026-12-08T11:07:11+00:00"
     },
     {
-      "titolo": "BMW iX, doveva rappresentare il futuro del marchio ma rischia l'addio dopo soli 5 anni",
-      "descrizione": "La BMW iX scompare dal configuratore tedesco dopo essere uscita dal mercato americano. Il nuovo SUV iX5 potrebbe averne decretato la fine",
-      "link": "https://www.hdmotori.it/bmw-ix-addio-dopo-5-anni/",
+      "titolo": "A 18 anni sceglie una Volvo con 450.000 km come prima auto: perché non se ne pente",
+      "descrizione": "450.000 chilometri sul contachilometri rappresentano un problema? No per chi ha scelto di viaggiare a bordo di una Volvo 940",
+      "link": "https://www.hdmotori.it/proprietario-18-anni-volvo-940/",
       "fonte": "HDblog.it",
-      "data": "2026-12-07T17:00:05+00:00"
+      "data": "2026-12-08T11:00:18+00:00"
     },
     {
-      "titolo": "Come creare un assistente personale con i Dots di ChatGPT",
-      "descrizione": "Con i Dots di ChatGPT è possibile delegare scadenze, acquisti, impegni familiari e attività ricorrenti a un assistente AI. Ecco come configurarlo. The post Come creare un assistente personale con i Dots di ChatGPT appear",
-      "link": "https://www.punto-informatico.it/come-creare-assistente-personale-dots-chatgpt/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-07T16:30:33+00:00"
-    },
-    {
-      "titolo": "Skoda Kodiaq compie 10 anni e si regala la plug-in più potente della sua storia: 272 CV",
-      "descrizione": "Skoda Kodiaq celebra dieci anni di carriera con la RS plug-in da 272 CV e la Laurin &amp; Klement. Motori, dotazioni e prezzi del listino italiano",
-      "link": "https://www.hdmotori.it/skoda-kodiaq-rs-10-anni/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T16:30:23+00:00"
-    },
-    {
-      "titolo": "Apple studia il micelio per le custodie iPhone al posto del TechWoven",
-      "descrizione": "Apple starebbe sperimentando per le custodie iPhone un materiale che ricorda la pelle.",
-      "link": "https://www.hdblog.it/apple/articoli/n679462/apple-custodie-iphone-micelio-techwoven/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T16:25:00+00:00"
-    },
-    {
-      "titolo": "Quanto costeranno i Galaxy S27? Ci sarà una netta separazione dei prezzi",
-      "descrizione": "Samsung Galaxy S27 Pro e Ultra subiranno un aumento di prezzo, nessun cambiamento invece per i modelli base.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679548/samsung-galaxy-s27-serie-prezzo-uscita/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T16:10:00+00:00"
-    },
-    {
-      "titolo": "Muse disponibile in Italia anche su WhatsApp e web",
-      "descrizione": "A partire da oggi, l'agente Muse di Meta è disponibile in Italia e altri paesi europei tramite app Android e iOS, interfaccia web e WhatsApp. The post Muse disponibile in Italia anche su WhatsApp e web appeared first on",
-      "link": "https://www.punto-informatico.it/muse-disponibile-italia-whatsapp-web/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-07T16:08:39+00:00"
-    },
-    {
-      "titolo": "Rally, gli lanciano la neve e finisce fuori strada: interviene la gendarmeria",
-      "descrizione": "Incredibile quando avvenuto all’equipaggio Toyota, rimasto illeso, a seguito di una uscita fuori strada al Col du Noyer",
-      "link": "https://www.hdmotori.it/rally-lancio-neve-gendarmeria/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T16:00:26+00:00"
-    },
-    {
-      "titolo": "GTA 6 su PC: il port non ufficiale tocca 50 fps in 4K su RTX 5090",
-      "descrizione": "Il port non ufficiale CNF di GTA 6 avrebbe toccato 50 fps in 4K con ray tracing su RTX 5090. La prova mostra ancora scatti e crash.",
-      "link": "https://www.hdblog.it/games/articoli/n679563/gta-6-pc-port-cnf-50-fps-4k-ray-tracing-rtx-5090/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T15:50:00+00:00"
-    },
-    {
-      "titolo": "Google Foto lancia Recap 2026 con le immagini più belle dell’anno",
-      "descrizione": "Il Recap 2026 di Google Foto è in distribuzione su Android e iOS: ripercorri il tuo anno con un contenuto personalizzato e da condividere. The post Google Foto lancia Recap 2026 con le immagini più belle dell’anno appear",
-      "link": "https://www.punto-informatico.it/google-foto-recap-2026/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-07T15:49:44+00:00"
-    },
-    {
-      "titolo": "Tidal fa pulizia: dal 9 dicembre via tutta la musica interamente generata dall'AI",
-      "descrizione": "Il ban riguarderà nuovi e vecchi brani.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n679568/tidal-stop-musica-ai-rimossi-27-milioni-brani/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T15:35:00+00:00"
-    },
-    {
-      "titolo": "Il cambio manuale sta sparendo dalle auto nuove, ma i giovani non vogliono rinunciarvi",
-      "descrizione": "Mentre i listini del nuovo tagliano la frizione, oltre la metà degli under 35 punta ancora al cambio manuale: sull'usato il divario di prezzo resta decisivo.",
-      "link": "https://www.hdmotori.it/cambio-manuale-vs-automatico-giovani-usato-patente/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T15:30:14+00:00"
-    },
-    {
-      "titolo": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rivals on Nvidia’s GB300 in tokens per chip",
-      "descrizione": "MiniMax says its M4 model on Huawei’s Ascend 950DT matches rival models on Nvidia’s GB300 at 1,589 tokens per second per chip.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/huaweis-ascend-950dt-reportedly-matches-nvidia-gb300-decode-speeds-on-minimax-m4-new-chinese-ai-model-offloads-kv-cache-to-ssds-to-overcome-hbm-limits",
+      "titolo": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
+      "descrizione": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
+      "link": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-07T15:00:00+00:00"
+      "data": "2026-12-08T10:50:00+00:00"
     },
     {
-      "titolo": "Tesla-SpaceX: nessun accordo, addio alla fusione",
-      "descrizione": "Al termine dei negoziati non è stato raggiunto un accordo sulla fusione (come voleva Musk), quindi Tesla e SpaceX rimarranno due aziende separate. The post Tesla-SpaceX: nessun accordo, addio alla fusione appeared first",
-      "link": "https://www.punto-informatico.it/tesla-spacex-nessun-accordo-addio-fusione/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-07T14:46:13+00:00"
-    },
-    {
-      "titolo": "Ho cambiato iPhone ogni due anni: da 14 Pro a 18 Pro, ne è valsa la pena? | VIDEO",
-      "descrizione": "Ho cambiato iPhone ogni due anni passando dal 14 Pro al 16 Pro ed ora al 18 Pro. Cosa cambia davvero? Ha senso farlo?",
-      "link": "https://www.hdblog.it/smartphone/speciali/n679273/cambiare-iphone-ogni-due-anni-ha-senso/",
+      "titolo": "Chrome cambia il menu dei tre puntini nella versione desktop",
+      "descrizione": "Il menu di Chrome per PC introduce scorciatoie più visibili per schede e finestre e raggruppa le voci in sezioni.",
+      "link": "https://www.hdblog.it/google/articoli/n679525/chrome-desktop-nuovo-menu-tre-puntini-stabile/",
       "fonte": "HDblog.it",
-      "data": "2026-12-07T14:31:00+00:00"
+      "data": "2026-12-08T10:35:00+00:00"
     },
     {
-      "titolo": "La Ferrari F40 rivive in una supercar da 1.100 CV, ma questa volta nasce a Dubai",
-      "descrizione": "Il progetto Venuum V4X sta prendendo forma e gli appassionati faranno i salti di gioia. Il mix retro-futuristico creato sulle migliori Ferrari sta per arrivare",
-      "link": "https://www.hdmotori.it/supercar-ferrari-f40-base-sf90-venuum-v4x/",
+      "titolo": "F1, una stagione salvata da re Antonelli: Ferrari con il freno a mano",
+      "descrizione": "Gli italiani hanno riavuto un campione del mondo dopo 73 anni, ma sono tanti gli interrogativi sul futuro della Formula 1.",
+      "link": "https://www.hdmotori.it/f1-re-antonelli-ferrari-pronostici-stagione/",
       "fonte": "HDblog.it",
-      "data": "2026-12-07T14:30:42+00:00"
-    },
-    {
-      "titolo": "Corsair pulls liquid cooler from retail after costly damaging leaks highlighted on social media",
-      "descrizione": "Corsair has withdrawn its recently released Nautilus II AIO CPU cooling units from distribution after users reported leaks.",
-      "link": "https://www.tomshardware.com/pc-components/liquid-cooling/corsair-pulls-liquid-cooler-from-retail-after-costly-damaging-leaks-highlighted-on-social-media-drips-from-nautilus-ii-aio-estimated-to-have-ruined-usd2-000-of-components-in-one-users-system",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-07T14:22:42+00:00"
-    },
-    {
-      "titolo": "Motorola Razr Flex 27: l'ultimo leak ci mostra tante immagini del nuovo pieghevole wide",
-      "descrizione": "Vi piace il \"Duo\" di Motorola?",
-      "link": "https://www.hdblog.it/smartphone/articoli/n679557/motorola-razr-flex-27-pieghevole-immagini-ces-2027/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T14:20:00+00:00"
-    },
-    {
-      "titolo": "HDshopping speciale Natale: 10 idee regalo sotto i 200 euro",
-      "descrizione": "Cosa mettere sotto l'albero di Natale.",
-      "link": "https://www.hdblog.it/smartphone/speciali/n679510/hdshopping-speciale-natale-regalo-sotto-200-euro/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-07T14:15:00+00:00"
+      "data": "2026-12-08T10:30:46+00:00"
     }
   ]
 }

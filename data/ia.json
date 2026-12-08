@@ -1,29 +1,29 @@
 {
-  "last_updated": "2026-12-08T02:06:45.062765+00:00",
+  "last_updated": "2026-12-08T18:35:19.729678+00:00",
   "items": [
     {
-      "titolo": "La classifica dei social più invasi dai contenuti AI, LinkedIn in testa",
-      "descrizione": "Secondo GPTZero, il 42% dei post su LinkedIn è generato dall'AI, contro il 25% di Facebook e il 13% di X. Cosa dice lo studio. The post La classifica dei social più invasi dai contenuti AI, LinkedIn in testa appeared fir",
-      "link": "https://www.punto-informatico.it/la-classifica-dei-social-piu-invasi-dai-contenuti-ai-linkedin-in-testa/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-07T17:01:26+00:00",
+      "titolo": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
+      "descrizione": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
+      "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T16:00:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
-      "descrizione": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
-      "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
-      "fonte": "WIRED",
-      "data": "2026-12-04T10:00:00+00:00",
-      "modello": "gemini"
+      "titolo": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
+      "descrizione": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
+      "link": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-08T10:25:00+00:00",
+      "modello": "claude"
     },
     {
-      "titolo": "Dev let Claude fly a $100 sensorless drone with no floor plan to find a hidden picture",
-      "descrizione": "Developer Oleksandr Gorpynich had Anthropic’s Claude fly a Ryze Tello drone through a doorway to find a picture on a wall.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/dev-let-claude-fly-a-usd100-sensorless-drone-with-no-floor-plan-to-find-a-hidden-picture-5-6-second-ai-thinking-time-slows-each-step-to-9-seconds",
+      "titolo": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
+      "descrizione": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-07T12:25:00+00:00",
-      "modello": "claude"
+      "data": "2026-12-08T13:30:00+00:00",
+      "modello": "altri"
     }
   ]
 }
