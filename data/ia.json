@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-08T18:35:19.729678+00:00",
+  "last_updated": "2026-12-09T11:31:20.021187+00:00",
   "items": [
     {
-      "titolo": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
-      "descrizione": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
-      "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T16:00:00+00:00",
+      "titolo": "OpenAI, Microsoft, NVIDIA e Notion lavorano su agenti AI interoperabili",
+      "descrizione": "Una lettera congiunta propone formati comuni per documenti e istruzioni degli agenti AI.",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679601/openai-microsoft-nvidia-notion-agenti-ai-interoperabili/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T10:20:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Engineer makes his dumb TV 'smart enough' in 10 hours using a microcontroller and Claude",
-      "descrizione": "Modder makes an IR receiver to control his PC connected to a dumb TV using a universal IR remote, making the TV \"smart enough.\"",
-      "link": "https://www.tomshardware.com/maker-stem/engineer-makes-his-dumb-tv-smart-enough-in-10-hours-using-a-microcontroller-and-claude-universal-remote-now-launches-steam-big-picture-and-retro-emulators-on-his-pc",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T10:25:00+00:00",
+      "titolo": "Claude non potrà più aiutare a violare la crittografia: cosa cambia",
+      "descrizione": "Claude potrà ancora aiutare ad aggiungere la crittografia a un'app o a trovare bug nel codice, ma non a ideare attacchi agli algoritmi. The post Claude non potrà più aiutare a violare la crittografia: cosa cambia appeare",
+      "link": "https://www.punto-informatico.it/claude-non-potra-piu-aiutare-violare-crittografia-cosa-cambia/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T10:07:15+00:00",
       "modello": "claude"
     },
     {

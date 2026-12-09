@@ -1,173 +1,173 @@
 {
-  "last_updated": "2026-12-08T18:35:15.204572+00:00",
+  "last_updated": "2026-12-09T11:31:16.851695+00:00",
   "items": [
     {
-      "titolo": "Nvidia CEO Jensen Huang's open-weight AI push, not a sex scandal, sparked takedown effort, open-source pioneer claims",
-      "descrizione": "Open source software legend ESR reckons that the very public takedown of Jensen Huang 'wasn't about national security or chips smuggling at all.'",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-ceo-jensen-huangs-open-weight-ai-push-not-a-sex-scandal-sparked-takedown-effort-open-source-pioneer-claims-eric-raymond-says-local-ai-is-openai-and-anthropics-worst-nightmare",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T17:00:07+00:00"
-    },
-    {
-      "titolo": "TeamViewer rilascia patch per grave vulnerabilità",
-      "descrizione": "TeamViewer ha rilasciato nuove versioni del software per correggere una grave vulnerabilità che permette di eseguire codice remoto sul dispositivo. The post TeamViewer rilascia patch per grave vulnerabilità appeared firs",
-      "link": "https://www.punto-informatico.it/teamviewer-rilascia-patch-grave-vulnerabilita/",
+      "titolo": "Accordo NASA-ASI per lo sviluppo di un modulo abitativo lunare",
+      "descrizione": "L'accordo firmato ieri a Washington tra NASA e ASI prevede la realizzazione di un modulo abitativo lunare da parte di Thales Alenia Space a Torino. The post Accordo NASA-ASI per lo sviluppo di un modulo abitativo lunare",
+      "link": "https://www.punto-informatico.it/accordo-nasa-asi-sviluppo-modulo-abitativo-lunare/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-08T16:55:23+00:00"
+      "data": "2026-12-09T10:58:32+00:00"
     },
     {
-      "titolo": "Cohesity’s new 430TB QLC flash appliance wants to supplant HDDs in the data center with a rapid all-flash array",
-      "descrizione": "Cohesity’s CX10K pairs 14 QLC SSDs, primarily Micron’s 6600 ION, with two TLC drives for about 430TB of QLC per 1U node.",
-      "link": "https://www.tomshardware.com/pc-components/ssds/cohesitys-new-430tb-qlc-flash-appliance-wants-to-supplant-hdds-in-the-data-center-with-a-rapid-all-flash-array-company-claims-new-cx10k-unit-can-restore-vms-five-times-faster-than-previous-generation-device",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T16:00:00+00:00"
-    },
-    {
-      "titolo": "Nancy Grace Roman Space Telescope: ecco le prime immagini",
-      "descrizione": "La NASA ha pubblicato le prime sette immagini catturate dal Nancy Grace Roman Space Telescope con i due strumenti installati a bordo. The post Nancy Grace Roman Space Telescope: ecco le prime immagini appeared first on P",
-      "link": "https://www.punto-informatico.it/nancy-grace-roman-space-telescope-prime-immagini/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-08T15:58:45+00:00"
-    },
-    {
-      "titolo": "Violazione di copyright: The New York Times denuncia SpaceXSI",
-      "descrizione": "Il New York Times ha denunciato SpaceXSI per aver addestrato i modelli Grok con gli articoli pubblicati, senza permesso e senza pagare un compenso. The post Violazione di copyright: The New York Times denuncia SpaceXSI a",
-      "link": "https://www.punto-informatico.it/violazione-copyright-the-new-york-times-denuncia-spacexsi/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-08T14:47:08+00:00"
-    },
-    {
-      "titolo": "US data center capacity set to nearly double by 2028 despite bans and moratoriums",
-      "descrizione": "The Dodge Momentum Index shows a nearly 26% increase year-on-year on non-residential building construction, with the growth mostly attributed to data center projects.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/us-data-center-capacity-set-to-nearly-double-by-2028-despite-bans-and-moratoriums-projected-capacity-close-to-triple-if-sites-facing-delay-risks-included",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T14:29:54+00:00"
-    },
-    {
-      "titolo": "NordVPN attacca la sentenza sul calcio pirata: ‘Non è una vittoria’",
-      "descrizione": "Dopo la sentenza sul blocco dei siti, NordVPN prende posizione: la misura non fermerà la pirateria e rischia di danneggiare la privacy. The post NordVPN attacca la sentenza sul calcio pirata: ‘Non è una vittoria’ appeare",
-      "link": "https://www.punto-informatico.it/nordvpn-attacca-sentenza-calcio-pirata/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-08T14:17:05+00:00"
-    },
-    {
-      "titolo": "Chinese smugglers turn to Europe as Nvidia ends shipments to Southeast Asia",
-      "descrizione": "The move to require data centers in Singapore, Thailand, Malaysia, and Indonesia to acquire export licenses before they could receive Nvidia chips has thrown a wrench in this smuggling pipeline.",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-smugglers-turn-to-europe-as-nvidia-ends-shipments-to-southeast-asia-ai-gpu-shortage-in-china-threatening-to-slow-ai-development",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T14:00:00+00:00"
-    },
-    {
-      "titolo": "Rotonium, la startup italiana del quantum computing a temperatura ambiente è alla prova del mercato",
-      "descrizione": "Un processore quantistico a fotoni che lavora senza impianti criogenici apre la strada a computer quantistici compatti da integrare nei sistemi industriali. La tecnologia, sviluppata a Padova, deve ora dimostrare affidab",
-      "link": "https://www.ilsole24ore.com/art/rotonium-startup-italiana-quantum-computing-temperatura-ambiente-e-prova-mercato-AJk1sGZC",
+      "titolo": "Google, Sinner e il «six seven»: le ricerche degli italiani raccontano il 2026",
+      "descrizione": "Dallo sport alla geopolitica, dal referendum alle ricette di casa: le classifiche di Year in Search restituiscono l’anno attraverso le domande che hanno guadagnato più attenzione.",
+      "link": "https://www.ilsole24ore.com/art/google-sinner-e-six-seven-ricerche-italiani-raccontano-2026-AJFGWagC",
       "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-08T13:25:00+00:00"
+      "data": "2026-12-09T10:40:13+00:00"
     },
     {
-      "titolo": "Facebook owner Meta abandons use of NDAs for AI data center building",
-      "descrizione": "This move should allow local officials to freely share information about proposed Meta data centers to their constituents.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/facebook-owner-meta-abandons-use-of-ndas-for-ai-data-center-building-tech-giant-joins-amazon-microsoft-as-secretive-projects-face-backlash-from-communities",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T13:10:00+00:00"
-    },
-    {
-      "titolo": "Marchionne voleva unire FCA e General Motors, ma un consiglio di Buffett cambiò tutto",
-      "descrizione": "John Elkann racconta perché lui e Sergio Marchionne rinunciarono alla fusione tra FCA e General Motors dopo averne discusso con Warren Buffett",
-      "link": "https://www.hdmotori.it/marchionne-voleva-unire-fca-general-motors-consiglio-buffet/",
+      "titolo": "Renault ha lasciato la Russia nel 2022, ma nel nuovo SUV di Lada c'è ancora una sua traccia",
+      "descrizione": "La Lada Azimut arriva nelle concessionarie russe a un anno dalla presentazione. Alcuni comandi nell'abitacolo ricordano quelli delle Renault",
+      "link": "https://www.hdmotori.it/lada-azimut-dettaglio-renault/",
       "fonte": "HDblog.it",
-      "data": "2026-12-08T13:00:20+00:00"
+      "data": "2026-12-09T10:30:12+00:00"
     },
     {
-      "titolo": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
-      "descrizione": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
-      "link": "https://www.wired.com/review/commodore-callback-8020/",
-      "fonte": "WIRED",
-      "data": "2026-12-08T13:00:00+00:00"
-    },
-    {
-      "titolo": "Linus Torvalds fixes years of unreliable Wi-Fi on his personal Dell XPS 13 with one-line patch",
-      "descrizione": "Linus Torvalds has fixed an annoying Wi-Fi bug that he has been affecting the connection stability of his Dell XPS 13 laptop for years.",
-      "link": "https://www.tomshardware.com/software/linux/linus-torvalds-fixes-years-of-unreliable-wi-fi-on-his-personal-dell-xps-13-with-one-line-patch-ath10k-driver-patch-now-means-a-restart-isnt-necessary-every-time-the-firmware-breaks",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T12:40:00+00:00"
-    },
-    {
-      "titolo": "KDE Plasma 6.9 permetterà di riordinare le icone nell’area di sistema",
-      "descrizione": "KDE Plasma 6.9 permetterà di cambiare l’ordine delle icone nell’area di sistema. La funzione è entrata nel ramo di sviluppo del desktop.",
-      "link": "https://www.hdblog.it/linux/articoli/n679528/kde-plasma-6-9-riordinare-icone-area-sistema/",
+      "titolo": "OpenAI, Microsoft, NVIDIA e Notion lavorano su agenti AI interoperabili",
+      "descrizione": "Una lettera congiunta propone formati comuni per documenti e istruzioni degli agenti AI.",
+      "link": "https://www.hdblog.it/microsoft/articoli/n679601/openai-microsoft-nvidia-notion-agenti-ai-interoperabili/",
       "fonte": "HDblog.it",
-      "data": "2026-12-08T12:35:00+00:00"
+      "data": "2026-12-09T10:20:00+00:00"
     },
     {
-      "titolo": "GameStop’s controversial Game Informer Vault auction returns to eBay after earlier ‘policy violation’ takedown, hits $100 million again in an hour",
-      "descrizione": "GameStop's controversial sale of over 14,000 pieces of memorabilia, built up over 30 years by Game Informer magazine staff, has reportedly been halted by eBay at the $100 million mark.",
-      "link": "https://www.tomshardware.com/video-games/gamestops-controversial-game-informer-vault-auction-returns-to-ebay-after-earlier-policy-violation-takedown-hits-usd100-million-again-in-an-hour-huge-14-000-memorabilia-collection-available-for-purchase-with-huge-running-price-tag-despite-criticism",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T12:10:00+00:00"
-    },
-    {
-      "titolo": "Maserati Day: le indiscrezioni, i teaser del concept e le sinergie con la Cina",
-      "descrizione": "Il 10 dicembre a Modena arriva il concept: tra teaser, piani Stellantis su Levante e Quattroporte, ruolo di Cassino e voci sulle sinergie con JAC e Huawei",
-      "link": "https://www.hdmotori.it/nuovo-concept-maserati-teaser-piani-futuri-modena/",
+      "titolo": "Android Auto, Google potrebbe aver risolto uno dei bug più fastidiosi di Maps",
+      "descrizione": "Google ha individuato una possibile soluzione al problema che provoca schermate nere e blocchi di Google Maps su Android Auto. Il correttivo è incluso nella versione 18.3 beta, ma la sua efficacia...",
+      "link": "https://www.hdblog.it/android/articoli/n679722/android-auto-schermata-nera-fix-beta/",
       "fonte": "HDblog.it",
-      "data": "2026-12-08T12:00:37+00:00"
+      "data": "2026-12-09T10:10:00+00:00"
     },
     {
-      "titolo": "Chinese technician rescues $9,862 gold-plated RTX 5090 Dhahab Edition that was dropped and broken before rendering a single frame",
-      "descrizione": "A Chinese technician revived a dropped $9,862.74 Asus ROG Astral GeForce RTX 5090 Dhahab OC Edition by transplanting its GPU onto a new board.",
-      "link": "https://www.tomshardware.com/pc-components/gpus/chinese-technician-rescues-usd9-862-gold-plated-rtx-5090-dhahab-edition-that-was-dropped-and-broken-before-rendering-a-single-frame-donor-pcb-transplant-saves-middle-east-exclusive-card-in-export-controlled-china",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T11:40:00+00:00"
-    },
-    {
-      "titolo": "XPeng IRON, il robot umanoide potrebbe superare i 300.000 yuan",
-      "descrizione": "Il CEO di XPeng ha indicato 300.000 yuan come soglia che il robot umanoide IRON potrebbe superare. Il prezzo di listino deve ancora essere annunciato.",
-      "link": "https://www.hdblog.it/robotica/articoli/n679523/xpeng-iron-robot-umanoide-prezzo-300000-yuan/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-08T11:35:00+00:00"
-    },
-    {
-      "titolo": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
-      "descrizione": "Colorado-based Alta says it can reliably turn e-waste into coveted materials for magnets used in everything from consumer gadgets to weapons. Now, it wants to scale up.",
-      "link": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
-      "fonte": "WIRED",
-      "data": "2026-12-08T11:30:00+00:00"
-    },
-    {
-      "titolo": "Social media: ban under 16 nel Regno Unito per 200 servizi?",
-      "descrizione": "Il governo britannico vuole introdurre il divieto per i minori di 16 anni a partire dal 26 maggio 2027 e potrebbe interessare fino a 200 servizi. The post Social media: ban under 16 nel Regno Unito per 200 servizi? appea",
-      "link": "https://www.punto-informatico.it/social-media-ban-under-16-regno-unito-200-servizi/",
+      "titolo": "Claude non potrà più aiutare a violare la crittografia: cosa cambia",
+      "descrizione": "Claude potrà ancora aiutare ad aggiungere la crittografia a un'app o a trovare bug nel codice, ma non a ideare attacchi agli algoritmi. The post Claude non potrà più aiutare a violare la crittografia: cosa cambia appeare",
+      "link": "https://www.punto-informatico.it/claude-non-potra-piu-aiutare-violare-crittografia-cosa-cambia/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-08T11:07:11+00:00"
+      "data": "2026-12-09T10:07:15+00:00"
     },
     {
-      "titolo": "A 18 anni sceglie una Volvo con 450.000 km come prima auto: perché non se ne pente",
-      "descrizione": "450.000 chilometri sul contachilometri rappresentano un problema? No per chi ha scelto di viaggiare a bordo di una Volvo 940",
-      "link": "https://www.hdmotori.it/proprietario-18-anni-volvo-940/",
+      "titolo": "Canva, arriva il nuovo assistente AI Cora: un agente che lavora al posto dell'utente",
+      "descrizione": "Un'efficienza migliorata di oltre il 90% rispetto al precedente agente, e molta più versatilità.",
+      "link": "https://www.hdblog.it/android/articoli/n679720/canva-cora-agente-ai-strumenti/",
       "fonte": "HDblog.it",
-      "data": "2026-12-08T11:00:18+00:00"
+      "data": "2026-12-09T09:55:00+00:00"
     },
     {
-      "titolo": "Engineers compile working RISC-V CPU in Minecraft with 842,843 blocks",
-      "descrizione": "Engineers at CA outfit Pure Engineering built a RISC-V core in Minecraft, but instead of placing blocks by hand, they followed a typical EDA workflow with a custom compiler.",
-      "link": "https://www.tomshardware.com/software/programming/engineers-compile-working-risc-v-cpu-in-minecraft-with-842-843-blocks-automated-software-compiles-core-design-into-redstone-circuits-without-hand-wiring",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T10:50:00+00:00"
-    },
-    {
-      "titolo": "Chrome cambia il menu dei tre puntini nella versione desktop",
-      "descrizione": "Il menu di Chrome per PC introduce scorciatoie più visibili per schede e finestre e raggruppa le voci in sezioni.",
-      "link": "https://www.hdblog.it/google/articoli/n679525/chrome-desktop-nuovo-menu-tre-puntini-stabile/",
+      "titolo": "LG anticipa le novità del CES 2027: TV OLED, Micro RGB e AI agentica",
+      "descrizione": "LG anticipa le novità che presenterà al CES 2027 di Las Vegas durante l'evento The Preview. Tra i protagonisti ci saranno i nuovi televisori OLED e Micro RGB, l'intelligenza artificiale agentica e il...",
+      "link": "https://www.hdblog.it/tv/articoli/n679715/lg-anticipa-le-novita-del-ces-2027-tv-oled-micro-rgb-e-ai-agentica/",
       "fonte": "HDblog.it",
-      "data": "2026-12-08T10:35:00+00:00"
+      "data": "2026-12-09T09:45:00+00:00"
     },
     {
-      "titolo": "F1, una stagione salvata da re Antonelli: Ferrari con il freno a mano",
-      "descrizione": "Gli italiani hanno riavuto un campione del mondo dopo 73 anni, ma sono tanti gli interrogativi sul futuro della Formula 1.",
-      "link": "https://www.hdmotori.it/f1-re-antonelli-ferrari-pronostici-stagione/",
+      "titolo": "Spotify, nuovi licenziamenti: 400 dipendenti coinvolti, altri 250 a rischio nel 2027",
+      "descrizione": "La notizia è stata data ai dipendenti dai due co-CEO di Spotify, tramite una lettera pubblica",
+      "link": "https://www.hdblog.it/applicazioni/articoli/n679711/spotify-licenzia-400-dipendenti/",
       "fonte": "HDblog.it",
-      "data": "2026-12-08T10:30:46+00:00"
+      "data": "2026-12-09T09:40:00+00:00"
+    },
+    {
+      "titolo": "Dotmail, i Dots di ChatGPT possono leggere e rispondere alle email",
+      "descrizione": "OpenAI lancia Dotmail, ogni Dot di ChatGPT può avere un indirizzo email per ricevere compiti, inoltri e Cc senza collegare Gmail o Outlook. The post Dotmail, i Dots di ChatGPT possono leggere e rispondere alle email appe",
+      "link": "https://www.punto-informatico.it/dotmail-dots-chatgpt-possono-leggere-rispondere-email/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T09:36:37+00:00"
+    },
+    {
+      "titolo": "Hard disk, l’AI aiuta a trovare un materiale per raddoppiare la densità",
+      "descrizione": "Un film magnetico sviluppato in Giappone potrebbe aumentare la densità degli hard disk.",
+      "link": "https://www.hdblog.it/hardware/articoli/n679702/hard-disk-ia-nims-materiale-magnetico-densita/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T09:25:00+00:00"
+    },
+    {
+      "titolo": "Dopo 17 anni Vevo chiude i battenti: ecco cosa succede ora ai video",
+      "descrizione": "Vevo chiude dopo 17 anni: i videoclip restano su YouTube ma i canali Vevo spariscono, ecco le date e cosa cambia per artisti e utenti.",
+      "link": "https://www.hdblog.it/google/articoli/n679694/vevo-chiude-17-anni-videoclip-youtube/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T09:15:00+00:00"
+    },
+    {
+      "titolo": "Samsung: produrre smartphone di fascia media rischia di non essere più redditizio",
+      "descrizione": "L'aumento dei prezzi delle memorie rischia di compromettere la redditività degli smartphone di fascia media e bassa. Se la situazione non dovesse migliorare, l'azienda potrebbe persino vendere alcuni...",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679706/samsung-smartphone-in-perdita-prospettive-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T09:10:00+00:00"
+    },
+    {
+      "titolo": "Nano Banana 3 di Google: cosa si può fare con gli stili personalizzati",
+      "descrizione": "Nano Banana 3 di Google permette di creare stili personalizzati, modificare singoli oggetti e cambiare colori, font e sfondi. The post Nano Banana 3 di Google: cosa si può fare con gli stili personalizzati appeared first",
+      "link": "https://www.punto-informatico.it/nano-banana-3-google-cosa-si-puo-fare-stili-personalizzati/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T09:08:24+00:00"
+    },
+    {
+      "titolo": "Anthropic vieta di usare Claude per trovare nuovi modi di rompere la crittografia",
+      "descrizione": "I filtri sono attivi su tre modelli e si applicano anche ai ricercatori verificati. La stretta arriva dopo l’appello degli Stati Uniti ad accelerare il passaggio agli standard post-quantum.",
+      "link": "https://www.ilsole24ore.com/art/anthropic-vieta-usare-claude-trovare-nuovi-modi-rompere-crittografia-AJCGeSgC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-09T09:03:00+00:00"
+    },
+    {
+      "titolo": "Auto elettriche, l'idea di GM: scaldare l'abitacolo con il calore dei freni",
+      "descrizione": "Un nuovo brevetto depositato da General Motors descrive un sistema di condotti isolati e filtri che convoglia il calore prodotto da dischi e pastiglie nel climatizzatore.",
+      "link": "https://www.hdmotori.it/general-motors-brevetto-calore-freni-auto-elettriche/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T09:00:47+00:00"
+    },
+    {
+      "titolo": "RØDE NTH-50 Wireless, le prime cuffie Bluetooth del marchio",
+      "descrizione": "Cuffie on-ear con Bluetooth 5.4, ingressi cablati e oltre 30 ore di autonomia.",
+      "link": "https://www.hdblog.it/indossabili/articoli/n679696/rode-nth-50-wireless-cuffie-bluetooth-prezzo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T08:55:00+00:00"
+    },
+    {
+      "titolo": "HMD al lavoro su un nuovo smartphone \"rugged\": prime anticipazioni su XR30",
+      "descrizione": "Ancora non sappiamo quando sarà rilasciato e a che prezzo.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n679697/hmd-xr30-smartphone-rugged-specifiche-immagini/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-09T08:45:00+00:00"
+    },
+    {
+      "titolo": "Sensore Sony IMX852 da 50MP e batteria da 6550mAh: realme 16 5G è super",
+      "descrizione": "Il realme 16 5G ha un sensore Sony IMX852 da 50MP per ottimi scatti, una batteria da 6550mAh, è Dual Sim e oggi lo puoi avere a un prezzo ridotto. The post Sensore Sony IMX852 da 50MP e batteria da 6550mAh: realme 16 5G",
+      "link": "https://www.punto-informatico.it/sensore-sony-imx852-50mp-batteria-6550mah-realme-16-5g-super/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T08:18:32+00:00"
+    },
+    {
+      "titolo": "Amazon Music Unlimited alza la posta in gioco: 3 mesi gratis se ti iscrivi oggi",
+      "descrizione": "Amazon Music Unlimited, la piattaforma di streaming musicale, ha alzato la posta in gioco del periodo di prova portando a 3 i mesi gratis. The post Amazon Music Unlimited alza la posta in gioco: 3 mesi gratis se ti iscri",
+      "link": "https://www.punto-informatico.it/amazon-music-unlimited-alza-la-posta-in-gioco-3-mesi-gratis-se-ti-iscrivi-oggi/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T07:30:23+00:00"
+    },
+    {
+      "titolo": "Pluto TV aggiunge la categoria Natale ai canali gratuiti",
+      "descrizione": "Pluto TV, all'interno della sua piattaforma di streaming live e on demand ricca di canali gratuiti, ha aggiunto la categoria Natale. The post Pluto TV aggiunge la categoria Natale ai canali gratuiti appeared first on Pun",
+      "link": "https://www.punto-informatico.it/pluto-tv-aggiunge-categoria-natale-canali-gratuiti/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T06:00:32+00:00"
+    },
+    {
+      "titolo": "Expedia Coupons: 50% Off",
+      "descrizione": "Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.",
+      "link": "https://www.wired.com/story/expedia-coupon/",
+      "fonte": "WIRED",
+      "data": "2026-12-09T06:00:00+00:00"
+    },
+    {
+      "titolo": "Whoop Promo Codes: 20% Off This December 2026",
+      "descrizione": "Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.",
+      "link": "https://www.wired.com/story/whoop-promo-code/",
+      "fonte": "WIRED",
+      "data": "2026-12-09T06:00:00+00:00"
+    },
+    {
+      "titolo": "TV e Home Cinema a prezzi accessibili oggi su Amazon",
+      "descrizione": "La categoria TV e Home Cinema oggi su Amazon sta offrendo prezzi accessibili a tutti: approfittane prima che gli ultimi pezzi finiscano. The post TV e Home Cinema a prezzi accessibili oggi su Amazon appeared first on Pun",
+      "link": "https://www.punto-informatico.it/tv-e-home-cinema-a-prezzi-accessibili-oggi-su-amazon/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-09T05:45:12+00:00"
     }
   ]
 }
