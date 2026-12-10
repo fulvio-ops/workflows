@@ -1,20 +1,28 @@
 {
-  "last_updated": "2026-12-09T11:31:20.021187+00:00",
+  "last_updated": "2026-12-10T03:09:50.830048+00:00",
   "items": [
     {
-      "titolo": "OpenAI, Microsoft, NVIDIA e Notion lavorano su agenti AI interoperabili",
-      "descrizione": "Una lettera congiunta propone formati comuni per documenti e istruzioni degli agenti AI.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n679601/openai-microsoft-nvidia-notion-agenti-ai-interoperabili/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-09T10:20:00+00:00",
+      "titolo": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "descrizione": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "fonte": "WIRED",
+      "data": "2026-12-09T21:00:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Claude non potrà più aiutare a violare la crittografia: cosa cambia",
-      "descrizione": "Claude potrà ancora aiutare ad aggiungere la crittografia a un'app o a trovare bug nel codice, ma non a ideare attacchi agli algoritmi. The post Claude non potrà più aiutare a violare la crittografia: cosa cambia appeare",
-      "link": "https://www.punto-informatico.it/claude-non-potra-piu-aiutare-violare-crittografia-cosa-cambia/",
+      "titolo": "Nano Banana 3 di Google: 5 cose da provare subito con Gemini",
+      "descrizione": "Nano Banana 3 di Google permette di modificare le foto un elemento alla volta, colori, oggetti, sfondi, mantenendo intatto tutto il resto. The post Nano Banana 3 di Google: 5 cose da provare subito con Gemini appeared fi",
+      "link": "https://www.punto-informatico.it/nano-banana-3-google-5-cose-provare-subito-gemini/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-09T10:07:15+00:00",
+      "data": "2026-12-09T16:30:36+00:00",
+      "modello": "gemini"
+    },
+    {
+      "titolo": "Claude can manage your business’s QuickBooks now – but here’s why I’ll wait",
+      "descrizione": "The new plugin can categorize transactions, reconcile bank accounts, and manage bills – but as a long-time Claude and QuickBooks user, I have concerns.",
+      "link": "https://www.zdnet.com/business/claude-quickbooks-integration-small-business/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-09T19:58:53+00:00",
       "modello": "claude"
     },
     {
