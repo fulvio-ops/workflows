@@ -1,37 +1,29 @@
 {
-  "last_updated": "2026-12-10T22:53:06.996239+00:00",
+  "last_updated": "2026-12-11T15:12:59.272943+00:00",
   "items": [
     {
-      "titolo": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "descrizione": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "fonte": "WIRED",
-      "data": "2026-12-10T20:31:32+00:00",
+      "titolo": "Edge e Chrome: finalmente il tasto Installa per le web app",
+      "descrizione": "Microsoft e Chromium lanciano la Web Install API. I siti possono mostrare un pulsante per installare le web app su Edge e Chrome 158 o successivi. The post Edge e Chrome: finalmente il tasto Installa per le web app appea",
+      "link": "https://www.punto-informatico.it/edge-chrome-finalmente-tasto-installa-web-app/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-11T12:16:14+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face",
-      "descrizione": "Samsung and Google’s first smart glasses, branded “Intelligent Eyewear,” put the helpful Gemini assistant on your face. But you’re still wearing a camera in public.",
-      "link": "https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/",
-      "fonte": "WIRED",
-      "data": "2026-12-10T14:00:00+00:00",
+      "titolo": "Come far ricordare le cose a Gemini in Home: la nuova funzione",
+      "descrizione": "Google Home Premium permette di chiedere a Gemini in Home di ricordare dettagli personali. Come funziona e come cancellare i dati. The post Come far ricordare le cose a Gemini in Home: la nuova funzione appeared first on",
+      "link": "https://www.punto-informatico.it/come-far-ricordare-cose-gemini-home-nuova-funzione/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-11T09:53:06+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Claude aiuta a trovare un candidato pianeta nano oltre Nettuno",
-      "descrizione": "Un dottorando e un gruppo del MIT hanno individuato lo stesso oggetto negli archivi.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n679726/claude-pianeta-nano-tess-tno-2-nettuno/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-10T16:40:00+00:00",
+      "titolo": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME",
+      "descrizione": "Il co-fondatore di Anthropic conquista la copertina di TIME: Amodei aveva già condiviso il riconoscimento nel 2025 con gli architetti AI. The post Dario Amodei, il papà di Claude è la persona dell’anno per TIME appeared",
+      "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-11T13:21:05+00:00",
       "modello": "claude"
-    },
-    {
-      "titolo": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM",
-      "descrizione": "Alibaba's Qwen4-35B-A3B carries a 20B-parameter n-gram table that can run from system RAM or an SSD instead of GPU memory.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/alibabas-latest-qwen-4-model-lowers-the-barrier-for-local-ai-by-offloading-20-billion-parameters-to-an-ssd-or-ram-n-gram-lookup-table-allows-57-billion-parameter-model-to-fit-on-modest-hardware",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-08T13:30:00+00:00",
-      "modello": "altri"
     }
   ]
 }
