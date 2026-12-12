@@ -1,29 +1,37 @@
 {
-  "last_updated": "2026-12-11T15:12:59.272943+00:00",
+  "last_updated": "2026-12-12T09:38:49.420938+00:00",
   "items": [
     {
-      "titolo": "Edge e Chrome: finalmente il tasto Installa per le web app",
-      "descrizione": "Microsoft e Chromium lanciano la Web Install API. I siti possono mostrare un pulsante per installare le web app su Edge e Chrome 158 o successivi. The post Edge e Chrome: finalmente il tasto Installa per le web app appea",
-      "link": "https://www.punto-informatico.it/edge-chrome-finalmente-tasto-installa-web-app/",
+      "titolo": "Chiedeva aiuto per il PC, ChatGPT ha capito che era un ictus",
+      "descrizione": "Un uomo di 60 anni chiedeva aiuto a ChatGPT per un problema informatico. L'AI ha notato parole confuse nei suoi messaggi e lo ha spinto ad andare in ospedale. The post Chiedeva aiuto per il PC, ChatGPT ha capito che era",
+      "link": "https://www.punto-informatico.it/chiedeva-aiuto-pc-chatgpt-ha-capito-era-ictus/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-11T12:16:14+00:00",
+      "data": "2026-12-11T17:15:30+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Come far ricordare le cose a Gemini in Home: la nuova funzione",
-      "descrizione": "Google Home Premium permette di chiedere a Gemini in Home di ricordare dettagli personali. Come funziona e come cancellare i dati. The post Come far ricordare le cose a Gemini in Home: la nuova funzione appeared first on",
-      "link": "https://www.punto-informatico.it/come-far-ricordare-cose-gemini-home-nuova-funzione/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T09:53:06+00:00",
+      "titolo": "Gemini sposta in basso il tasto Nuova chat su Android e iPhone",
+      "descrizione": "Google ridisegna il pannello laterale di Gemini per rendere raggiungibile il tasto Nuova chat.",
+      "link": "https://www.hdblog.it/google/articoli/n679897/gemini-nuova-chat-in-basso-android-iphone/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T06:55:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Dario Amodei, il papà di Claude è la persona dell’anno per TIME",
-      "descrizione": "Il co-fondatore di Anthropic conquista la copertina di TIME: Amodei aveva già condiviso il riconoscimento nel 2025 con gli architetti AI. The post Dario Amodei, il papà di Claude è la persona dell’anno per TIME appeared",
-      "link": "https://www.punto-informatico.it/dario-amodei-persona-anno-time/",
+      "titolo": "L’allarme di Amodei: Zuck e Huang non capiscono i rischi dell’AI",
+      "descrizione": "Anthropic segnala un aumento dei rischi legati allo sviluppo dell'AI e chiede maggiore attenzione: Amodei invoca un approccio più prudente. The post L’allarme di Amodei: Zuck e Huang non capiscono i rischi dell’AI appear",
+      "link": "https://www.punto-informatico.it/allarme-amodei-zuck-huang-non-capiscono-rischi-ai/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-11T13:21:05+00:00",
+      "data": "2026-12-11T15:25:34+00:00",
       "modello": "claude"
+    },
+    {
+      "titolo": "DeepSeek punterebbe a 250 miliardi di dollari per la quotazione",
+      "descrizione": "Reuters riferisce che DeepSeek valuta un’IPO a Shanghai e punta a depositare i documenti a febbraio.",
+      "link": "https://www.hdblog.it/mercato/articoli/n679902/deepseek-ipo-shanghai-valutazione-250-miliardi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-11T16:40:00+00:00",
+      "modello": "altri"
     }
   ]
 }
