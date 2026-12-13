@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-13T04:31:46.613626+00:00",
+  "last_updated": "2026-12-13T21:44:12.075217+00:00",
   "items": [
     {
-      "titolo": "CieID è la seconda app gratuita più scaricata su iPhone in Italia",
-      "descrizione": "Nella classifica italiana 2026 per iPhone, CieID è seconda dietro Gemini e davanti a ChatGPT.",
-      "link": "https://www.hdblog.it/ios/articoli/n680014/cieid-seconda-app-gratuita-iphone-italia-2026/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-12T10:25:00+00:00",
+      "titolo": "Quanta elettricità e acqua consuma una domanda a ChatGPT?",
+      "descrizione": "OpenAI ha pubblicato i consumi di elettricità e acqua per ogni richiesta a ChatGPT, ma non sono completi perché noleggia la capacità di calcolo. The post Quanta elettricità e acqua consuma una domanda a ChatGPT? appeared",
+      "link": "https://www.punto-informatico.it/quanta-elettricita-acqua-consuma-domanda-chatgpt/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-13T17:51:48+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "CieID è la seconda app gratuita più scaricata su iPhone in Italia",
-      "descrizione": "Nella classifica italiana 2026 per iPhone, CieID è seconda dietro Gemini e davanti a ChatGPT.",
-      "link": "https://www.hdblog.it/ios/articoli/n680014/cieid-seconda-app-gratuita-iphone-italia-2026/",
+      "titolo": "Android Auto prova un’onda animata per mostrare quando Gemini ascolta",
+      "descrizione": "Google prova a sostituire la trascrizione in diretta di Gemini con un’onda animata.",
+      "link": "https://www.hdblog.it/google/articoli/n680012/android-auto-gemini-onda-animata-ascolto/",
       "fonte": "HDblog.it",
-      "data": "2026-12-12T10:25:00+00:00",
+      "data": "2026-12-13T08:55:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "L’allarme di Amodei: Zuck e Huang non capiscono i rischi dell’AI",
-      "descrizione": "Anthropic segnala un aumento dei rischi legati allo sviluppo dell'AI e chiede maggiore attenzione: Amodei invoca un approccio più prudente. The post L’allarme di Amodei: Zuck e Huang non capiscono i rischi dell’AI appear",
-      "link": "https://www.punto-informatico.it/allarme-amodei-zuck-huang-non-capiscono-rischi-ai/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T15:25:34+00:00",
+      "titolo": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
+      "descrizione": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-13T14:25:00+00:00",
       "modello": "claude"
     }
   ]
