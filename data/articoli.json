@@ -1,12 +1,138 @@
 {
-  "last_updated": "2026-12-12T09:38:44.525497+00:00",
+  "last_updated": "2026-12-13T04:31:43.654558+00:00",
   "items": [
+    {
+      "titolo": "iPhone 20 Pro Max e iPhone 18 Pro Max a confronto: un render anticipa cosa cambierà",
+      "descrizione": "Vi piacerebbe se fosse così?",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680048/iphone-20-pro-max-render-design-confronto-18-leak/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T17:31:00+00:00"
+    },
+    {
+      "titolo": "Data centers consume 50% of Dublin's power as Ireland hits Europe's highest household electricity rates",
+      "descrizione": "Irish families and households are reeling from increasing electricity costs associated with demand from AI data centers. A new report says Half of Dublin’s energy and 23% of Irish supply goes to data centers.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/data-centers-consume-50-percent-of-dublins-power-as-ireland-hits-europes-highest-household-electricity-rates-thousands-march-to-protest-being-held-to-ransom-as-rates-are-28-percent-higher-than-european-median-un-calls-grid-strain-a-cautionary-example",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-12T14:35:00+00:00"
+    },
+    {
+      "titolo": "Bose: la soundbar compatta che migliora la resa delle voci è al minimo storico",
+      "descrizione": "Amazon sconta e porta al minimo storico la soundbar compatta di Bose con Dialogue Mode, Dolby Atmos, HDMI-ARC e Bluetooth.",
+      "link": "https://www.hdblog.it/tv/offerte/n680038/minimo-storico-amazon-soundbar-compatta-bose/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T14:03:00+00:00"
+    },
+    {
+      "titolo": "Il POCO C95 Pro con batteria da 7500mAh torna al minimo storico su Amazon",
+      "descrizione": "In sconto su Amazon il POCO C95 Pro con batteria da 7500 mAh e display da 6,9 pollici a 120 Hz.",
+      "link": "https://www.hdblog.it/smartphone/offerte/n680036/poco-c95-pro-batteria-7500mah-minimo-storico/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T13:44:00+00:00"
+    },
+    {
+      "titolo": "Grab a new pre-built gaming PC before the holidays, starting from $1,099",
+      "descrizione": "These are some of the best deals on pre-built gaming PCs with current-gen AMD and Nvidia graphics cards available for you to buy right now before the holidays.",
+      "link": "https://www.tomshardware.com/desktops/gaming-pcs/grab-a-new-pre-built-gaming-pc-before-the-holidays-starting-from-usd1-099-save-up-to-usd1-800-on-new-rigs-with-nvidia-and-amd-gpus-while-you-can-from-rtx-5060s-to-rtx-5090s",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-12T13:35:00+00:00"
+    },
+    {
+      "titolo": "Dad turns Raspberry Pi into 3D-printed vinyl-themed retro gaming console; games load via NFC",
+      "descrizione": "A dad has solved the \"looking for a save point\" argument with a custom gaming emulation box.",
+      "link": "https://www.tomshardware.com/video-games/retro-gaming/dad-turns-raspberry-pi-into-3d-printed-vinyl-themed-retro-gaming-console-games-load-via-nfc-built-using-off-the-shelf-parts-for-usd271-project-loads-nintendo-and-playstation",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-12T13:10:00+00:00"
+    },
+    {
+      "titolo": "Super resistente, grande autonomia e prezzo giusto: Honor Magic8 Lite",
+      "descrizione": "L'Honor Magic8 Lite ha un grado di resistenza eccezionale, una batteria gigante e oggi la versione da 256 GB è in offerta su Amazon. The post Super resistente, grande autonomia e prezzo giusto: Honor Magic8 Lite appeared",
+      "link": "https://www.punto-informatico.it/super-resistente-grande-autonomia-prezzo-giusto-honor-magic8-lite/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-12T12:55:15+00:00"
+    },
+    {
+      "titolo": "Ukrainian AI-guided drone smashes head-on into jet-powered 350+ mph Russian Shahed in first-of-its-kind kill",
+      "descrizione": "A jet-powered Russian Shahed drone was stopped dead in its tracks by an AI-guided interceptor for the first time, reports the Ministry of Defense of Ukraine.",
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukrainian-ai-guided-drone-shoots-down-jet-powered-russian-shahed-head-on-in-first-of-its-kind-engagement-ministry-of-defense-says-this-marks-a-frontal-interception-first-against-this-deadly-high-speed-uav",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-12T12:05:00+00:00"
+    },
+    {
+      "titolo": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+      "descrizione": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+      "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+      "fonte": "WIRED",
+      "data": "2026-12-12T12:00:00+00:00"
+    },
+    {
+      "titolo": "U.S. confirms it is testing orbital weapons in major policy reversal days after China's Shiyan-33 missile-intercept trial",
+      "descrizione": "'It just becomes irresponsible for us not to do what we need to do to ensure that we can defend ourselves in that critical domain.'",
+      "link": "https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-12T11:35:00+00:00"
+    },
+    {
+      "titolo": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+      "descrizione": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+      "link": "https://www.wired.com/story/gifts-for-book-lovers/",
+      "fonte": "WIRED",
+      "data": "2026-12-12T11:04:00+00:00"
+    },
+    {
+      "titolo": "Mercedes-AMG CLE 646 Spezialanfertigung: record al Nürburgring",
+      "descrizione": "La coupé ad alte prestazioni da 646 CV ha realizzato il nuovo primato nella categoria midsize lungo la leggendaria pista dell'Eifel.",
+      "link": "https://www.hdmotori.it/mercedes-amg-cle-646-spezialanfertigung-record/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T11:00:51+00:00"
+    },
+    {
+      "titolo": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "descrizione": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "fonte": "WIRED",
+      "data": "2026-12-12T10:30:00+00:00"
+    },
+    {
+      "titolo": "CieID è la seconda app gratuita più scaricata su iPhone in Italia",
+      "descrizione": "Nella classifica italiana 2026 per iPhone, CieID è seconda dietro Gemini e davanti a ChatGPT.",
+      "link": "https://www.hdblog.it/ios/articoli/n680014/cieid-seconda-app-gratuita-iphone-italia-2026/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T10:25:00+00:00"
+    },
+    {
+      "titolo": "Rivian Point to Point: la guida assistita che sfida Tesla",
+      "descrizione": "Presentato all'Autonomy & AI Day, il sistema gestisce accelerazione, sterzo, semafori e incroci dal navigatore.",
+      "link": "https://www.hdmotori.it/rivian-point-to-point/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T10:00:48+00:00"
+    },
+    {
+      "titolo": "Due uscite audio sul PC senza adattatori: come attivarle a costo zero su Windows 11",
+      "descrizione": "Chi utilizza un PC desktop con casse da scrivania e un paio di cuffie cablate conosce bene il problema. Per passare da un dispositivo a un altro bisogna spesso scambiare i cavi dietro al case oppure...",
+      "link": "https://www.hdblog.it/hardware/guide/n679759/due-uscite-audio-pc-windows-11/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T09:55:00+00:00"
+    },
+    {
+      "titolo": "OpenAI lancia GPT-6.3 Astra, il nuovo modello analizza audio e video",
+      "descrizione": "GPT-6.3 Astra arriva in ChatGPT Work, Codex e nelle API. Analizza audio e video e può lavorare per ore in modalità persistente.",
+      "link": "https://www.hdblog.it/internet/articoli/n680031/openai-gpt-6-3-astra-audio-video/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T09:25:00+00:00"
+    },
     {
       "titolo": "Digitale Terrestre: nuovo aggiornamento alla numerazione dei canali",
       "descrizione": "Abbiamo ancora assistito a un nuovo aggiornamento della numerazione LCN nazionale dei canali tv sulla piattaforma digitale terrestre. The post Digitale Terrestre: nuovo aggiornamento alla numerazione dei canali appeared",
       "link": "https://www.punto-informatico.it/digitale-terrestre-nuovo-aggiornamento-numerazione-canali-2/",
       "fonte": "Punto Informatico",
       "data": "2026-12-12T08:56:38+00:00"
+    },
+    {
+      "titolo": "Incidente nella notte a Milano: Bisseck perde il controllo della Lamborghini Urus",
+      "descrizione": "Il difensore dell'Inter è finito contro un palo della luce in piazza Coriolano, nei pressi del Cimitero Monumentale. Trasportato in ospedale per accertamenti, ha riportato soltanto alcune...",
+      "link": "https://www.hdmotori.it/incidente-nella-notte-a-milano-bisseck-perde-il-controllo-della-lamborghini-urus/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T08:30:37+00:00"
     },
     {
       "titolo": "Made in Europe, il paradosso dell'auto europea: Giappone e Corea del Sud dentro, Turchia e Marocco fuori",
@@ -37,137 +163,11 @@
       "data": "2026-12-12T07:00:09+00:00"
     },
     {
-      "titolo": "Un robot per più lavori in giardino: WorxOS cambia funzione con MultiDeck",
-      "descrizione": "MultiDeck per WorxOS: accessori senza utensili per arieggiare, scarificare e pulire patio e decking con il robot rasaerba.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n679325/un-robot-per-piu-lavori-in-giardino-worxos-cambia-funzione-con-multideck/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-12T06:31:00+00:00"
-    },
-    {
       "titolo": "Samsung: tutti i monitor per produttività e gaming in offerta su eBay",
       "descrizione": "Dai un'occhiata a tutti i monitor Samsung, perfetti per produttività e gaming, in offerta speciale solo ed esclusivamente su eBay. The post Samsung: tutti i monitor per produttività e gaming in offerta su eBay appeared f",
       "link": "https://www.punto-informatico.it/samsung-tutti-monitor-produttivita-gaming-offerta-ebay/",
       "fonte": "Punto Informatico",
       "data": "2026-12-12T06:00:19+00:00"
-    },
-    {
-      "titolo": "Lowe’s Promo Codes and Deals: Up to $300 Off Appliances",
-      "descrizione": "Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.",
-      "link": "https://www.wired.com/story/lowes-promo-code/",
-      "fonte": "WIRED",
-      "data": "2026-12-12T06:00:00+00:00"
-    },
-    {
-      "titolo": "Ancestry Coupons│50% Off│December 2026",
-      "descrizione": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
-      "link": "https://www.wired.com/story/ancestry-coupon-codes/",
-      "fonte": "WIRED",
-      "data": "2026-12-12T06:00:00+00:00"
-    },
-    {
-      "titolo": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
-      "descrizione": "Nvidia CEO Jensen Huang says it will \"retain ownership\" of AI systems to prevent reselling to China.",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-11T17:49:54+00:00"
-    },
-    {
-      "titolo": "Star Wars KOTOR Remake: arriverà anche su Game Pass?",
-      "descrizione": "Il trailer ufficiale dei Game Awards indica PC, PS5, Xbox Series X|S e Nintendo Switch 2. Il riferimento al Game Pass arriva dal leak Xbox.",
-      "link": "https://www.hdblog.it/games/articoli/n679906/star-wars-kotor-remake-leak-trailer-xbox-game-pass/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T17:30:00+00:00"
-    },
-    {
-      "titolo": "Esenzione bollo 2027: attento all'addebito sul conto se non lo revochi",
-      "descrizione": "Dal 2027 diventa strutturale l'esenzione del bollo per auto e moto fino a 80 kW. Chi ha attivato la domiciliazione bancaria però rischia l'addebito.",
-      "link": "https://www.hdmotori.it/esenzione-bollo-auto-moto-80-kw-2027-domiciliazione-bancaria/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T17:00:54+00:00"
-    },
-    {
-      "titolo": "GPT-6.3 Astra di OpenAI: oggi il debutto?",
-      "descrizione": "Secondo il leaker @icedritual, OpenAI presenterà GPT-6.3 Astra venerdì 11 dicembre. Ecco cosa sappiamo del nuovo modello. The post GPT-6.3 Astra di OpenAI: oggi il debutto? appeared first on Punto Informatico .",
-      "link": "https://www.punto-informatico.it/gpt-6-3-astra-openai-ogg-debutto/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T16:59:19+00:00"
-    },
-    {
-      "titolo": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-      "descrizione": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-      "link": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-      "fonte": "WIRED",
-      "data": "2026-12-11T16:50:02+00:00"
-    },
-    {
-      "titolo": "DeepSeek punterebbe a 250 miliardi di dollari per la quotazione",
-      "descrizione": "Reuters riferisce che DeepSeek valuta un’IPO a Shanghai e punta a depositare i documenti a febbraio.",
-      "link": "https://www.hdblog.it/mercato/articoli/n679902/deepseek-ipo-shanghai-valutazione-250-miliardi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T16:40:00+00:00"
-    },
-    {
-      "titolo": "Proton Mail Plus: offerta fino al 40% sulla posta elettronica certificata",
-      "descrizione": "Fino a 10 indirizzi email, alias anti-spam e migrazione in un clic: la promozione di fine anno su Proton Mail. The post Proton Mail Plus: offerta fino al 40% sulla posta elettronica certificata appeared first on Punto In",
-      "link": "https://www.punto-informatico.it/proton-mail-plus-offerta-fino-al-40-sulla-posta-elettronica-certificata/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T16:38:43+00:00"
-    },
-    {
-      "titolo": "Offerte di Natale Roborock: super sconti sui robot aspirapolvere e lavapavimenti",
-      "descrizione": "Le offerte di Natale Roborock su Amazon e sullo store ufficiale: robot aspirapolvere e lavapavimenti delle serie Saros, Qrevo e F25 in sconto.",
-      "link": "https://www.hdblog.it/home/articoli/n679444/offerte-natale-roborock-sconti-robot-aspirapolvere/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T16:31:00+00:00"
-    },
-    {
-      "titolo": "Ex volto di Top Gear prova un SUV cinese e boccia l'Europa: «Siamo indietro di 5 anni»",
-      "descrizione": "L'ex conduttore di Top Gear Chris Harris ha guidato il maxi SUV cinese ad autonomia estesa per quasi 1.200 km senza soste, promuovendo la qualità costruttiva e avvertendo l'Europa",
-      "link": "https://www.hdmotori.it/chris-harris-top-gear-boccia-europa-cinesi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T16:30:23+00:00"
-    },
-    {
-      "titolo": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
-      "descrizione": "A second security flaw is discovered in Windows’ Internet Information Services, potentially allowing for remote code injection.",
-      "link": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-11T16:27:12+00:00"
-    },
-    {
-      "titolo": "Coyote vs. ACME arriva su Paramount+ il 18 dicembre",
-      "descrizione": "Wile E. Coyote fa causa all’ACME nella commedia con Will Forte e John Cena.",
-      "link": "https://www.hdblog.it/spettacolo/articoli/n679905/coyote-vs-acme-paramount-plus-18-dicembre-trailer/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T16:20:00+00:00"
-    },
-    {
-      "titolo": "Android Auto cambia volto, parte il test della nuova interfaccia Cielo",
-      "descrizione": "Sono comparse online le prime foto della nuova interfaccia Cielo di Android Auto: il restyling si fa notare con il via alla fase beta. The post Android Auto cambia volto, parte il test della nuova interfaccia Cielo appea",
-      "link": "https://www.punto-informatico.it/android-auto-cambia-volto-parte-test-nuova-interfaccia-cielo/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T15:55:00+00:00"
-    },
-    {
-      "titolo": "VITURE Luma Cyber Ultra, gli occhiali XR tracciano anche i movimenti",
-      "descrizione": "La nuova edizione Cyberpunk degli occhiali VITURE introduce il tracciamento 6DoF.",
-      "link": "https://www.hdblog.it/indossabili/articoli/n679894/viture-luma-cyber-ultra-occhiali-xr-6dof/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T15:55:00+00:00"
-    },
-    {
-      "titolo": "Linux-based media player brings native Dolby Vision and HDR10+ to PCs for 4K viewing",
-      "descrizione": "The project uses a PC's graphics hardware to process both layers of Dolby Vision Profile 7 video, potentially delivering better picture quality from locally stored 4K Blu-ray movies than conventional media players.",
-      "link": "https://www.tomshardware.com/software/linux/linux-based-media-player-brings-native-dolby-vision-and-hdr10-to-pcs-for-4k-viewing-supports-nvidia-amd-and-intel-graphics-also-supports-3d-playback-and-lossless-audio-pass-through",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-11T15:01:18+00:00"
-    },
-    {
-      "titolo": "Hacker sempre più forti con l’AI, le aziende sono in ritardo",
-      "descrizione": "Solo il 64% delle grandi aziende riesce a correggere in 48 ore una falla individuata dall'AI avanzata, gli altri impiegano in media una settimana. The post Hacker sempre più forti con l’AI, le aziende sono in ritardo app",
-      "link": "https://www.punto-informatico.it/hacker-sempre-piu-forti-ai-aziende-in-ritardo/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T14:33:04+00:00"
     }
   ]
 }

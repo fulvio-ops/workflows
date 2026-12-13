@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-12T09:38:49.420938+00:00",
+  "last_updated": "2026-12-13T04:31:46.613626+00:00",
   "items": [
     {
-      "titolo": "Chiedeva aiuto per il PC, ChatGPT ha capito che era un ictus",
-      "descrizione": "Un uomo di 60 anni chiedeva aiuto a ChatGPT per un problema informatico. L'AI ha notato parole confuse nei suoi messaggi e lo ha spinto ad andare in ospedale. The post Chiedeva aiuto per il PC, ChatGPT ha capito che era",
-      "link": "https://www.punto-informatico.it/chiedeva-aiuto-pc-chatgpt-ha-capito-era-ictus/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-11T17:15:30+00:00",
+      "titolo": "CieID è la seconda app gratuita più scaricata su iPhone in Italia",
+      "descrizione": "Nella classifica italiana 2026 per iPhone, CieID è seconda dietro Gemini e davanti a ChatGPT.",
+      "link": "https://www.hdblog.it/ios/articoli/n680014/cieid-seconda-app-gratuita-iphone-italia-2026/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-12T10:25:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Gemini sposta in basso il tasto Nuova chat su Android e iPhone",
-      "descrizione": "Google ridisegna il pannello laterale di Gemini per rendere raggiungibile il tasto Nuova chat.",
-      "link": "https://www.hdblog.it/google/articoli/n679897/gemini-nuova-chat-in-basso-android-iphone/",
+      "titolo": "CieID è la seconda app gratuita più scaricata su iPhone in Italia",
+      "descrizione": "Nella classifica italiana 2026 per iPhone, CieID è seconda dietro Gemini e davanti a ChatGPT.",
+      "link": "https://www.hdblog.it/ios/articoli/n680014/cieid-seconda-app-gratuita-iphone-italia-2026/",
       "fonte": "HDblog.it",
-      "data": "2026-12-12T06:55:00+00:00",
+      "data": "2026-12-12T10:25:00+00:00",
       "modello": "gemini"
     },
     {
@@ -24,14 +24,6 @@
       "fonte": "Punto Informatico",
       "data": "2026-12-11T15:25:34+00:00",
       "modello": "claude"
-    },
-    {
-      "titolo": "DeepSeek punterebbe a 250 miliardi di dollari per la quotazione",
-      "descrizione": "Reuters riferisce che DeepSeek valuta un’IPO a Shanghai e punta a depositare i documenti a febbraio.",
-      "link": "https://www.hdblog.it/mercato/articoli/n679902/deepseek-ipo-shanghai-valutazione-250-miliardi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-11T16:40:00+00:00",
-      "modello": "altri"
     }
   ]
 }
