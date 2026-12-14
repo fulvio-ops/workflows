@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-13T21:44:12.075217+00:00",
+  "last_updated": "2026-12-14T14:15:05.720017+00:00",
   "items": [
     {
-      "titolo": "Quanta elettricità e acqua consuma una domanda a ChatGPT?",
-      "descrizione": "OpenAI ha pubblicato i consumi di elettricità e acqua per ogni richiesta a ChatGPT, ma non sono completi perché noleggia la capacità di calcolo. The post Quanta elettricità e acqua consuma una domanda a ChatGPT? appeared",
-      "link": "https://www.punto-informatico.it/quanta-elettricita-acqua-consuma-domanda-chatgpt/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-13T17:51:48+00:00",
+      "titolo": "ChatGPT users can book doctor appointments through the app now – how it works",
+      "descrizione": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
+      "link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-10T18:13:30+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Android Auto prova un’onda animata per mostrare quando Gemini ascolta",
-      "descrizione": "Google prova a sostituire la trascrizione in diretta di Gemini con un’onda animata.",
-      "link": "https://www.hdblog.it/google/articoli/n680012/android-auto-gemini-onda-animata-ascolto/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-13T08:55:00+00:00",
+      "titolo": "Quanta energia consuma ChatGPT? Un prompt equivale a 15 secondi davanti alla Tv",
+      "descrizione": "Dopo il rapporto di Google su Gemini, abbiamo un dato in più per misurare l’efficienza dell’AI. La domanda che conta per chi vive vicino a un data center resta però aperta.",
+      "link": "https://www.ilsole24ore.com/art/quanta-acqua-consuma-chatgpt-una-richiesta-mediana-bastano-0002-millilitri-AJIFzVhC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-10T08:32:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Ukrainian dev builds 1:1 Kyiv air defense game in under 25 days using Claude Code",
-      "descrizione": "City defense game Kyiv 2027 is scheduled for launch at the end of 2027.",
-      "link": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
+      "titolo": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
+      "descrizione": "In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a \"much lower\" than 10% chance of eliminating the human race, but that government regulation needs to be better.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-13T14:25:00+00:00",
+      "data": "2026-12-14T12:18:07+00:00",
       "modello": "claude"
     }
   ]
