@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-14T14:15:05.720017+00:00",
+  "last_updated": "2026-12-15T14:03:47.005131+00:00",
   "items": [
     {
-      "titolo": "ChatGPT users can book doctor appointments through the app now – how it works",
-      "descrizione": "Despite professional advice, people still use AI to inform healthcare decisions, so companies are meeting them where they are.",
-      "link": "https://www.zdnet.com/innovation/chatgpt-zocdoc-book-doctor-appointments-in-app-integration/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-10T18:13:30+00:00",
+      "titolo": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
+      "descrizione": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-15T13:54:37+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Quanta energia consuma ChatGPT? Un prompt equivale a 15 secondi davanti alla Tv",
-      "descrizione": "Dopo il rapporto di Google su Gemini, abbiamo un dato in più per misurare l’efficienza dell’AI. La domanda che conta per chi vive vicino a un data center resta però aperta.",
-      "link": "https://www.ilsole24ore.com/art/quanta-acqua-consuma-chatgpt-una-richiesta-mediana-bastano-0002-millilitri-AJIFzVhC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-10T08:32:00+00:00",
+      "titolo": "Google Takes on Meta’s Muse With Gemini Agent",
+      "descrizione": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
+      "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "fonte": "WIRED",
+      "data": "2026-12-14T17:01:57+00:00",
       "modello": "gemini"
     },
     {
@@ -24,6 +24,14 @@
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-14T12:18:07+00:00",
       "modello": "claude"
+    },
+    {
+      "titolo": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
+      "descrizione": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-15T11:05:00+00:00",
+      "modello": "altri"
     }
   ]
 }
