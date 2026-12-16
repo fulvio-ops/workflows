@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-15T14:03:47.005131+00:00",
+  "last_updated": "2026-12-16T08:37:37.225904+00:00",
   "items": [
     {
-      "titolo": "Epic Games COO blasted after claiming AI could build a GTA VI-scale game in ‘a few months’",
-      "descrizione": "Daniel Vogel says that OpenAI's Astra 6.3 is powerful enough to outpace Rockstar and build a game at the scale of GTA VI in just a few months.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/epic-games-coo-blasted-after-claiming-ai-could-build-a-gta-vi-scale-game-in-a-few-months-says-he-plans-to-hone-the-fun-of-award-winning-game-using-ai-agents-and-hardware",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-15T13:54:37+00:00",
+      "titolo": "GPT-6.3 Astra ha creato un video di 30 secondi con immagini e codice",
+      "descrizione": "Simon Willison ha fatto creare a GPT-6.3 Astra un filmato animato con sei immagini e un motore scritto in C++.",
+      "link": "https://www.hdblog.it/applicazioni/articoli/n680333/gpt-6-3-astra-video-immagini-codice/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-16T05:50:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google Takes on Meta’s Muse With Gemini Agent",
-      "descrizione": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-      "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "fonte": "WIRED",
-      "data": "2026-12-14T17:01:57+00:00",
+      "titolo": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
+      "descrizione": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
+      "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-15T21:23:38+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic CEO Dario Amodei says the risk of human extinction from AI is actually ‘much lower’ than 10%, but warns AI is still unpredictable",
-      "descrizione": "In an interview with CBS' 60 Minutes program, Anthropic CEO Dario Amodei shared his belief that AI has a \"much lower\" than 10% chance of eliminating the human race, but that government regulation needs to be better.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-ceo-dario-amodei-says-the-risk-of-human-extinction-from-ai-is-actually-much-lower-than-10-percent-but-warns-ai-is-still-unpredictable-claims-rival-tech-leaders-treat-safety-like-a-simple-bug-to-fix-and-calls-for-regulatory-speed-limit",
+      "titolo": "AI agents at Anthropic now outnumber employees 8 to 1",
+      "descrizione": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-14T12:18:07+00:00",
+      "data": "2026-12-15T17:05:00+00:00",
       "modello": "claude"
     },
     {
