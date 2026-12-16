@@ -1,28 +1,28 @@
 {
-  "last_updated": "2026-12-16T08:37:37.225904+00:00",
+  "last_updated": "2026-12-16T21:07:28.954193+00:00",
   "items": [
     {
-      "titolo": "GPT-6.3 Astra ha creato un video di 30 secondi con immagini e codice",
-      "descrizione": "Simon Willison ha fatto creare a GPT-6.3 Astra un filmato animato con sei immagini e un motore scritto in C++.",
-      "link": "https://www.hdblog.it/applicazioni/articoli/n680333/gpt-6-3-astra-video-immagini-codice/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-16T05:50:00+00:00",
+      "titolo": "Come creare video con ChatGPT: 3 istruzioni da provare subito",
+      "descrizione": "Il generatore video di OpenAI non c'è più, ma ChatGPT può creare video comunque, e il metodo è più interessante di quanto sembri. The post Come creare video con ChatGPT: 3 istruzioni da provare subito appeared first on P",
+      "link": "https://www.punto-informatico.it/come-creare-video-chatgpt-3-istruzioni-provare-subito/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-16T16:30:15+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free",
-      "descrizione": "The new Gemini AI agent can proactively write your emails, manage your calendar, and even call businesses for you. Here’s how.",
-      "link": "https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/",
+      "titolo": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+      "descrizione": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
       "fonte": "news – ZDNET",
-      "data": "2026-12-15T21:23:38+00:00",
+      "data": "2026-12-16T16:04:42+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "AI agents at Anthropic now outnumber employees 8 to 1",
-      "descrizione": "Improvements in AI performance and a new understanding of how AI agents work in groups have greatly improved the speed and accuracy of Anthropic's internal agent workforce, which now dominates the company's 5,300-person",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agents-at-anthropic-now-outnumber-employees-8-to-1-companys-43-000-agent-workforce-finishes-multi-year-projects-in-months-and-generates-99-percent-of-internal-messages",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-15T17:05:00+00:00",
+      "titolo": "Home Assistant, Spook 6 porta ChatGPT e Claude nella casa smart",
+      "descrizione": "Spook 6 permette a ChatGPT e Claude di analizzare dispositivi e automazioni di Home Assistant.",
+      "link": "https://www.hdblog.it/domotica/articoli/n680444/home-assistant-spook-6-chatgpt-claude/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-16T15:10:00+00:00",
       "modello": "claude"
     },
     {
