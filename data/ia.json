@@ -1,28 +1,36 @@
 {
-  "last_updated": "2026-12-17T05:57:45.718919+00:00",
+  "last_updated": "2026-12-17T13:13:46.973476+00:00",
   "items": [
     {
-      "titolo": "Come creare video con ChatGPT: 3 istruzioni da provare subito",
-      "descrizione": "Il generatore video di OpenAI non c'è più, ma ChatGPT può creare video comunque, e il metodo è più interessante di quanto sembri. The post Come creare video con ChatGPT: 3 istruzioni da provare subito appeared first on P",
-      "link": "https://www.punto-informatico.it/come-creare-video-chatgpt-3-istruzioni-provare-subito/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-16T16:30:15+00:00",
+      "titolo": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
+      "descrizione": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
+      "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-17T13:08:05+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
-      "descrizione": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
-      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-16T16:04:42+00:00",
+      "titolo": "Excel aggiunge nuovi controlli sulle modifiche di Copilot",
+      "descrizione": "Microsoft aggiunge due funzionalità a Excel utili per controllare, filtrare e annullare le modifiche apportate da Copilot e collaboratori. The post Excel aggiunge nuovi controlli sulle modifiche di Copilot appeared first",
+      "link": "https://www.punto-informatico.it/excel-nuovi-controlli-modifiche-copilot/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-17T10:27:52+00:00",
+      "modello": "copilot"
+    },
+    {
+      "titolo": "Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude?",
+      "descrizione": "La Commissione europea obbliga Google a dare a ChatGPT, Claude e agli altri assistenti AI gli stessi privilegi di Gemini su Android. The post Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude? appeared first",
+      "link": "https://www.punto-informatico.it/gemini-perde-esclusiva-android-arrivano-chatgpt-claude/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-17T11:23:54+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Home Assistant, Spook 6 porta ChatGPT e Claude nella casa smart",
-      "descrizione": "Spook 6 permette a ChatGPT e Claude di analizzare dispositivi e automazioni di Home Assistant.",
-      "link": "https://www.hdblog.it/domotica/articoli/n680444/home-assistant-spook-6-chatgpt-claude/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-16T15:10:00+00:00",
+      "titolo": "Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude?",
+      "descrizione": "La Commissione europea obbliga Google a dare a ChatGPT, Claude e agli altri assistenti AI gli stessi privilegi di Gemini su Android. The post Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude? appeared first",
+      "link": "https://www.punto-informatico.it/gemini-perde-esclusiva-android-arrivano-chatgpt-claude/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-17T11:23:54+00:00",
       "modello": "claude"
     },
     {
