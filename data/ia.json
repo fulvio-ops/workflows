@@ -1,44 +1,36 @@
 {
-  "last_updated": "2026-12-17T13:13:46.973476+00:00",
+  "last_updated": "2026-12-17T22:09:03.813656+00:00",
   "items": [
     {
-      "titolo": "Retro enthusiast vibe codes prototype 3D engine for NES with GPT-6.3 Astra",
-      "descrizione": "A vibe-coded prototype 3D engine for the original Nintendo console from the 1980s appears to deliver next-next generation graphics to the ancient platform.",
-      "link": "https://www.tomshardware.com/video-games/nintendo/retro-enthusiast-vibe-codes-prototype-3d-engine-for-nes-with-gpt-6-3-astra-bx3d-brings-mario64-style-action-to-the-43-year-old-8-bit-console",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-17T13:08:05+00:00",
+      "titolo": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "descrizione": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "fonte": "WIRED",
+      "data": "2026-12-17T18:16:09+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Excel aggiunge nuovi controlli sulle modifiche di Copilot",
-      "descrizione": "Microsoft aggiunge due funzionalità a Excel utili per controllare, filtrare e annullare le modifiche apportate da Copilot e collaboratori. The post Excel aggiunge nuovi controlli sulle modifiche di Copilot appeared first",
-      "link": "https://www.punto-informatico.it/excel-nuovi-controlli-modifiche-copilot/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T10:27:52+00:00",
-      "modello": "copilot"
-    },
-    {
-      "titolo": "Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude?",
-      "descrizione": "La Commissione europea obbliga Google a dare a ChatGPT, Claude e agli altri assistenti AI gli stessi privilegi di Gemini su Android. The post Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude? appeared first",
-      "link": "https://www.punto-informatico.it/gemini-perde-esclusiva-android-arrivano-chatgpt-claude/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T11:23:54+00:00",
+      "titolo": "Gemini Notebook, arrivano i podcast AI con musica e fino a 10 voci",
+      "descrizione": "I riepiloghi audio immersivi sono disponibili in beta.",
+      "link": "https://www.hdblog.it/google/articoli/n680501/gemini-notebook-immersive-audio-overviews/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-17T17:15:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude?",
-      "descrizione": "La Commissione europea obbliga Google a dare a ChatGPT, Claude e agli altri assistenti AI gli stessi privilegi di Gemini su Android. The post Gemini perde l’esclusiva su Android: arrivano ChatGPT e Claude? appeared first",
-      "link": "https://www.punto-informatico.it/gemini-perde-esclusiva-android-arrivano-chatgpt-claude/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T11:23:54+00:00",
+      "titolo": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "descrizione": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "fonte": "WIRED",
+      "data": "2026-12-17T18:16:09+00:00",
       "modello": "claude"
     },
     {
-      "titolo": "China's DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs",
-      "descrizione": "DeepSeek says V4.1-Flash-1214 was jointly trained on Nvidia and Huawei Ascend 950DT GPUs and adds computer use at the same price.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/deepseek-trained-its-newest-v4-1-flash-on-huaweis-ascend-950dt-alongside-nvidia-gpus-in-its-own-tests-the-model-now-writes-ascend-kernels-that-run-about-3-57x-faster-than-its-predecessor",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-15T11:05:00+00:00",
+      "titolo": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "descrizione": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "fonte": "WIRED",
+      "data": "2026-12-17T18:42:51+00:00",
       "modello": "altri"
     }
   ]
