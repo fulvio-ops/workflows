@@ -1,13 +1,21 @@
 {
-  "last_updated": "2026-12-18T12:52:29.833051+00:00",
+  "last_updated": "2026-12-18T22:02:45.693207+00:00",
   "items": [
     {
-      "titolo": "AI fuori controllo: l’allarme dell’ex ricercatrice di OpenAI",
-      "descrizione": "Jasmine Wang lancia l'allarme sui rischi dell'AI avanzata, i controlli delle aziende non sarebbero sufficienti a garantire la sicurezza. The post AI fuori controllo: l’allarme dell’ex ricercatrice di OpenAI appeared firs",
-      "link": "https://www.punto-informatico.it/ai-fuori-controllo-allarme-ex-ricercatrice-openai/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-18T12:45:42+00:00",
+      "titolo": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+      "descrizione": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+      "link": "https://www.zdnet.com/innovation/openai-smart-speaker-more-delays/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-18T17:52:09+00:00",
       "modello": "chatgpt"
+    },
+    {
+      "titolo": "GPT-6.3 Astra su Copilot: il nuovo modello nell’AI di Microsoft",
+      "descrizione": "Il modello di OpenAI arriva con un rollout graduale: Microsoft porta in Copilot (da Word a Excel e PowerPoint) il nuovo GPT-6.3 Astra. The post GPT-6.3 Astra su Copilot: il nuovo modello nell’AI di Microsoft appeared fir",
+      "link": "https://www.punto-informatico.it/gpt-6-3-astra-copilot-nuovo-modello-ai-microsoft/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T13:21:13+00:00",
+      "modello": "copilot"
     },
     {
       "titolo": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
@@ -18,19 +26,19 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Galaxy S27, la Dynamic Island di Samsung accoglierà ChatGPT, Claude e non solo",
-      "descrizione": "Nella terza beta della One UI 9.5 emergono nuovi riferimenti all'integrazione degli agenti AI (ChatGPT, Claude, Bixby e molti altri) nella risposta di Samsung alla Dynamic Island di Apple.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n680685/samsung-galaxy-s27-dynamic-island-ai-grafica/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T11:50:00+00:00",
+      "titolo": "Anthropic, 100 milioni di dollari per verificare le scoperte di Claude",
+      "descrizione": "Arriva Claude Conjectures, un archivio di scoperte scientifiche generate dall'AI. Previsti premi fino a 120.000 dollari per i ricercatori. The post Anthropic, 100 milioni di dollari per verificare le scoperte di Claude a",
+      "link": "https://www.punto-informatico.it/anthropic-100-milioni-dollari-verificare-scoperte-claude/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T16:20:43+00:00",
       "modello": "claude"
     },
     {
-      "titolo": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
-      "descrizione": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-18T12:10:00+00:00",
+      "titolo": "Mistral 5 Nano e Flash: la risposta europea alle AI cinesi",
+      "descrizione": "Due modelli a pesi aperti presentati in collaborazione con NVIDIA.",
+      "link": "https://www.hdblog.it/nvidia/articoli/n680629/mistral-5-nano-flash/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T15:45:00+00:00",
       "modello": "altri"
     }
   ]
