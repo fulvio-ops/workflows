@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-18T05:28:54.537471+00:00",
+  "last_updated": "2026-12-18T12:52:29.833051+00:00",
   "items": [
     {
-      "titolo": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "descrizione": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "fonte": "WIRED",
-      "data": "2026-12-17T18:16:09+00:00",
+      "titolo": "AI fuori controllo: l’allarme dell’ex ricercatrice di OpenAI",
+      "descrizione": "Jasmine Wang lancia l'allarme sui rischi dell'AI avanzata, i controlli delle aziende non sarebbero sufficienti a garantire la sicurezza. The post AI fuori controllo: l’allarme dell’ex ricercatrice di OpenAI appeared firs",
+      "link": "https://www.punto-informatico.it/ai-fuori-controllo-allarme-ex-ricercatrice-openai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T12:45:42+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Gemini Notebook, arrivano i podcast AI con musica e fino a 10 voci",
-      "descrizione": "I riepiloghi audio immersivi sono disponibili in beta.",
-      "link": "https://www.hdblog.it/google/articoli/n680501/gemini-notebook-immersive-audio-overviews/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T17:15:00+00:00",
+      "titolo": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+      "descrizione": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-16T16:04:42+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "descrizione": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "fonte": "WIRED",
-      "data": "2026-12-17T18:16:09+00:00",
+      "titolo": "Galaxy S27, la Dynamic Island di Samsung accoglierà ChatGPT, Claude e non solo",
+      "descrizione": "Nella terza beta della One UI 9.5 emergono nuovi riferimenti all'integrazione degli agenti AI (ChatGPT, Claude, Bixby e molti altri) nella risposta di Samsung alla Dynamic Island di Apple.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680685/samsung-galaxy-s27-dynamic-island-ai-grafica/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:50:00+00:00",
       "modello": "claude"
     },
     {
-      "titolo": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "descrizione": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "fonte": "WIRED",
-      "data": "2026-12-17T18:42:51+00:00",
+      "titolo": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+      "descrizione": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-18T12:10:00+00:00",
       "modello": "altri"
     }
   ]

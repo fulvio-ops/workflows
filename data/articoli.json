@@ -1,173 +1,173 @@
 {
-  "last_updated": "2026-12-18T05:28:50.123123+00:00",
+  "last_updated": "2026-12-18T12:52:25.542260+00:00",
   "items": [
     {
-      "titolo": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
-      "descrizione": "Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.",
-      "link": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
-      "fonte": "WIRED",
-      "data": "2026-12-17T20:47:10+00:00"
+      "titolo": "AI fuori controllo: l’allarme dell’ex ricercatrice di OpenAI",
+      "descrizione": "Jasmine Wang lancia l'allarme sui rischi dell'AI avanzata, i controlli delle aziende non sarebbero sufficienti a garantire la sicurezza. The post AI fuori controllo: l’allarme dell’ex ricercatrice di OpenAI appeared firs",
+      "link": "https://www.punto-informatico.it/ai-fuori-controllo-allarme-ex-ricercatrice-openai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T12:45:42+00:00"
     },
     {
-      "titolo": "Lutnick says smuggled Nvidia chips went from Dell and Supermicro to China",
-      "descrizione": "He also partially put the blame of export control failures to other members of the Trump administration.",
-      "link": "https://www.tomshardware.com/tech-industry/policy/lutnick-says-smuggled-nvidia-chips-went-from-dell-and-supermicro-to-china-commerce-secretary-tells-senators-that-chips-likely-did-not-go-directly-from-nvidia-to-megaspeed",
+      "titolo": "Researchers use AI to piece together a millennia-old Babylonian text",
+      "descrizione": "Professors have used AI models to dig deeper into history, uncovering an additional 20 percent of an epic about the destruction of Babylonia.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-use-ai-to-piece-together-a-millennia-old-babylonian-text-120-recovered-lines-suggest-the-epic-may-be-propaganda",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-17T20:30:00+00:00"
+      "data": "2026-12-18T12:30:00+00:00"
     },
     {
-      "titolo": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own",
-      "descrizione": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.",
-      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
-      "fonte": "WIRED",
-      "data": "2026-12-17T19:36:49+00:00"
-    },
-    {
-      "titolo": "Muse su WhatsApp, come funziona l’agente AI di Meta, come disattivarlo e come impedire l’uso dei nostri dati",
-      "descrizione": "Muse è disponibile per i maggiorenni attraverso l’applicazione per Android e iPhone, sul sito muse.ai e su WhatsApp, dove la distribuzione della funzione è graduale. Per iniziare a utilizzarlo occorre un account Meta. Po",
-      "link": "https://www.ilsole24ore.com/art/muse-whatsapp-come-funziona-l-agente-di-meta-come-disattivarlo-e-come-impedire-l-uso-nostri-dati-AJDxe4nC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-17T18:30:00+00:00"
-    },
-    {
-      "titolo": "Social network: divieto per i minori di 15 anni in Italia",
-      "descrizione": "Il Senato ha approvato definitivamente il divieto di accesso autonomo per i minori di 15 anni, ma non è chiaro quando entrerà in vigore. The post Social network: divieto per i minori di 15 anni in Italia appeared first o",
-      "link": "https://www.punto-informatico.it/social-network-divieto-minori-15-anni-italia/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T18:26:09+00:00"
-    },
-    {
-      "titolo": "Chrome si aggiorna: tutte le novità della versione 159 sui Googlebook",
-      "descrizione": "Un'esperienza più familiare.",
-      "link": "https://www.hdblog.it/google/articoli/n680618/googlebook-chrome-159-aggiornamento-novita-schede/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T18:20:00+00:00"
-    },
-    {
-      "titolo": "Samsung, altri 100 miliardi di dollari per le fabbriche di chip in Texas",
-      "descrizione": "Chip super avanzati ad almeno 2 nm e RAM HBM.",
-      "link": "https://www.hdblog.it/hardware/articoli/n680622/samsung-100-miliardi-fonderie-texas-hbm/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T18:10:00+00:00"
-    },
-    {
-      "titolo": "Compra un biglietto della lotteria e si ritrova proprietario di una Fiat Panda del 1982",
-      "descrizione": "Deve essere stata una bella soddisfazione avere tra le mani il biglietto vincente della lotteria che metteva in palio una FIAT Panda del 1982",
-      "link": "https://www.hdmotori.it/fiat-panda-34-vincita-lotteria/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T18:00:56+00:00"
-    },
-    {
-      "titolo": "Proton Drive: il cloud protetto dalla crittografia ora costa meno (-40%)",
-      "descrizione": "Proton Drive è la soluzione giusta per un cloud sicuro, con la protezione della crittografia, ecco la promo da attivare oggi per risparmiare. The post Proton Drive: il cloud protetto dalla crittografia ora costa meno (-4",
-      "link": "https://www.punto-informatico.it/proton-drive-il-cloud-protetto-dalla-crittografia-ora-costa-meno-40/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T17:50:36+00:00"
-    },
-    {
-      "titolo": "Targhe polacche, risarcimenti per 8 milioni in otto mesi: ora scattano i controlli online",
-      "descrizione": "Novità importanti per gli italiani che circolano con targhe straniere alle nostre latitudini. La verifica dell’assicurazione si può fare online",
-      "link": "https://www.hdmotori.it/targhe-polacche-come-verificare-assicurazione/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T17:30:43+00:00"
-    },
-    {
-      "titolo": "Physical Intelligence, Pi1 allunga l’autonomia dei robot: cosa sa fare",
-      "descrizione": "Il modello impara insieme linguaggio, immagini, video e azioni fisiche per affrontare compiti più lunghi.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n680509/physical-intelligence-pi1-robot-autonomia-compiti/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T17:30:00+00:00"
-    },
-    {
-      "titolo": "Microsoft fa dietro front su Outlook Classic: supporto prolungato almeno fino al 2035",
-      "descrizione": "Si potrà anche fare \"avanti e indietro\" tutte le volte che si vuole tra la nuova interfaccia e quella classica.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n680611/microsoft-outlook-classic-supporto-prolungato/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T17:25:00+00:00"
-    },
-    {
-      "titolo": "DNS pubblici: Cloudflare lascia il Belgio, Google si oppone",
-      "descrizione": "A differenza di Clouflare e Cisco, Google non chiuderà il resolver DNS 8.8.8.8 in Belgio, ma ha deciso di presentare appello contro l'ordine del tribunale. The post DNS pubblici: Cloudflare lascia il Belgio, Google si op",
-      "link": "https://www.punto-informatico.it/dns-pubblici-cloudflare-lascia-belgio-google-oppone/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T17:06:14+00:00"
-    },
-    {
-      "titolo": "NVIDIA GeForce NOW, arrivano otto nuovi giochi e non solo",
-      "descrizione": "Diversi giochi già compatibili ottengono miglioramenti in ambito DLSS e Ray Tracing.",
-      "link": "https://www.hdblog.it/nvidia/articoli/n680608/nvidia-geforce-now-nuovi-giochi-dlss-ray-tracing/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T17:05:00+00:00"
-    },
-    {
-      "titolo": "BYD Dolphin G DM-i, la piccola plug-in per l'Europa nasconde già qualche novità?",
-      "descrizione": "Pur essendo arrivata sul mercato europeo, la prima utilitaria ibrida di BYD continua a essere sottoposta a prove in Cina",
-      "link": "https://www.hdmotori.it/byd-dolphin-g-test-cina/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T17:00:05+00:00"
-    },
-    {
-      "titolo": "Gemini controlla il Mac anche gratis, ma l’Italia deve aspettare",
-      "descrizione": "Il controllo del Mac arriva agli utenti gratuiti in quattro mercati. L’Italia non è tra questi",
-      "link": "https://www.hdblog.it/google/articoli/n680367/gemini-mac-controllo-computer-gratis-mail-messaggi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T16:40:00+00:00"
-    },
-    {
-      "titolo": "Spotify permette di caricare i propri file audio e podcast",
-      "descrizione": "Spotify lancia gli upload di file audio e podcast su mobile e desktop. Si possono ascoltare ovunque, aggiungerli alle playlist e condividerli. The post Spotify permette di caricare i propri file audio e podcast appeared",
-      "link": "https://www.punto-informatico.it/spotify-permette-caricare-propri-file-audio-podcast/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T16:30:43+00:00"
-    },
-    {
-      "titolo": "Auto usate, la classifica delle preferite dagli italiani nel 2026: sorprese dalla Gen Z",
-      "descrizione": "L'analisi fotografa le preferenze degli automobilisti italiani sul mercato dell'usato: Fiat Panda è il modello più acquistato a livello nazionale, ma le scelte cambiano...",
-      "link": "https://www.hdmotori.it/auto-usate-classifica-preferite-italiani-2026/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T16:30:24+00:00"
-    },
-    {
-      "titolo": "Claude crea widget per il telefono: 4 esempi pronti da copiare",
-      "descrizione": "Claude può creare widget personalizzati per la schermata principale del telefono. Basta descrivere cosa si vuole vedere. The post Claude crea widget per il telefono: 4 esempi pronti da copiare appeared first on Punto Inf",
-      "link": "https://www.punto-informatico.it/claude-crea-widget-telefono-4-esempi-pronti-da-copiare/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-17T16:30:04+00:00"
-    },
-    {
-      "titolo": "MG prepara l’assalto all’Europa con un nuovo SUV, primi scatti della MGS7",
-      "descrizione": "Il marchio britannico sfiderà i colossi europei con un nuovo entusiasmante progetto che si inserirà nella gamma con il nome di MGS7",
-      "link": "https://www.hdmotori.it/mg-nuovo-suv-mgs7/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-17T16:00:16+00:00"
-    },
-    {
-      "titolo": "Lenovo could bring Nvidia's RTX Spark to its Legion gaming lineup",
-      "descrizione": "Lenovo could unveil the Legion 7n at its January 6 Tech World event, potentially giving RTX Spark its first dedicated Legion gaming laptop.",
-      "link": "https://www.tomshardware.com/laptops/gaming-laptops/lenovo-could-bring-nvidias-rtx-spark-to-its-legion-gaming-lineup-legion-7n-to-make-ces-2027-debut",
+      "titolo": "Mistral 5 Flash vies for the crown as top open AI model outside China with Nvidia’s help",
+      "descrizione": "Mistral 5 Flash and Nano, pretrained with Nvidia, score 40.4 and 35.6 on Artificial Analysis’ index, and Nano runs on one H100.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mistral-5-flash-vies-for-the-crown-as-top-open-ai-model-outside-china-with-nvidias-help-smaller-95b-nano-fits-on-a-single-h100-and-beats-mistrals-own-1t-flagship",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-17T15:59:48+00:00"
+      "data": "2026-12-18T12:10:00+00:00"
     },
     {
-      "titolo": "L’AI fa risparmiare 8 ore a settimana agli scienziati: lo studio di Google",
-      "descrizione": "Gli scienziati risparmiano otto ore a settimana grazie all’AI, ma la verifica resta un problema.",
-      "link": "https://www.hdblog.it/google/articoli/n680600/google-ai-scienza-ricerca-studio-tempo-risparmiato/",
+      "titolo": "Senate calls on Nvidia board members and general counsel to testify in China AI chip smuggling probe",
+      "descrizione": "Multiple members of the Nvidia board and its general counsel, Tim Teter, have been invited to the U.S. Senate Banking Committee to give public testimony on AI chip smuggling.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/senate-summons-nvidia-board-members-and-general-counsel-in-chip-smuggling-probe-bis-boss-jeffrey-kessler-also-called-to-give-testimony",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-18T12:00:00+00:00"
+    },
+    {
+      "titolo": "Poste Italiane down: impossibile accedere ai servizi in tutta Italia",
+      "descrizione": "La situazione attuale.",
+      "link": "https://www.hdblog.it/applicazioni/articoli/n680677/poste-italiane-down-cosa-succede/",
       "fonte": "HDblog.it",
-      "data": "2026-12-17T15:55:00+00:00"
+      "data": "2026-12-18T11:48:00+00:00"
     },
     {
-      "titolo": "Free vibe coded project brings GPU enhancement and 10x frame generation to movies and videos on PC",
-      "descrizione": "The free utility adds CUDA-based frame interpolation alongside NVIDIA's Video Effects SDK for both local and browser playback.",
-      "link": "https://www.tomshardware.com/software/video-editing-graphic-design/free-vibe-coded-project-brings-gpu-enhancement-and-10x-frame-generation-to-movies-and-videos-on-pc-mpc-hc-and-separate-browser-extension-work-on-hd-fhd-and-even-uhd",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-17T15:45:00+00:00"
+      "titolo": "HMD prepara Solo 2: ecco il nuovo smartphone economico con batteria da 7000mAh",
+      "descrizione": "Le prime immagini dello smartphone in arrivo a febbraio.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680702/hmd-solo-2-immagini-caratteristiche-quando/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:45:00+00:00"
     },
     {
-      "titolo": "Foxconn fires subsidiary employees for stealing Nvidia B200 GPUs",
-      "descrizione": "The theft has been going on for months and even involved employees working directly on the production line.",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+      "titolo": "Boeing Starliner-1: lancio previsto il 19 gennaio 2027",
+      "descrizione": "La missione Starliner-1 (senza equipaggio) prevede il lancio della navicella con un razzo Atlas V e il docking alla Stazione Spaziale Internazionale. The post Boeing Starliner-1: lancio previsto il 19 gennaio 2027 appear",
+      "link": "https://www.punto-informatico.it/boeing-starliner-1-lancio-previsto-19-gennaio-2027/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T11:42:20+00:00"
+    },
+    {
+      "titolo": "iPhone Air 2, doppia fotocamera posteriore ma probabilmente anche uno spessore maggiore",
+      "descrizione": "Apple potrebbe aver dovuto rinunciare a qualcosa in termini di spessore.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680705/iphone-air-2-doppia-fotocamera-posteriore/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:40:00+00:00"
+    },
+    {
+      "titolo": "Fastned sbarca a Malpensa: 8 colonnine da 400 kW al Terminal 1",
+      "descrizione": "Fastned apre a Vizzola Ticino, vicino al Terminal 1 di Malpensa, otto punti di ricarica fino a 400 kW alimentati da energia rinnovabile. La rete italiana sale a 33 siti.",
+      "link": "https://www.hdmotori.it/fastned-milano-malpensa-stazione-ricarica-ultrarapida-400-kw/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:30:35+00:00"
+    },
+    {
+      "titolo": "Open-source AI tool compresses agent logs 1.4x tighter and 34x faster than top non-AI rival by using a small LLM",
+      "descrizione": "Open-source ilogs uses a cut-down Qwen3 model to squeeze 1GB of AI agent logs to about 69MB on one Nvidia H100.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/voyage-ais-open-source-compressor-uses-a-small-llm-to-shrink-1gb-of-ai-agent-logs-to-about-69mb-in-minutes-on-one-nvidia-h100-gzip-leaves-about-233mb-but-finishes-in-seconds",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-17T15:15:00+00:00"
+      "data": "2026-12-18T11:30:00+00:00"
+    },
+    {
+      "titolo": "Googlebook, arriva un sistema più user-friendly per eseguire le app Linux",
+      "descrizione": "Si chiama Apps Lab, e permetterà di bypassare il Terminale.",
+      "link": "https://www.hdblog.it/google/articoli/n680703/googlebook-app-linux-android-apps-lab-terminale/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:25:00+00:00"
+    },
+    {
+      "titolo": "Galaxy S27 sempre più vicini: Samsung ottiene delle nuove certificazioni per i quattro",
+      "descrizione": "La prossima generazione di smartphone Samsung compare nei database di Indonesia e Singapore. I documenti rafforzano le indiscrezioni su una gamma composta da quattro modelli, ma non ne confermano i...",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680699/galaxy-s27-plus-pro-ultra-certificazioni-info/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:20:00+00:00"
+    },
+    {
+      "titolo": "Android e iPhone, la truffa degli investimenti che prende il controllo dello smartphone",
+      "descrizione": "Si chiama AuroraEx la falsa piattaforma di investimenti tramite cui vengono distribuiti due malware",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680696/android-iphone-truffa-investimenti-malware/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:10:00+00:00"
+    },
+    {
+      "titolo": "Gli Stati Uniti vietano l’importazione di auto cinesi fino al 2042",
+      "descrizione": "Via libera di Senato e Camera al Connected Vehicle Security Act: manca solo la firma di Trump, mentre il blocco attrae investimenti esteri ma divide l'industria.",
+      "link": "https://www.hdmotori.it/stati-uniti-vietano-importazione-auto-cinesi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T11:00:09+00:00"
+    },
+    {
+      "titolo": "Il lancio di GTA 6 è stato un record assoluto della storia dei videogiochi negli USA",
+      "descrizione": "La combo di questo e del remake di Zelda Ocarina of Time hanno contribuito a un record di spesa per l'intero settore.",
+      "link": "https://www.hdblog.it/games/articoli/n680698/gta-6-record-assoluto-lancio-storia-usa/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T10:55:00+00:00"
+    },
+    {
+      "titolo": "Aspira, lava e usa vapore a 230 gradi: arriva in Italia la nuova lavapavimenti Tineco",
+      "descrizione": "Tineco lancia Floor One i7 Vapor Pure, una lavapavimenti che combina aspirazione, lavaggio e pulizia a vapore. Fino a 100 minuti di autonomia e possiede un sistema automatico di pulizia e asciugatura...",
+      "link": "https://www.hdblog.it/home/articoli/n680693/tineco-nuova-lavapavimenti-cordless-vapore-prezzo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T10:40:00+00:00"
+    },
+    {
+      "titolo": "Enel Energia: indagine antitrust per possibili clausole vessatorie",
+      "descrizione": "L'autorità antitrust ha avviato un'istruttoria nei confronti di Enel Energia per possibili clausole vessatorie relative alla fornitura di elettricità e gas. The post Enel Energia: indagine antitrust per possibili clausol",
+      "link": "https://www.punto-informatico.it/enel-energia-indagine-antitrust-possibili-clausole-vessatorie/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T10:32:10+00:00"
+    },
+    {
+      "titolo": "Ferrari, dimissioni Vasseur: la reazione pungente di Montezemolo",
+      "descrizione": "L’exit di Frederic Vasseur continua a far discutere e agitare le notti di Maranello. Luca Cordero di Montezemolo non ha nascosto la propria delusione.",
+      "link": "https://www.hdmotori.it/ferrari-dimissioni-vasseur-reazione-montezemolo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T10:30:30+00:00"
+    },
+    {
+      "titolo": "Google Finance arriva su iPhone per gestire gli investimenti con l’AI",
+      "descrizione": "Google lancia l'app Google Finance per iPhone. Risposte AI con link alle fonti, portafogli, watchlist, grafici interattivi e notizie in tempo reale. The post Google Finance arriva su iPhone per gestire gli investimenti c",
+      "link": "https://www.punto-informatico.it/google-finance-arriva-su-iphone-per-gestire-gli-investimenti-con-lai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T10:29:03+00:00"
+    },
+    {
+      "titolo": "Lotteria degli Scontrini: vinti 5 milioni con una spesa di 56 euro",
+      "descrizione": "Assegnato il premio annuale da 5 milioni di euro della Lotteria degli Scontrini: al fortunato è bastata una spesa di soli 56,80 euro. The post Lotteria degli Scontrini: vinti 5 milioni con una spesa di 56 euro appeared f",
+      "link": "https://www.punto-informatico.it/lotteria-scontrini-vinti-5-milioni-spesa-56-euro/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T10:25:47+00:00"
+    },
+    {
+      "titolo": "Apple riporta negli USA un pezzo degli iPhone: accordo da 8,5 miliardi con Micron",
+      "descrizione": "Apple amplia la collaborazione con Micron per produrre negli Stati Uniti memorie LPDDR5X destinate ai propri modem. La produzione partirà nel 2028, mentre Micron investirà oltre un miliardo di...",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680689/apple-ram-prodotte-negli-usa-per-gli-iphone/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T10:15:00+00:00"
+    },
+    {
+      "titolo": "Samsung, alcuni Galaxy di qualche anno fa si riavviano installando app dal Play Store",
+      "descrizione": "A essere interessati sarebbero perlopiù dei Galaxy di qualche anno fa.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n680690/samsung-galaxy-riavvii-improvvisi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T10:10:00+00:00"
+    },
+    {
+      "titolo": "Dia, meno AI e più funzioni da browser come lo schermo diviso",
+      "descrizione": "The Browser Company rilancia Dia con Splits, lo schermo diviso che unisce pagine web, blocco note, chat AI e Autopilot. The post Dia, meno AI e più funzioni da browser come lo schermo diviso appeared first on Punto Infor",
+      "link": "https://www.punto-informatico.it/dia-meno-ai-piu-funzioni-browser-schermo-diviso/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T10:09:24+00:00"
+    },
+    {
+      "titolo": "OnePlus presenta un caricatore top di gamma: potentissimo, leggero e compatto",
+      "descrizione": "Fino a 140 W, tre porte, tecnologia GaN, compatibilità con i principali standard di ricarica rapida.",
+      "link": "https://www.hdblog.it/oneplus/articoli/n680687/oneplus-caricatore-gan-140-w-specifiche/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-18T10:05:00+00:00"
     }
   ]
 }
