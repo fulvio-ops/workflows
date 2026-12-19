@@ -1,6 +1,97 @@
 {
-  "last_updated": "2026-12-19T05:18:14.674525+00:00",
+  "last_updated": "2026-12-19T12:17:42.372270+00:00",
   "items": [
+    {
+      "titolo": "Meta apre la voce di Muse agli sviluppatori: oltre 200 voci via API",
+      "descrizione": "Il modello vocale di Muse si può integrare nelle app di terze parti.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n680638/meta-muse-realtime-voice-api-sviluppatori-prezzi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T11:15:00+00:00"
+    },
+    {
+      "titolo": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
+      "descrizione": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-19T11:05:00+00:00"
+    },
+    {
+      "titolo": "Hamilton simbolo Ferrari? Rispunta il bicolor Mercedes per la nuova Classe G",
+      "descrizione": "Lewis Hamilton ha fatto la storia della Mercedes in F1 e questa serie limitata di Classe G in suo onore certifica un legame indissolubile",
+      "link": "https://www.hdmotori.it/hamilton-simbolo-ferrari-mercedes-classe-g-bicolor/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T11:00:04+00:00"
+    },
+    {
+      "titolo": "ChatGPT Skydive arriva su Android, ma per ora non è un’app ufficiale",
+      "descrizione": "Un progetto indipendente permette di controllare lo smartphone con la voce.",
+      "link": "https://www.hdblog.it/android/articoli/n680752/chatgpt-skydive-android-joyride-porting-voce/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T10:15:00+00:00"
+    },
+    {
+      "titolo": "Volkswagen Golf Hybrid: la prova della full-hybrid da 170 CV",
+      "descrizione": "Volkswagen ha introdotto sulla Golf una nuova motorizzazione full-hybrid. Abbiamo provato la versione da 170 CV dotata di due motori elettrici che lavorano insieme per garantire consumi contenuti e...",
+      "link": "https://www.hdmotori.it/prove/volkswagen-golf-hybrid-la-prova-della-full-hybrid-da-170-cv/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T10:00:18+00:00"
+    },
+    {
+      "titolo": "Hanno ucciso l'Uomo Ragno, la serie sugli 883 in chiaro su Rai 2: le date di tutti gli episodi",
+      "descrizione": "La prima stagione della saga dedicata agli 883 in chiaro su Rai 2 a ridosso di Natale",
+      "link": "https://www.hdblog.it/spettacolo/articoli/n680304/hanno-ucciso-luomo-ragno-serie-883-episodi-rai-2/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T08:55:00+00:00"
+    },
+    {
+      "titolo": "Anthropic, 100 milioni per verificare le ipotesi scientifiche di Claude",
+      "descrizione": "Gli agenti AI hanno formulato centinaia di congetture ancora da verificare.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n680635/anthropic-claude-ipotesi-biologia-100-milioni/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T08:15:00+00:00"
+    },
+    {
+      "titolo": "YouTube Music, ora compaiono le etichette AI sui brani: manca un filtro",
+      "descrizione": "Le etichette annunciate a ottobre iniziano a comparire sui brani, ma non si possono filtrare.",
+      "link": "https://www.hdblog.it/google/articoli/n680645/youtube-music-etichette-ai-brani-filtro/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T07:45:00+00:00"
+    },
+    {
+      "titolo": "CMF Buds Pro 2: audio spaziale, 6 microfoni HD e cancellazione del rumore",
+      "descrizione": "Gli auricolari wireless CMF Buds Pro 2 by Nothing hanno la cancellazione attiva del rumore ibrida, 6 microfoni HD e audio spaziale. The post CMF Buds Pro 2: audio spaziale, 6 microfoni HD e cancellazione del rumore appea",
+      "link": "https://www.punto-informatico.it/cmf-buds-pro-2-audio-spaziale-6-microfoni-hd-cancellazione-rumore/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-19T07:27:28+00:00"
+    },
+    {
+      "titolo": "Edge, Copilot potrà accedere alla cronologia del browser: come funzionerà",
+      "descrizione": "Microsoft prepara una nuova opzione per gli utenti aziendali di Edge.",
+      "link": "https://www.hdblog.it/microsoft/articoli/n680644/microsoft-edge-copilot-cronologia-navigazione/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T07:15:00+00:00"
+    },
+    {
+      "titolo": "Opel, a 40 anni dal milionesimo esemplare la \"Corsa\" continua",
+      "descrizione": "Dal traguardo del 1986 alla sesta generazione: in Italia Opel Corsa unisce motori benzina, Hybrid a 48 V, Electric da 429 km e la nuova sportiva GSE da 281 CV.",
+      "link": "https://www.hdmotori.it/opel-corsa-40-anni-milionesimo-esemplare/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T06:30:13+00:00"
+    },
+    {
+      "titolo": "Meta Muse potrebbe arrivare nelle grandi aziende nel 2027: ecco i piani",
+      "descrizione": "Un documento interno indicherebbe i piani di Meta per AI, WhatsApp e dispositivi.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n680649/meta-muse-enterprise-ai-aziende-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-19T06:25:00+00:00"
+    },
+    {
+      "titolo": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
+      "descrizione": "Streaming live boxing, MMA, and global sports is more affordable when you use a DAZN promo code or leverage the latest Pay-Per-View free trial offers.",
+      "link": "https://www.wired.com/story/dazn-promo-code/",
+      "fonte": "WIRED",
+      "data": "2026-12-19T06:00:00+00:00"
+    },
     {
       "titolo": "Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case",
       "descrizione": "The split verdict in the trial of a special forces soldier who made more than $400,000 betting on Nicolás Maduro’s capture is a setback for federal efforts to police insider trading on prediction markets",
@@ -65,13 +156,6 @@
       "data": "2026-12-18T16:32:38+00:00"
     },
     {
-      "titolo": "Subaru prepara una sorpresa per Tokyo: sotto il telo potrebbe esserci la nuova BRZ",
-      "descrizione": "Sotto un telo nero potrebbe essere celata la nuova serie di Subaru BRZ. Scopriamo le ultime indiscrezioni che arrivano dal Giappone",
-      "link": "https://www.hdmotori.it/subaru-nuova-brz-tokyo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T16:30:38+00:00"
-    },
-    {
       "titolo": "Telefono in silenzioso? Il trucco di ChatGPT per farlo suonare",
       "descrizione": "Il telefono è da qualche parte in casa, in modalità silenziosa, e chiamarlo non serve a nulla. ChatGPT suggerisce un trucco che risolve il problema. The post Telefono in silenzioso? Il trucco di ChatGPT per farlo suonare",
       "link": "https://www.punto-informatico.it/telefono-silenzioso-trucco-chatgpt-farlo-suonare/",
@@ -84,90 +168,6 @@
       "link": "https://www.ilsole24ore.com/art/il-conto-rovescia-e-gia-partito-crittografia-oggi-e-scadenza-AJqoKVqC",
       "fonte": "Il Sole 24 ORE - Tecnologia",
       "data": "2026-12-18T16:20:01+00:00"
-    },
-    {
-      "titolo": "Nvidia's RTX 3070 Ti is officially back from the dead in a limited run",
-      "descrizione": "Gainward started selling a \"new\" RTX 3070 Ti in China, confirming previous rumors.",
-      "link": "https://www.tomshardware.com/pc-components/gpus/nvidias-rtx-3070-ti-is-officially-back-from-the-dead-in-a-limited-run-and-it-costs-more-than-the-rtx-5060",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-18T16:20:00+00:00"
-    },
-    {
-      "titolo": "Samsung domina un mercato globale delle RAM ancora in fortissima espansione",
-      "descrizione": "A livello globale i ricavi sono quasi quadruplicati, nonostante le spedizioni siano sostanzialmente stazionarie.",
-      "link": "https://www.hdblog.it/hardware/articoli/n680732/crisi-memorie-samsung-leader-mercato-dram/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T16:05:00+00:00"
-    },
-    {
-      "titolo": "Cupra prepara un nuovo SUV elettrico compatto: fino a 226 CV e oltre 420 km di autonomia",
-      "descrizione": "Cupra potrebbe presentare la Raval Delta entro fine 2027: base MEB+, motori fino a 226 CV e due batterie per sfidare Renault 4 E-Tech e Kia EV2 nel segmento B-SUV",
-      "link": "https://www.hdmotori.it/cupra-raval-delta-suv-elettrico-2027-anticipazioni/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T16:00:40+00:00"
-    },
-    {
-      "titolo": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "descrizione": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "fonte": "WIRED",
-      "data": "2026-12-18T16:00:00+00:00"
-    },
-    {
-      "titolo": "Ban per GTA 6, censurato in Cina per una bandiera di Taiwan",
-      "descrizione": "Le piattaforme cinesi bloccano gli streaming di GTA 6, per la presenza di una bandiera di Taiwan sulla facciata di un edificio di Vice City. The post Ban per GTA 6, censurato in Cina per una bandiera di Taiwan appeared f",
-      "link": "https://www.punto-informatico.it/ban-gta-6-censurato-cina-bandiera-taiwan/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-18T15:56:27+00:00"
-    },
-    {
-      "titolo": "Mistral 5 Nano e Flash: la risposta europea alle AI cinesi",
-      "descrizione": "Due modelli a pesi aperti presentati in collaborazione con NVIDIA.",
-      "link": "https://www.hdblog.it/nvidia/articoli/n680629/mistral-5-nano-flash/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T15:45:00+00:00"
-    },
-    {
-      "titolo": "Volvo cede a Geely il controllo di due fabbriche per oltre 500 milioni",
-      "descrizione": "Volvo rinuncia al controllo degli stabilimenti di Gand e Chengdu. Gli accordi con Geely cambiano la strategia produttiva del costruttore svedese",
-      "link": "https://www.hdmotori.it/volvo-cede-geely-fabbriche-belgio-cina/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T15:30:46+00:00"
-    },
-    {
-      "titolo": "La Russia vuole limitare il traffico verso i siti stranieri: ecco il nuovo piano anti VPN",
-      "descrizione": "Nuova stretta del Cremlino verso il web straniero.",
-      "link": "https://www.hdblog.it/mercato/articoli/n680718/russia-stop-vpn-siti-stranieri-limiti-internet/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T15:20:00+00:00"
-    },
-    {
-      "titolo": "Linux Mint 27 Adrien in download: tutte le novità della distro",
-      "descrizione": "La distro Linux Mint 27 Adrien è ufficialmente disponibile per il download con Cinnamon, Xfce e MATE: tante novità e supporto fino al 2031. The post Linux Mint 27 Adrien in download: tutte le novità della distro appeared",
-      "link": "https://www.punto-informatico.it/linux-mint-27-adrien-download-tutte-novita-distro/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-18T15:16:41+00:00"
-    },
-    {
-      "titolo": "Google Pixel 11a, miglioreranno chip, display e autonomia",
-      "descrizione": "Anche l'autonomia dovrebbe fare un bel passo avanti.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n680727/google-pixel-11a-leak-specifiche-processore/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T15:15:00+00:00"
-    },
-    {
-      "titolo": "Honda brevetta il mantenimento corsia su moto: la fa curvare da sola",
-      "descrizione": "Via libera USA al brevetto Honda US12780312B2 per un assistente di corsia moto con sterzo e freni, ma l'arrivo sulla produzione di serie non è previsto a breve.",
-      "link": "https://www.hdmotori.it/honda-brevetto-mantenimento-corsia-moto-curve/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-18T15:00:08+00:00"
-    },
-    {
-      "titolo": "Disney+: i 10 film da vedere prima di andare al cinema per Avengers Doomsday",
-      "descrizione": "Venerdì Avengers: Doomsday fa il suo debutto nei cinema degli Stati Uniti d’America, a distanza di due giorni dal lancio negli altri Paesi, Italia inclusa. Per Marvel la buona notizia è che i primi risultati sono a dir p",
-      "link": "https://www.punto-informatico.it/disney-i-10-film-da-vedere-prima-di-andare-al-cinema-per-avengers-doomsday/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-18T14:56:32+00:00"
     }
   ]
 }
