@@ -1,6 +1,48 @@
 {
-  "last_updated": "2026-12-20T12:25:53.348960+00:00",
+  "last_updated": "2026-12-20T21:39:54.617016+00:00",
   "items": [
+    {
+      "titolo": "US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List",
+      "descrizione": "Tokyo-based firms Ubitus, Visual Technology, and NHP Solution were added to the export control list, making it difficult, if not impossible, for them to purchase the most powerful Nvidia chips.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-20T16:31:45+00:00"
+    },
+    {
+      "titolo": "New PC power supplies include a built-in battery to keep your PC running during outages and blackouts",
+      "descrizione": "Taiwanese power supply specialist FSP has released a new range of EnerXCube PC PSUs designed to keep your desktop running after a power outage or blackout using a built-in LiFePO4 battery backup.",
+      "link": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-20T16:25:00+00:00"
+    },
+    {
+      "titolo": "Ukraine airdrops explosive ground robots from aerial drones to blow up Russian dugouts",
+      "descrizione": "The Ukrainians successfully recaptured over 300 square miles of territory with the help of these units.",
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-airdrops-explosive-ground-robots-from-aerial-drones-to-blow-up-russian-dugouts-10-month-operation-whale-recaptures-over-300-square-miles-across-a-45-mile-frontline",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-20T16:05:00+00:00"
+    },
+    {
+      "titolo": "Intel-backed open-source AV2 encoder is now available for testing",
+      "descrizione": "SVT-AV2 released, potential adopters can now evaluate AV2 encoder for viability.",
+      "link": "https://www.tomshardware.com/service-providers/streaming/intel-backed-open-source-av2-encoder-is-now-available-for-testing-aomedia-claims-av2-is-typically-30-percent-more-efficient-than-av1",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-20T15:28:38+00:00"
+    },
+    {
+      "titolo": "L'ex CEO di Volkswagen fa chiarezza: dagli errori sull'elettrico al ruolo di Musk",
+      "descrizione": "L’ex numero uno di Volkswagen torna a parlare del gruppo, critica Elon Musk e lancia un allarme sulla sovrapproduzione cinese di automobili",
+      "link": "https://www.hdmotori.it/herbert-diess-volkswagen-dichiarazioni/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T13:00:38+00:00"
+    },
+    {
+      "titolo": "Le giapponesi pronte a stupire al prossimo salone di Tokyo: concept dal passato e novità",
+      "descrizione": "Dal ritorno della Skyline alle Supra da oltre 1.300 CV, il salone giapponese promette concept spettacolari e anteprime attese dal 15 gennaio",
+      "link": "https://www.hdmotori.it/novita-jdm-salone-tokyo-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T13:00:06+00:00"
+    },
     {
       "titolo": "L’astrofotografia in tasca: DWARF mini è il telescopio smart più piccolo al mondo",
       "descrizione": "Con un peso inferiore al chilogrammo e un prezzo aggressivo, il DWARF mini rende l’astrofotografia davvero portatile",
@@ -21,6 +63,13 @@
       "link": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-20T12:10:00+00:00"
+    },
+    {
+      "titolo": "53 ore con una mano sulla Fiat 500 per portarsela a casa: il contest fa discutere",
+      "descrizione": "",
+      "link": "https://www.hdmotori.it/contest-fiat-500-mano/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T12:00:04+00:00"
     },
     {
       "titolo": "Scaldacqua a pompa di calore: perché 150 litri possono non bastare",
@@ -93,39 +142,11 @@
       "data": "2026-12-19T14:31:00+00:00"
     },
     {
-      "titolo": "MacBook Air (M5) in offerta su Amazon: è il portatile da prendere a Natale (13 o 15 pollici)",
-      "descrizione": "Su Amazon è possibile acquistare il MacBook Air con M5, nelle varianti da 13 e 15 pollici, in sconto: è il notebook da prendere a Natale.",
-      "link": "https://www.hdblog.it/portatili/offerte/n680771/macbook-air-m5-offerta-amazon-dic26/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T13:50:00+00:00"
-    },
-    {
-      "titolo": "I poggiatesta Audi leggeranno le onde cerebrali: il nuovo brevetto",
-      "descrizione": "Sensori EEG, telecamere e intelligenza artificiale per capire come si sente chi viaggia e modificare luci, sedili e musica in base al suo stato",
-      "link": "https://www.hdmotori.it/poggiatesta-audi-brevetto-onde-cerebrali/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T12:00:42+00:00"
-    },
-    {
-      "titolo": "Meta apre la voce di Muse agli sviluppatori: oltre 200 voci via API",
-      "descrizione": "Il modello vocale di Muse si può integrare nelle app di terze parti.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n680638/meta-muse-realtime-voice-api-sviluppatori-prezzi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T11:15:00+00:00"
-    },
-    {
       "titolo": "Free open-source tool revives Nvidia gaming laptops stuck at 210 MHz with impossible 752W power readings",
       "descrizione": "A free GitHub tool gets Nvidia GeForce laptop GPUs stuck at 210 MHz boosting again by working around false power readings.",
       "link": "https://www.tomshardware.com/pc-components/gpus/free-open-source-tool-revives-nvidia-gaming-laptops-stuck-at-210-mhz-with-impossible-752w-power-readings-workaround-needs-no-gpu-flashing-one-owners-game-went-from-15-27-fps-to-69-115-fps",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-19T11:05:00+00:00"
-    },
-    {
-      "titolo": "Hamilton simbolo Ferrari? Rispunta il bicolor Mercedes per la nuova Classe G",
-      "descrizione": "Lewis Hamilton ha fatto la storia della Mercedes in F1 e questa serie limitata di Classe G in suo onore certifica un legame indissolubile",
-      "link": "https://www.hdmotori.it/hamilton-simbolo-ferrari-mercedes-classe-g-bicolor/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T11:00:04+00:00"
     },
     {
       "titolo": "CMF Buds Pro 2: audio spaziale, 6 microfoni HD e cancellazione del rumore",
@@ -147,27 +168,6 @@
       "link": "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/",
       "fonte": "WIRED",
       "data": "2026-12-18T23:41:56+00:00"
-    },
-    {
-      "titolo": "Micron hits an eye-watering 86.7% gross margin after a 621% jump driven by increased memory pricing",
-      "descrizione": "Micron has announced its financial results, seeing revenue jump by 366 percent, but it doesn't sound like it's good news for AI buyers.",
-      "link": "https://www.tomshardware.com/pc-components/dram/micron-hits-an-eye-watering-86-7-percent-gross-margin-after-a-621-percent-jump-driven-by-increased-memory-pricing-company-is-already-sold-out-for-2027-and-half-of-2028",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-18T21:00:00+00:00"
-    },
-    {
-      "titolo": "Nvidia's board tells Congress it spoke with Trump admin a day after Jensen Huang resigned",
-      "descrizione": "Nvidia board members started talking to the Trump administration the day after Jensen Huang resigned as CEO and had no obvious replacement in mind.",
-      "link": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-18T20:02:02+00:00"
-    },
-    {
-      "titolo": "PS5 goes through intense cigarette smoking torture tests, PlayStation Portal shaken in bags of flour",
-      "descrizione": "After gamers complained about console overheating, Sony revealed some of its most interesting quality and reliability tests, including a cigarette smoking test, a dust test, intense vibration testing, and more.",
-      "link": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-18T17:16:44+00:00"
     }
   ]
 }
