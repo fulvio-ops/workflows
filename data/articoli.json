@@ -1,6 +1,76 @@
 {
-  "last_updated": "2026-12-20T05:08:06.146583+00:00",
+  "last_updated": "2026-12-20T12:25:53.348960+00:00",
   "items": [
+    {
+      "titolo": "L’astrofotografia in tasca: DWARF mini è il telescopio smart più piccolo al mondo",
+      "descrizione": "Con un peso inferiore al chilogrammo e un prezzo aggressivo, il DWARF mini rende l’astrofotografia davvero portatile",
+      "link": "https://www.ilsole24ore.com/art/l-astrofotografia-tasca-dwarf-mini-e-telescopio-smart-piu-piccolo-mondo-AJ1vRUlC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-20T12:21:43+00:00"
+    },
+    {
+      "titolo": "I gadget del 2026 hanno imparato a pensare. Ora devono rendersi utili",
+      "descrizione": "Dallo spazzolino che vede tra i denti agli occhiali che si comandano con un gesto, dieci novità raccontano l’anno in cui l’AI è entrata negli oggetti di tutti i giorni. Funziona meglio quando ha un compito preciso. Per i",
+      "link": "https://www.ilsole24ore.com/art/i-gadget-2026-hanno-imparato-pensare-ora-devono-rendersi-utili-AJQQJwgC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-20T12:20:47+00:00"
+    },
+    {
+      "titolo": "Unofficial GTA 6 Linux port clears 30 FPS",
+      "descrizione": "PengVIn has achieved a 97.2% playability rating on the community-run PortWatchVI GTA VI port tracker.",
+      "link": "https://www.tomshardware.com/video-games/pc-gaming/unofficial-gta-6-linux-port-clears-30-fps-could-let-gamers-play-the-game-on-handhelds-before-the-official-rockstar-release-project-marked-97-2-percent-playable",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-20T12:10:00+00:00"
+    },
+    {
+      "titolo": "Scaldacqua a pompa di calore: perché 150 litri possono non bastare",
+      "descrizione": "Due docce, uno scaldacqua da 150 litri e l’arrivo dell’inverno: cosa cambia con l’acqua di rete più fredda e come abbiamo risolto il problema.",
+      "link": "https://www.hdblog.it/lg/speciali/n680736/scaldacqua-pompa-calore-acqua-calda-inverno/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T09:55:00+00:00"
+    },
+    {
+      "titolo": "Gmail, Google ci ripensa: resta la funzione Invia come",
+      "descrizione": "Google manterrà il supporto agli indirizzi esterni per inviare email.",
+      "link": "https://www.hdblog.it/google/articoli/n680747/gmail-google-invia-come-indirizzi-esterni/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T09:25:00+00:00"
+    },
+    {
+      "titolo": "Produttività su Windows: ecco Tools3000, la suite gratuita che consuma poca RAM",
+      "descrizione": "Salva appunti al riavvio, ricerca nel testo dei file e traduzione a schermo",
+      "link": "https://www.hdblog.it/windows-os/guide/n680557/tools3000-app-produttivita-windows/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T08:55:00+00:00"
+    },
+    {
+      "titolo": "Lascia la macchina per un cambio gomme, la concessionaria la rivende",
+      "descrizione": "Il musicista britannico TOMI denuncia sui social la scomparsa della sua auto, affidata a un concessionario per sostituire gli pneumatici",
+      "link": "https://www.hdmotori.it/concessionaria-rivende-auto-cambio-gomme/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T08:30:33+00:00"
+    },
+    {
+      "titolo": "TP-Link cambia nome negli USA: nasce Arqorem: cosa cambia",
+      "descrizione": "La società americana cambia nome, ma TP-Link e Tapo restano.",
+      "link": "https://www.hdblog.it/hardware/articoli/n680748/tp-link-arqorem-nome-usa-router-tapo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T08:25:00+00:00"
+    },
+    {
+      "titolo": "Cloud senza abbonamento: paghi una volta per sempre con Internxt",
+      "descrizione": "Grazie ai piani a vita di Internxt, oggi in offerta speciale a prezzi incredibili, ottieni il tuo personale spazio cloud senza abbonamento. The post Cloud senza abbonamento: paghi una volta per sempre con Internxt appear",
+      "link": "https://www.punto-informatico.it/cloud-senza-abbonamento-paghi-una-volta-per-sempre-con-internxt/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-20T07:00:49+00:00"
+    },
+    {
+      "titolo": "Giovani alla guida: cresce la prudenza, ma resistono i comportamenti ad alto rischio",
+      "descrizione": "L'Osservatorio Autostrade per l'Italia e Skuola.net registra progressi su smartphone e velocità, ma evidenzia l'aumento di stanchezza e guida in stato alterato.",
+      "link": "https://www.hdmotori.it/giovani-guida-comportamenti/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-20T07:00:25+00:00"
+    },
     {
       "titolo": "Asus ROG Strix XG259QWPG Ace 25-inch OLED eSports gaming monitor review: FHD at 540 Hz",
       "descrizione": "The Asus ROG Strix XG259QWPG Ace is an eSports competition display built around a 25-inch Tandem WOLED FHD panel with 540 Hz. With special color modes and a unique feature set, it’s ready to take on and serve the most sk",
@@ -58,53 +128,11 @@
       "data": "2026-12-19T11:00:04+00:00"
     },
     {
-      "titolo": "ChatGPT Skydive arriva su Android, ma per ora non è un’app ufficiale",
-      "descrizione": "Un progetto indipendente permette di controllare lo smartphone con la voce.",
-      "link": "https://www.hdblog.it/android/articoli/n680752/chatgpt-skydive-android-joyride-porting-voce/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T10:15:00+00:00"
-    },
-    {
-      "titolo": "Volkswagen Golf Hybrid: la prova della full-hybrid da 170 CV",
-      "descrizione": "Volkswagen ha introdotto sulla Golf una nuova motorizzazione full-hybrid. Abbiamo provato la versione da 170 CV dotata di due motori elettrici che lavorano insieme per garantire consumi contenuti e...",
-      "link": "https://www.hdmotori.it/prove/volkswagen-golf-hybrid-la-prova-della-full-hybrid-da-170-cv/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T10:00:18+00:00"
-    },
-    {
-      "titolo": "Hanno ucciso l'Uomo Ragno, la serie sugli 883 in chiaro su Rai 2: le date di tutti gli episodi",
-      "descrizione": "La prima stagione della saga dedicata agli 883 in chiaro su Rai 2 a ridosso di Natale",
-      "link": "https://www.hdblog.it/spettacolo/articoli/n680304/hanno-ucciso-luomo-ragno-serie-883-episodi-rai-2/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T08:55:00+00:00"
-    },
-    {
-      "titolo": "Anthropic, 100 milioni per verificare le ipotesi scientifiche di Claude",
-      "descrizione": "Gli agenti AI hanno formulato centinaia di congetture ancora da verificare.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n680635/anthropic-claude-ipotesi-biologia-100-milioni/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T08:15:00+00:00"
-    },
-    {
-      "titolo": "YouTube Music, ora compaiono le etichette AI sui brani: manca un filtro",
-      "descrizione": "Le etichette annunciate a ottobre iniziano a comparire sui brani, ma non si possono filtrare.",
-      "link": "https://www.hdblog.it/google/articoli/n680645/youtube-music-etichette-ai-brani-filtro/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T07:45:00+00:00"
-    },
-    {
       "titolo": "CMF Buds Pro 2: audio spaziale, 6 microfoni HD e cancellazione del rumore",
       "descrizione": "Gli auricolari wireless CMF Buds Pro 2 by Nothing hanno la cancellazione attiva del rumore ibrida, 6 microfoni HD e audio spaziale. The post CMF Buds Pro 2: audio spaziale, 6 microfoni HD e cancellazione del rumore appea",
       "link": "https://www.punto-informatico.it/cmf-buds-pro-2-audio-spaziale-6-microfoni-hd-cancellazione-rumore/",
       "fonte": "Punto Informatico",
       "data": "2026-12-19T07:27:28+00:00"
-    },
-    {
-      "titolo": "Edge, Copilot potrà accedere alla cronologia del browser: come funzionerà",
-      "descrizione": "Microsoft prepara una nuova opzione per gli utenti aziendali di Edge.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n680644/microsoft-edge-copilot-cronologia-navigazione/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T07:15:00+00:00"
     },
     {
       "titolo": "DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027",
@@ -140,34 +168,6 @@
       "link": "https://www.tomshardware.com/video-games/playstation/ps5-goes-through-intense-cigarette-smoking-torture-tests-playstation-portal-shaken-in-bags-of-flour-sony-shares-qa-process-in-response-to-console-overheating-concerns-but-still-doesnt-address-gta-6-overheating-complaints",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-18T17:16:44+00:00"
-    },
-    {
-      "titolo": "Con l’AI il lavoro non sparisce: si sposta verso tecnologia, campi e ospedali",
-      "descrizione": "Il rapporto sul futuro del lavoro del Wef indica un saldo positivo per quasi 90 milioni di posti che saranno creati in cinque anni: a emergere sono le competenze legate all’AI e alle energie rinnovabili, ma anche i mesti",
-      "link": "https://www.ilsole24ore.com/art/con-l-ai-lavoro-non-sparisce-si-sposta-tecnologia-campi-e-ospedali-AJwhbaqC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-18T17:05:15+00:00"
-    },
-    {
-      "titolo": "ChatGPT con videochat live: come funziona GPT-Live-1.2",
-      "descrizione": "OpenAI lancia GPT-Live-1.2. ChatGPT ora capisce video e schermo del telefono nella modalità vocale. Cosa cambia. The post ChatGPT con videochat live: come funziona GPT-Live-1.2 appeared first on Punto Informatico .",
-      "link": "https://www.punto-informatico.it/chatgpt-videochat-live-come-funziona-gpt-live-1-2/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-18T16:47:27+00:00"
-    },
-    {
-      "titolo": "La connessione globale dipende dal Mediterraneo: l’Europa si affida all’Italia",
-      "descrizione": "L’incrocio dei cavi sottomarini sui fondali del mar Mediterraneo affida al nostro Paese un ruolo strategico, ora riconosciuto anche dall’Unione europea che ha affidato la guida dell’hub regionale dei cavi. È un primo pas",
-      "link": "https://www.ilsole24ore.com/art/la-connessione-globale-dipende-mediterraneo-l-europa-si-affida-all-italia-AJ6b7WqC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-18T16:32:38+00:00"
-    },
-    {
-      "titolo": "Telefono in silenzioso? Il trucco di ChatGPT per farlo suonare",
-      "descrizione": "Il telefono è da qualche parte in casa, in modalità silenziosa, e chiamarlo non serve a nulla. ChatGPT suggerisce un trucco che risolve il problema. The post Telefono in silenzioso? Il trucco di ChatGPT per farlo suonare",
-      "link": "https://www.punto-informatico.it/telefono-silenzioso-trucco-chatgpt-farlo-suonare/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-18T16:30:07+00:00"
     }
   ]
 }

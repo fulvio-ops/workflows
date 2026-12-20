@@ -1,21 +1,13 @@
 {
-  "last_updated": "2026-12-20T05:08:09.347470+00:00",
+  "last_updated": "2026-12-20T12:25:56.492721+00:00",
   "items": [
     {
-      "titolo": "I poggiatesta Audi leggeranno le onde cerebrali: il nuovo brevetto",
-      "descrizione": "Sensori EEG, telecamere e intelligenza artificiale per capire come si sente chi viaggia e modificare luci, sedili e musica in base al suo stato",
-      "link": "https://www.hdmotori.it/poggiatesta-audi-brevetto-onde-cerebrali/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T12:00:42+00:00",
+      "titolo": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "descrizione": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "fonte": "WIRED",
+      "data": "2026-12-20T10:30:00+00:00",
       "modello": "chatgpt"
-    },
-    {
-      "titolo": "Edge, Copilot potrà accedere alla cronologia del browser: come funzionerà",
-      "descrizione": "Microsoft prepara una nuova opzione per gli utenti aziendali di Edge.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n680644/microsoft-edge-copilot-cronologia-navigazione/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T07:15:00+00:00",
-      "modello": "copilot"
     },
     {
       "titolo": "Google Helium: efficienza e velocità nelle attività agentiche",
@@ -26,11 +18,11 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic, 100 milioni per verificare le ipotesi scientifiche di Claude",
-      "descrizione": "Gli agenti AI hanno formulato centinaia di congetture ancora da verificare.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n680635/anthropic-claude-ipotesi-biologia-100-milioni/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-19T08:15:00+00:00",
+      "titolo": "Anthropic, 100 milioni di dollari per verificare le scoperte di Claude",
+      "descrizione": "Arriva Claude Conjectures, un archivio di scoperte scientifiche generate dall'AI. Previsti premi fino a 120.000 dollari per i ricercatori. The post Anthropic, 100 milioni di dollari per verificare le scoperte di Claude a",
+      "link": "https://www.punto-informatico.it/anthropic-100-milioni-dollari-verificare-scoperte-claude/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-18T16:20:43+00:00",
       "modello": "claude"
     },
     {
