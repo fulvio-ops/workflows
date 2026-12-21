@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-21T05:45:50.885470+00:00",
+  "last_updated": "2026-12-21T15:31:12.222169+00:00",
   "items": [
     {
-      "titolo": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "descrizione": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "fonte": "WIRED",
-      "data": "2026-12-20T10:30:00+00:00",
+      "titolo": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes — Rozz Games also complains of abuse and threats from the vibe coding community",
+      "descrizione": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-21T15:17:49+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google Helium: efficienza e velocità nelle attività agentiche",
-      "descrizione": "Gemini Helium è il nuovo modello di Google che offre prestazioni superiori al precedente Hydrogen nella programmazione agentica con costi inferiori. The post Google Helium: efficienza e velocità nelle attività agentiche",
-      "link": "https://www.punto-informatico.it/google-helium-efficienza-velocita-attivita-agentiche/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-19T11:09:26+00:00",
+      "titolo": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
+      "descrizione": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
+      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-16T16:04:42+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Dev makes a better Bambu Lab print watcher that doesn’t use AI to stop failed prints",
-      "descrizione": "SeedSigner lead developer asked Claude to make him a 3D print watcher that matches a simulated print with the real camera footage on his P1S.",
-      "link": "https://www.tomshardware.com/3d-printing/dev-makes-a-better-bambu-lab-print-watcher-that-doesnt-use-ai-to-stop-failed-prints-3d-print-monitor-uses-simulated-g-code-and-computer-vision-to-match-real-world-geometry",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-20T14:50:00+00:00",
+      "titolo": "Anthropic blocca la ricerca AI con Claude per sicurezza",
+      "descrizione": "Anthropic bloccherà la ricerca AI con la prossima versione di Opus, in quanto non vuole consentire l'uso di Claude per sviluppare modelli più potenti. The post Anthropic blocca la ricerca AI con Claude per sicurezza appe",
+      "link": "https://www.punto-informatico.it/anthropic-blocca-ricerca-ai-claude-sicurezza/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-21T12:21:53+00:00",
       "modello": "claude"
     },
     {
-      "titolo": "AMD runs DeepSeek’s 763-billion-parameter AI model on a single 192GB Ryzen chip",
-      "descrizione": "AMD says a 192GB Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at up to 32 tokens per second with its lookup table on an SSD.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amd-runs-deepseeks-massive-763-billion-parameter-flash-ai-model-on-a-single-192gb-ryzen-chip-by-keeping-a-135gb-lookup-table-on-the-ssd-hits-up-to-32-tokens-per-second-with-a-drafter",
+      "titolo": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD — claims 6 tokens per second with just 32GB of RAM",
+      "descrizione": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-20T12:50:00+00:00",
+      "data": "2026-12-21T15:10:00+00:00",
       "modello": "altri"
     }
   ]
