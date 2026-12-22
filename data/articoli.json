@@ -1,173 +1,173 @@
 {
-  "last_updated": "2026-12-22T00:40:35.798956+00:00",
+  "last_updated": "2026-12-22T14:09:02.633171+00:00",
   "items": [
     {
-      "titolo": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "descrizione": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "titolo": "Custom AI chips projected to outsell AI GPUs for the first time in 2027, report claims — Nvidia and Google to consume 71.9% of global HBM memory demand",
+      "descrizione": "Shipments of custom AI accelerators from hyperscalers set to surpass shipments of AI GPUs from AMD and Nvidia in 2027, according to DigiTimes Research.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/google-tpus-will-close-in-on-nvidias-hbm-share-for-ai-accelerators-next-year-report-claims-the-two-companies-will-consume-71-9-percent-of-global-hbm-supply-in-2027",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-22T13:40:00+00:00"
+    },
+    {
+      "titolo": "Geely a Bruxelles: dalla berlina a 800 V al fuoristrada da 5 metri, le novità",
+      "descrizione": "Due anteprime per Geely al Salone di Bruxelles 2027: la nuova berlina elettrica E281 e il fuoristrada Project KO11, affiancati dai modelli già presenti in gamma.",
+      "link": "https://www.hdmotori.it/geely-salone-bruxelles-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T13:00:37+00:00"
+    },
+    {
+      "titolo": "Amazon goes nuclear with deal for 12 small modular reactors for AI data centers — up to 960 MW project is Amazon's third nuclear deal toward its 5 GW goal",
+      "descrizione": "The deal looks at the feasibility of deploying SMRs to add up to 960 megawatts of capacity to Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/amazon-goes-nuclear-with-deal-for-12-small-modular-reactors-for-ai-data-centers-up-to-960-mw-project-is-amazons-third-nuclear-deal-toward-its-5-gw-goal",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-22T12:55:42+00:00"
+    },
+    {
+      "titolo": "Jaguar I-Pace, la ricarica viene limitata per il rischio incendi: fino a 40 km in meno",
+      "descrizione": "Jaguar renderà permanente il limite di ricarica della batteria di alcune I-Pace. Sulle vetture con maggiore chilometraggio scenderà fino all'80%",
+      "link": "https://www.hdmotori.it/jaguar-i-pace-limite-ricarica-richiamo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T12:30:43+00:00"
+    },
+    {
+      "titolo": "Decoy hard drive stuffed with a GPS tracker and encrypted 4K MrBeast videos unmasks suspected Chinese operatives — five-month sting unravels months-long Signal tip line hijack",
+      "descrizione": "Chinese intelligence operatives allegedly hijacked The Intercept’s confidential Signal tip line for months via a username vulnerability to steal U.S. intelligence secrets, according to a five-month counter-espionage inve",
+      "link": "https://www.tomshardware.com/tech-industry/cyber-security/decoy-hard-drive-stuffed-with-encrypted-4k-mrbeast-videos-and-a-gps-tracker-unmasks-suspected-chinese-operatives-five-month-sting-unravels-months-long-signal-tip-line-hijack",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-22T12:26:36+00:00"
+    },
+    {
+      "titolo": "Chiave BitLocker persa: GPT-6.3 Astra ha sbloccato un PC ASUS",
+      "descrizione": "Un PC bloccato da BitLocker dopo un reset del BIOS sarebbe stato sbloccato con l'aiuto di GPT-6.3 Astra. Quali sono i limiti del metodo. The post Chiave BitLocker persa: GPT-6.3 Astra ha sbloccato un PC ASUS appeared fir",
+      "link": "https://www.punto-informatico.it/chiave-bitlocker-persa-gpt-6-3-astra-ha-sbloccato-un-pc-asus/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-22T12:26:20+00:00"
+    },
+    {
+      "titolo": "Internet di casa e streaming insieme: si possono risparmiare fino a 360 euro all'anno",
+      "descrizione": "Secondo un'analisi di segugio.it, alcune offerte che combinano connessione internet e piattaforme streaming permettono di risparmiare centinaia di euro rispetto agli abbonamenti separati. Ma la...",
+      "link": "https://www.hdblog.it/mobile/articoli/n680997/streaming-e-internet-pacchetto-convenienza/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T12:15:00+00:00"
+    },
+    {
+      "titolo": "NVIDIA-Hugging Face, sarà la Commissione Europea a valutare l'acquisizione",
+      "descrizione": "L'ha richiesto NVIDIA: una singola procedura europea invece di tre nazionali. I Paesi coinvolti (tra cui l'Italia) non hanno obiettato.",
+      "link": "https://www.hdblog.it/nvidia/articoli/n680998/nvidia-hugging-face-esame-commissione-europea/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T12:05:00+00:00"
+    },
+    {
+      "titolo": "Xpeng lancia in Cina i robotaxi YOYO con guida autonoma di Livello 4",
+      "descrizione": "Il servizio di guida autonoma di Livello 4 apre ai cittadini tra test con conducente di sicurezza, chip Turing e architettura senza LiDAR.",
+      "link": "https://www.hdmotori.it/xpeng-robotaxi-yoyo-cina/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T12:00:30+00:00"
+    },
+    {
+      "titolo": "Binance: passaggio alla crittografia post-quantistica",
+      "descrizione": "Binance ha annunciato che effettuerà il passaggio agli algoritmi crittografici post-quantistici per la sua infrastruttura entro il 31 gennaio 2027. The post Binance: passaggio alla crittografia post-quantistica appeared",
+      "link": "https://www.punto-informatico.it/fintech/criptovalute/binance-passaggio-crittografia-post-quantistica/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-22T11:52:30+00:00"
+    },
+    {
+      "titolo": "36-year-old Macintosh Classic survives two years on a Canadian roof through rain, snow, and 100°F+ summers — boots right where it sat via extension cord and passes full hardware diagnostics",
+      "descrizione": "A retro tech YouTuber puts a Macintosh Classic to the test, leaving it to the Canadian weather for two years.",
+      "link": "https://www.tomshardware.com/desktops/36-year-old-macintosh-classic-survives-two-years-on-a-canadian-roof-through-rain-snow-and-100-f-summers-boots-right-where-it-sat-via-extension-cord-and-passes-full-hardware-diagnostics",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-22T11:50:00+00:00"
+    },
+    {
+      "titolo": "Congress unanimously passes three-bill China AI chip crackdown",
+      "descrizione": "Congress unanimously approves tighter semiconductor export controls, puts President Trump in a difficult position amid trade negotiations with China.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/congress-unanimously-passes-three-bill-china-ai-chip-crackdown-package-targets-asml-chipmaking-tools-adds-smuggling-safeguards-and-curbs-trumps-license-power",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-22T11:25:00+00:00"
+    },
+    {
+      "titolo": "Gemini e Xbox Game Pass, l'Antitrust indaga: nel mirino i limiti degli abbonamenti",
+      "descrizione": "L'Autorità vuole verificare se Google e Microsoft abbiano rispettato i diritti dei consumatori nel modificare i propri servizi digitali. Le indagini riguardano i limiti di utilizzo di Gemini e quelli...",
+      "link": "https://www.hdblog.it/google/articoli/n680994/gemini-xbox-game-pass-indagine-antitrust-perche/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T11:20:00+00:00"
+    },
+    {
+      "titolo": "Apple non dimentica i vecchi Mac: nuovi update di sicurezza per 4 versioni di macOS",
+      "descrizione": "Golden Gate 27.3.1, Tahoe 26.7.5, Sequoia 15.8.5 e Sonoma 14.8.10 correggono vulnerabilità legate alla sicurezza delle connessioni. La versione più recente risolve anche un problema di privacy in...",
+      "link": "https://www.hdblog.it/portatili/articoli/n680992/macos-aggiornamenti-sicurezza-2731/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T11:10:00+00:00"
+    },
+    {
+      "titolo": "Parco auto europeo sempre più vecchio: in Italia quasi 42 milioni di vetture",
+      "descrizione": "I dati ACEA fotografano un’Europa con quasi 260 milioni di auto, un'età media salita a 13 anni e una transizione elettrica ancora marginale.",
+      "link": "https://www.hdmotori.it/parco-auto-europeo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T11:00:33+00:00"
+    },
+    {
+      "titolo": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "descrizione": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
       "fonte": "WIRED",
-      "data": "2026-12-21T21:52:38+00:00"
+      "data": "2026-12-22T11:00:00+00:00"
     },
     {
-      "titolo": "The 13 Best Gifts for the Techie in Your Life (2026)",
-      "descrizione": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
-      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
-      "fonte": "WIRED",
-      "data": "2026-12-21T20:15:00+00:00"
-    },
-    {
-      "titolo": "Galaxy Watch 7 e Ultra, è l'ora dell'aggiornamento globale a One UI 9 Watch: le novità",
-      "descrizione": "Dopo la Corea del Sud, l'update comincia ad arrivare sul mercato globale.",
-      "link": "https://www.hdblog.it/indossabili/articoli/n680917/samsung-galaxy-watch-7-ultra-one-ui-9-novita-ita/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T18:05:00+00:00"
-    },
-    {
-      "titolo": "Il contadino che corre più veloce di Kimi Antonelli, record impressionante",
-      "descrizione": "Si chiama Ilario Baldazzi ed è riuscito ad abbassare a Imola di quasi tre decimi il primato del campione del mondo F1, Kimi Antonelli.",
-      "link": "https://www.hdmotori.it/contadino-piu-veloce-kimi-antonelli-record/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T17:30:58+00:00"
-    },
-    {
-      "titolo": "Stufette elettriche e prese smart? Ecco perché è meglio evitare",
-      "descrizione": "Se avete bisogno di controllare da remoto la stufetta elettrica, è decisamente consigliabile comprarne una con componenti smart integrati.",
-      "link": "https://www.hdblog.it/domotica/articoli/n680910/stufette-elettriche-e-prese-smart-ecco-perche-e-meglio-evitare/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T17:25:00+00:00"
-    },
-    {
-      "titolo": "Superbollo 2027: quali auto non lo pagano più e chi risparmia",
-      "descrizione": "La commissione Bilancio della Camera approva l'emendamento alla manovra 2027: la soglia sale da 185 a 200 kW. Esenti oltre 81 mila auto, sconti fino a 300 euro.",
-      "link": "https://www.hdmotori.it/superbollo-2027-taglio-soglia-200-kw-esenzioni-sconti/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T17:00:33+00:00"
-    },
-    {
-      "titolo": "Instinct è il primo agente AI con accesso agli annunci Amazon",
-      "descrizione": "Instinct è il primo assistente AI di terze parti con un'integrazione Amazon approvata. Consiglia prodotti dal catalogo. The post Instinct è il primo agente AI con accesso agli annunci Amazon appeared first on Punto Infor",
-      "link": "https://www.punto-informatico.it/instinct-primo-agente-ai-accesso-annunci-amazon/",
+      "titolo": "CEO Coinbase: la speculazione con le criptovalute è finita",
+      "descrizione": "Il numero uno di Coinbase annuncia una svolta: meno speculazione sulle crypto e più servizi basati sull'AI nel futuro dell'exchange. The post CEO Coinbase: la speculazione con le criptovalute è finita appeared first on P",
+      "link": "https://www.punto-informatico.it/fintech/criptovalute/ceo-coinbase-speculazione-criptovalute-finita/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-21T16:59:56+00:00"
+      "data": "2026-12-22T10:57:17+00:00"
     },
     {
-      "titolo": "FSP propone un alimentatore per PC desktop con sistema UPS integrato",
-      "descrizione": "Fino a 15 minuti di autonomia per chiudere in sicurezza il proprio lavoro (o reggere a un blackout particolarmente rapido).",
-      "link": "https://www.hdblog.it/hardware/articoli/n680905/alimentatore-atx-ups-fsp-batterie-integrate/",
+      "titolo": "GPUScope è una falla dei browser talmente ampollosa che sembra impossibile",
+      "descrizione": "In effetti fino all'anno scorso lo sarebbe stato, ma con l'intelligenza artificiale è quasi triviale.",
+      "link": "https://www.hdblog.it/windows/articoli/n680989/gpuscope-falla-browser-gpu-ai-modello/",
       "fonte": "HDblog.it",
-      "data": "2026-12-21T16:35:00+00:00"
+      "data": "2026-12-22T10:55:00+00:00"
     },
     {
-      "titolo": "ChatGPT aggiunge la sua firma a ogni link condiviso: come impedirlo",
-      "descrizione": "ChatGPT aggiunge automaticamente il parametro utm_source=chatgpt.com ai link condivisi. Come rimuovere il codice di tracciamento. The post ChatGPT aggiunge la sua firma a ogni link condiviso: come impedirlo appeared firs",
-      "link": "https://www.punto-informatico.it/chatgpt-traccia-link-condivisi-come-ottenere-url-puliti/",
+      "titolo": "Samsung al CES di Las Vegas con una TV basata sull'intelligenza artificiale",
+      "descrizione": "Un video teaser ripercorre le principali innovazioni di Samsung nel settore TV.",
+      "link": "https://www.hdblog.it/tv/articoli/n680983/samsung-smart-tv-ai-ces-2027-novita/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T10:40:00+00:00"
+    },
+    {
+      "titolo": "Anche X diventa di vetro: ecco la nuova interfaccia per iPhone",
+      "descrizione": "Scocca l'ora X anche per X: arriva il Liquid Glass.",
+      "link": "https://www.hdblog.it/apple/articoli/n680977/x-twitter-iphone-liquid-glass-aggiornamento-ui/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T10:31:00+00:00"
+    },
+    {
+      "titolo": "Google Antigravity arriva su Android e iPhone: gli agenti AI lavorano anche a PC spento",
+      "descrizione": "Google Antigravity debutta su Android, iPhone e iPad. Gli agenti AI possono lavorare anche a PC spento, ma l'app non è ancora disponibile in Italia.",
+      "link": "https://www.hdblog.it/amazon/articoli/n680971/google-antigravity-app-android-iphone-agenti-ai/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T10:20:00+00:00"
+    },
+    {
+      "titolo": "Su PlayStation 5 arriva anche Windows 11, ma serve il jailbreak",
+      "descrizione": "Nativo, beninteso: niente emulazione o layer di compatibilità. Nonostante il progetto sia acerbo, è già molto promettente.",
+      "link": "https://www.hdblog.it/windows/articoli/n680984/windows-11-ps5-jailbreak-pswloader/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T10:15:00+00:00"
+    },
+    {
+      "titolo": "Windows 11, Microsoft regala due nuovi sfondi ufficiali",
+      "descrizione": "Microsoft celebra la community Windows Insider con due nuovi sfondi ufficiali per Windows 11, disponibili nelle versioni chiara e scura. The post Windows 11, Microsoft regala due nuovi sfondi ufficiali appeared first on",
+      "link": "https://www.punto-informatico.it/windows-11-microsoft-regala-due-nuovi-sfondi-ufficiali/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-21T16:30:55+00:00"
+      "data": "2026-12-22T10:14:35+00:00"
     },
     {
-      "titolo": "Norton Manx R First Edition: 57.500 euro e carbonio satinato",
-      "descrizione": "Norton porta su strada la Manx R First Edition da 57.500 euro: scarico Akrapovič in titanio, pinze Brembo gialle e V4 da 209 CV per l'ammiraglia del piano Resurgence.",
-      "link": "https://www.hdmotori.it/norton-manx-r-first-edition-prezzo-caratteristiche/",
+      "titolo": "Hisense PureSmart Duo arriva sul mercato globale: ecco il frigo con smart TV integrata",
+      "descrizione": "La Social Kitchen secondo Hisense.",
+      "link": "https://www.hdblog.it/hisense/articoli/n680976/hisense-puresmart-duo-frigorifero-cucina-smart-ai/",
       "fonte": "HDblog.it",
-      "data": "2026-12-21T16:30:39+00:00"
-    },
-    {
-      "titolo": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
-      "descrizione": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
-      "link": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T16:30:00+00:00"
-    },
-    {
-      "titolo": "PS6, Sony studia la risposta al DLSS Ray Reconstruction di NVIDIA",
-      "descrizione": "Una domanda di brevetto descrive un sistema AI per ridurre il rumore delle immagini in tempo reale.",
-      "link": "https://www.hdblog.it/sony/articoli/n680809/sony-ps6-brevetto-ai-denoiser-ray-reconstruction/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T16:25:00+00:00"
-    },
-    {
-      "titolo": "Svolta Ford, si prevede un ritorno da brividi: la futura Rally1 sarà termica",
-      "descrizione": "La Casa americana si prepara a essere protagonista nel WRC con i motori a combustione interna. Scopriamo il piano di Ford.",
-      "link": "https://www.hdmotori.it/ford-ritorno-rally1-termico/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T16:00:51+00:00"
-    },
-    {
-      "titolo": "China warns of retaliation if Trump signs new export controls into law",
-      "descrizione": "China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggling of advanced AI h",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T16:00:16+00:00"
-    },
-    {
-      "titolo": "Google Pixel, in arrivo la registrazione automatica di tutte le chiamate?",
-      "descrizione": "Una beta di Google Telefono nasconde nuove opzioni per registrazioni e riepiloghi automatici.",
-      "link": "https://www.hdblog.it/google/articoli/n680804/google-pixel-registrazione-automatica-tutte-chiamate/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T15:55:00+00:00"
-    },
-    {
-      "titolo": "Grok Build ora sviluppa app iPhone e Android, anche dal cloud",
-      "descrizione": "Gli agenti AI possono buildare e testare app in autonomia su macOS e Linux.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n680801/grok-build-mac-virtuali-xcode-android-emulatore/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T15:45:00+00:00"
-    },
-    {
-      "titolo": "2026, l'anno in cui i bot hanno superato gli umani su Internet",
-      "descrizione": "Dai picchi della finale dei mondiali di calcio a GTA VI: il rapporto di Cloudflare Radar.",
-      "link": "https://www.hdblog.it/mercato/articoli/n680893/cloudflare-recap-2026-internet-bot-ai/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T15:35:00+00:00"
-    },
-    {
-      "titolo": "I segreti nascosti nelle Renault, trovarli a bordo diventa una caccia al tesoro",
-      "descrizione": "Come un gioco con degli indizi lasciati lungo la strada, i tecnici Renault hanno nascosto degli elementi speciali nei nuovi modelli.",
-      "link": "https://www.hdmotori.it/segreti-nascosti-renault/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T15:30:50+00:00"
-    },
-    {
-      "titolo": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
-      "descrizione": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T15:17:49+00:00"
-    },
-    {
-      "titolo": "PostePay diventa Poste Services: cosa cambia per i clienti",
-      "descrizione": "Dall'1 gennaio 2027, PostePay diventa Poste Services e assegna nuovi IBAN: cosa cambia per carte, bonifici, domiciliazioni e pagamenti. The post PostePay diventa Poste Services: cosa cambia per i clienti appeared first o",
-      "link": "https://www.punto-informatico.it/fintech/carte/postepay-diventa-poste-services-cosa-cambia-clienti/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T14:40:50+00:00"
-    },
-    {
-      "titolo": "Beyond GPUs in the Zettascale Era — AI-assisted software, CPUs, and specialized accelerators challenge Nvidia's dominance",
-      "descrizione": "As CPUs get AI-specific accelerators, custom accelerators are gaining market share, and AI-assisted programming eases migration to different architectures, can positions of traditional AI and HPC GPUs weaken?",
-      "link": "https://www.tomshardware.com/pc-components/gpus/beyond-gpus-in-the-zettascale-era-ai-assisted-software-cpus-and-specialized-accelerators-challenge-nvidias-dominance",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T14:05:00+00:00"
-    },
-    {
-      "titolo": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+",
-      "descrizione": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
-      "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T14:00:00+00:00"
-    },
-    {
-      "titolo": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans",
-      "descrizione": "PlayStation Germany shared a nostalgia-inducing post about getting games for Christmas, and the backlash was intense.",
-      "link": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T13:39:06+00:00"
-    },
-    {
-      "titolo": "WhatsApp ti scrive via email se non rispondi ai messaggi",
-      "descrizione": "WhatsApp testa i promemoria via email per segnalare messaggi e chiamate perse: gli avvisi non includeranno i contenuti delle conversazioni. The post WhatsApp ti scrive via email se non rispondi ai messaggi appeared first",
-      "link": "https://www.punto-informatico.it/whatsapp-ti-scrive-via-email-se-non-rispondi-ai-messaggi/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T13:10:04+00:00"
+      "data": "2026-12-22T10:05:00+00:00"
     }
   ]
 }

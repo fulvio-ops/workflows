@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-22T00:40:38.864371+00:00",
+  "last_updated": "2026-12-22T14:09:06.378203+00:00",
   "items": [
     {
-      "titolo": "Your Android phone could wake to ‘Hey ChatGPT’ soon – what we know",
-      "descrizione": "Samsung appears to be planning to give Galaxy phones a new wake word.",
-      "link": "https://www.zdnet.com/tech/samsung-galaxy-phones-hey-chatgpt-wake-word/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-21T20:01:35+00:00",
+      "titolo": "Chiave BitLocker persa: GPT-6.3 Astra ha sbloccato un PC ASUS",
+      "descrizione": "Un PC bloccato da BitLocker dopo un reset del BIOS sarebbe stato sbloccato con l'aiuto di GPT-6.3 Astra. Quali sono i limiti del metodo. The post Chiave BitLocker persa: GPT-6.3 Astra ha sbloccato un PC ASUS appeared fir",
+      "link": "https://www.punto-informatico.it/chiave-bitlocker-persa-gpt-6-3-astra-ha-sbloccato-un-pc-asus/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-22T12:26:20+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Google launches new Gemini Titanium cyber model – and a ‘stricter’ tier for access",
-      "descrizione": "DeepMind researchers also spoke a bit more to the companies use of recursive self-improvement.",
-      "link": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-16T16:04:42+00:00",
+      "titolo": "Gemini, Google ci ripensa e unisce Chat e Attività",
+      "descrizione": "Un po' come OpenAI con ChatGPT.",
+      "link": "https://www.hdblog.it/google/articoli/n680986/google-gemini-unifica-chat-attivita-task-ai/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T11:35:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic launches Opus 5.6 and Sonnet 5.6, with cryptography restrictions",
-      "descrizione": "The company said its six-week training pause did not apply to these releases.",
-      "link": "https://www.zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-21T19:42:34+00:00",
+      "titolo": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+      "descrizione": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-22T12:50:00+00:00",
       "modello": "claude"
     },
     {
-      "titolo": "Anthropic limita Claude Opus: la protesta del capo di Mistral",
-      "descrizione": "Anthropic limiterà l'uso dei futuri modelli Claude Opus per la ricerca sul preaddestramento. Arthur Mensh di Mistral attacca la decisione. The post Anthropic limita Claude Opus: la protesta del capo di Mistral appeared f",
-      "link": "https://www.punto-informatico.it/anthropic-limita-claude-opus-protesta-capo-mistral/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T17:19:48+00:00",
+      "titolo": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
+      "descrizione": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-21T15:10:00+00:00",
       "modello": "altri"
     }
   ]
