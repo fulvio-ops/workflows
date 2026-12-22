@@ -1,8 +1,134 @@
 {
-  "last_updated": "2026-12-21T15:31:08.513744+00:00",
+  "last_updated": "2026-12-22T00:40:35.798956+00:00",
   "items": [
     {
-      "titolo": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes — Rozz Games also complains of abuse and threats from the vibe coding community",
+      "titolo": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "descrizione": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "fonte": "WIRED",
+      "data": "2026-12-21T21:52:38+00:00"
+    },
+    {
+      "titolo": "The 13 Best Gifts for the Techie in Your Life (2026)",
+      "descrizione": "Don’t buy a loved one something you wouldn’t want for yourself. These are the must-haves that tech enthusiasts have on their wish lists this year.",
+      "link": "https://www.wired.com/story/best-tech-gifts-2026/",
+      "fonte": "WIRED",
+      "data": "2026-12-21T20:15:00+00:00"
+    },
+    {
+      "titolo": "Galaxy Watch 7 e Ultra, è l'ora dell'aggiornamento globale a One UI 9 Watch: le novità",
+      "descrizione": "Dopo la Corea del Sud, l'update comincia ad arrivare sul mercato globale.",
+      "link": "https://www.hdblog.it/indossabili/articoli/n680917/samsung-galaxy-watch-7-ultra-one-ui-9-novita-ita/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T18:05:00+00:00"
+    },
+    {
+      "titolo": "Il contadino che corre più veloce di Kimi Antonelli, record impressionante",
+      "descrizione": "Si chiama Ilario Baldazzi ed è riuscito ad abbassare a Imola di quasi tre decimi il primato del campione del mondo F1, Kimi Antonelli.",
+      "link": "https://www.hdmotori.it/contadino-piu-veloce-kimi-antonelli-record/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T17:30:58+00:00"
+    },
+    {
+      "titolo": "Stufette elettriche e prese smart? Ecco perché è meglio evitare",
+      "descrizione": "Se avete bisogno di controllare da remoto la stufetta elettrica, è decisamente consigliabile comprarne una con componenti smart integrati.",
+      "link": "https://www.hdblog.it/domotica/articoli/n680910/stufette-elettriche-e-prese-smart-ecco-perche-e-meglio-evitare/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T17:25:00+00:00"
+    },
+    {
+      "titolo": "Superbollo 2027: quali auto non lo pagano più e chi risparmia",
+      "descrizione": "La commissione Bilancio della Camera approva l'emendamento alla manovra 2027: la soglia sale da 185 a 200 kW. Esenti oltre 81 mila auto, sconti fino a 300 euro.",
+      "link": "https://www.hdmotori.it/superbollo-2027-taglio-soglia-200-kw-esenzioni-sconti/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T17:00:33+00:00"
+    },
+    {
+      "titolo": "Instinct è il primo agente AI con accesso agli annunci Amazon",
+      "descrizione": "Instinct è il primo assistente AI di terze parti con un'integrazione Amazon approvata. Consiglia prodotti dal catalogo. The post Instinct è il primo agente AI con accesso agli annunci Amazon appeared first on Punto Infor",
+      "link": "https://www.punto-informatico.it/instinct-primo-agente-ai-accesso-annunci-amazon/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-21T16:59:56+00:00"
+    },
+    {
+      "titolo": "FSP propone un alimentatore per PC desktop con sistema UPS integrato",
+      "descrizione": "Fino a 15 minuti di autonomia per chiudere in sicurezza il proprio lavoro (o reggere a un blackout particolarmente rapido).",
+      "link": "https://www.hdblog.it/hardware/articoli/n680905/alimentatore-atx-ups-fsp-batterie-integrate/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T16:35:00+00:00"
+    },
+    {
+      "titolo": "ChatGPT aggiunge la sua firma a ogni link condiviso: come impedirlo",
+      "descrizione": "ChatGPT aggiunge automaticamente il parametro utm_source=chatgpt.com ai link condivisi. Come rimuovere il codice di tracciamento. The post ChatGPT aggiunge la sua firma a ogni link condiviso: come impedirlo appeared firs",
+      "link": "https://www.punto-informatico.it/chatgpt-traccia-link-condivisi-come-ottenere-url-puliti/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-21T16:30:55+00:00"
+    },
+    {
+      "titolo": "Norton Manx R First Edition: 57.500 euro e carbonio satinato",
+      "descrizione": "Norton porta su strada la Manx R First Edition da 57.500 euro: scarico Akrapovič in titanio, pinze Brembo gialle e V4 da 209 CV per l'ammiraglia del piano Resurgence.",
+      "link": "https://www.hdmotori.it/norton-manx-r-first-edition-prezzo-caratteristiche/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T16:30:39+00:00"
+    },
+    {
+      "titolo": "Renegade modder unlocks an NVIDIA A30X to double the GPU core count using a $5 Raspberry Pi",
+      "descrizione": "Modder Greg Sky bypassed factory fusing to enable 50 extra SMs on the Ampere-based card, though its 230W power limit still keeps full performance in check.",
+      "link": "https://www.tomshardware.com/pc-components/gpus/renegade-modder-unlocks-an-nvidia-a30x-to-double-the-gpu-core-count-using-a-usd5-raspberry-pi-hacked-ga100-jumps-from-56-to-112-sms-out-speccing-a-stock-a100",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-21T16:30:00+00:00"
+    },
+    {
+      "titolo": "PS6, Sony studia la risposta al DLSS Ray Reconstruction di NVIDIA",
+      "descrizione": "Una domanda di brevetto descrive un sistema AI per ridurre il rumore delle immagini in tempo reale.",
+      "link": "https://www.hdblog.it/sony/articoli/n680809/sony-ps6-brevetto-ai-denoiser-ray-reconstruction/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T16:25:00+00:00"
+    },
+    {
+      "titolo": "Svolta Ford, si prevede un ritorno da brividi: la futura Rally1 sarà termica",
+      "descrizione": "La Casa americana si prepara a essere protagonista nel WRC con i motori a combustione interna. Scopriamo il piano di Ford.",
+      "link": "https://www.hdmotori.it/ford-ritorno-rally1-termico/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T16:00:51+00:00"
+    },
+    {
+      "titolo": "China warns of retaliation if Trump signs new export controls into law",
+      "descrizione": "China's government condemns U.S. National Defense Authorization Act (NDAA) for fiscal 2027 that impose license requirements for remote access to AI accelerators, introduce measures that prevent smuggling of advanced AI h",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/china-warns-of-retaliation-if-trump-signs-new-export-controls-into-law-legislation-bundles-an-18-month-blackwell-class-ban-smuggling-detection-and-allied-chipmaking-fab-tool-restrictions",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-21T16:00:16+00:00"
+    },
+    {
+      "titolo": "Google Pixel, in arrivo la registrazione automatica di tutte le chiamate?",
+      "descrizione": "Una beta di Google Telefono nasconde nuove opzioni per registrazioni e riepiloghi automatici.",
+      "link": "https://www.hdblog.it/google/articoli/n680804/google-pixel-registrazione-automatica-tutte-chiamate/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T15:55:00+00:00"
+    },
+    {
+      "titolo": "Grok Build ora sviluppa app iPhone e Android, anche dal cloud",
+      "descrizione": "Gli agenti AI possono buildare e testare app in autonomia su macOS e Linux.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n680801/grok-build-mac-virtuali-xcode-android-emulatore/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T15:45:00+00:00"
+    },
+    {
+      "titolo": "2026, l'anno in cui i bot hanno superato gli umani su Internet",
+      "descrizione": "Dai picchi della finale dei mondiali di calcio a GTA VI: il rapporto di Cloudflare Radar.",
+      "link": "https://www.hdblog.it/mercato/articoli/n680893/cloudflare-recap-2026-internet-bot-ai/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T15:35:00+00:00"
+    },
+    {
+      "titolo": "I segreti nascosti nelle Renault, trovarli a bordo diventa una caccia al tesoro",
+      "descrizione": "Come un gioco con degli indizi lasciati lungo la strada, i tecnici Renault hanno nascosto degli elementi speciali nei nuovi modelli.",
+      "link": "https://www.hdmotori.it/segreti-nascosti-renault/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-21T15:30:50+00:00"
+    },
+    {
+      "titolo": "Indie dev quits game development after $11 ChatGPT clone copies half-decade labor of love in 20 minutes",
       "descrizione": "Indie Developer decides to throw in the towel after a vibe coding enthusiast ripped off and shared a clone of the game they had spent five years developing and refining.",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/indie-dev-quits-game-development-after-usd11-chatgpt-clone-copies-half-decade-labor-of-love-in-20-minutes-rozz-games-also-complains-of-abuse-and-threats-from-the-vibe-coding-community",
       "fonte": "Latest from Tom's Hardware",
@@ -23,13 +149,6 @@
       "data": "2026-12-21T14:05:00+00:00"
     },
     {
-      "titolo": "Richard Hammond, nella sua collezione di auto spiccano dei modelli iconici",
-      "descrizione": "Il conduttore televisivo di Top Gear, Richard Hammond, vanta un garage spettacolare. Alcuni esemplari hanno una storia speciale.",
-      "link": "https://www.hdmotori.it/richard-hammond-collezione-auto/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T14:00:31+00:00"
-    },
-    {
       "titolo": "Kioxia to buy Toshiba's Philippine enterprise SSD assembly business for an estimated $186 million+",
       "descrizione": "Kioxia will acquire the Toshiba business in the Philippines that assembles its data center and enterprise SSDs.",
       "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-to-buy-the-toshiba-business-that-assembles-its-data-center-ssds-as-ai-demand-grows-toshiba-keeps-hard-drives-and-aims-to-nearly-double-production-capacity",
@@ -37,14 +156,7 @@
       "data": "2026-12-21T14:00:00+00:00"
     },
     {
-      "titolo": "Il PC da gaming è nuovo, la RAM no: in Giappone aggirano così la crisi delle memorie",
-      "descrizione": "Considerereste questa opzione per risparmiare un po'?",
-      "link": "https://www.hdblog.it/hardware/articoli/n680886/crisi-ram-pc-gaming-nuovi-memorie-usate-giappone/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T13:50:00+00:00"
-    },
-    {
-      "titolo": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony's disc cutoff hits nearly 160,000 likes",
+      "titolo": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans",
       "descrizione": "PlayStation Germany shared a nostalgia-inducing post about getting games for Christmas, and the backlash was intense.",
       "link": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively",
       "fonte": "Latest from Tom's Hardware",
@@ -56,118 +168,6 @@
       "link": "https://www.punto-informatico.it/whatsapp-ti-scrive-via-email-se-non-rispondi-ai-messaggi/",
       "fonte": "Punto Informatico",
       "data": "2026-12-21T13:10:04+00:00"
-    },
-    {
-      "titolo": "Hyundai Project N GT: il teaser della prima auto da corsa GT",
-      "descrizione": "Motore anteriore, trazione posteriore e piattaforma dedicata per la prima auto da corsa GT di Hyundai N, attesa nel 2027.",
-      "link": "https://www.hdmotori.it/hyundai-project-n-gt-teaser/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T13:00:53+00:00"
-    },
-    {
-      "titolo": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known piracy operation — lawsuit claims 2,000 AWS servers ran torrents for 21 months",
-      "descrizione": "Meta, the company behind Facebook, is looking at more AI-induced headaches, as it is now being accused of \"seeding\" a piracy repository, Anna's Archive.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T12:57:20+00:00"
-    },
-    {
-      "titolo": "New 'low-sophistication' industrial malware attacks 100 US water utilities",
-      "descrizione": "New Turntag malware affects industrial operations with internet-exposed controllers without needing passwords or authorization.",
-      "link": "https://www.tomshardware.com/tech-industry/cyber-security/new-low-sophistication-industrial-malware-attacks-100-us-water-utilities-nearly-undetectable-turntag-malware-uses-a-total-of-400-lines-of-code-to-attack-industrial-control-systems-exposed-to-the-internet",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T12:50:00+00:00"
-    },
-    {
-      "titolo": "Fuori produzione l'hypercar del record di velocità in retromarcia: 275 km/h",
-      "descrizione": "Una Rimac Nevera, appena uscita di produzione, ha siglato nel 2023 un primato che difficilmente verrà riprovato e battuto.",
-      "link": "https://www.hdmotori.it/hypercar-275-km-h-retromarcia-record/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T12:30:24+00:00"
-    },
-    {
-      "titolo": "Muse di Meta trasforma le chat in pubblicità su Instagram",
-      "descrizione": "Meta collegherà Muse a Facebook e Instagram con Interests, un riassunto dei propri interessi ricavato dalle chat con l'AI. The post Muse di Meta trasforma le chat in pubblicità su Instagram appeared first on Punto Inform",
-      "link": "https://www.punto-informatico.it/muse-meta-trasforma-chat-pubblicita-instagram/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T12:16:16+00:00"
-    },
-    {
-      "titolo": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "descrizione": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their recklessness.",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "fonte": "WIRED",
-      "data": "2026-12-21T12:00:00+00:00"
-    },
-    {
-      "titolo": "La Rai supera il calcio e Kimi Antonelli: la top 10 2026 di Wikipedia in italiano",
-      "descrizione": "Le voci più lette sull'enciclopedia online in italiano.",
-      "link": "https://www.hdblog.it/internet/articoli/n680868/wikipedia-italiano-top-10-2026-rai-kimi-antonelli/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T11:35:00+00:00"
-    },
-    {
-      "titolo": "Postino usava una vecchia 500 per consegnare la posta: la ritrova dopo anni",
-      "descrizione": "Dopo una lunga attesa un postino ha ritrovato il gusto di calarsi nell’abitacolo della sua storica Fiat 500. Il restauro è da pelle d’oca.",
-      "link": "https://www.hdmotori.it/ritrova-vecchia-fiat-500-postino/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T11:30:04+00:00"
-    },
-    {
-      "titolo": "Xiaomi prepara la SU7 Ultra Extreme: ma c’è un nodo sui tempi al Ring",
-      "descrizione": "Avvistato a Pechino un nuovo muletto camuffato della Xiaomi SU7 Ultra Extreme. Il tempo al Nürburgring potrebbe slittare al 2027, mentre Porsche e Denza guidano le classifiche.",
-      "link": "https://www.hdmotori.it/xiaomi-su7-ultra-extreme-nodo-tempi-ring/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T11:00:46+00:00"
-    },
-    {
-      "titolo": "Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog",
-      "descrizione": "It produces excellent bass and clear dialog, but you'll make big compromises on realistic surround sound.",
-      "link": "https://www.wired.com/review/klipsch-flexus-core-300/",
-      "fonte": "WIRED",
-      "data": "2026-12-21T11:00:00+00:00"
-    },
-    {
-      "titolo": "TIM, PosteMobile, Kena e Poste Italiane, problemi il 21/12 (risolto)",
-      "descrizione": "I clienti di TIM, PosteMobile e Kena stanno segnalando problemi: cosa sappiamo, in base ai feedback raccolti; tutti gli aggiornamenti. The post TIM, PosteMobile, Kena e Poste Italiane, problemi il 21/12 (risolto) appeare",
-      "link": "https://www.punto-informatico.it/tim-postemobile-kena-problemi-21122026/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T10:56:44+00:00"
-    },
-    {
-      "titolo": "Stipendio e conto cointestato: cosa cambia e i costi aggiuntivi",
-      "descrizione": "Dal prossimo anno lo stipendio non potrà più essere accreditato su un conto cointestato, una misura che a qualcuno potrebbe costare cara. The post Stipendio e conto cointestato: cosa cambia e i costi aggiuntivi appeared",
-      "link": "https://www.punto-informatico.it/fintech/conti/stipendio-conto-cointestato-cosa-cambia-costi-aggiuntivi/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T10:51:02+00:00"
-    },
-    {
-      "titolo": "«Time to declaude. Anthropic delenda est.» Chi è contro i limiti di Claude alla ricerca sull’AI?",
-      "descrizione": "Anthropic limiterà l’aiuto del prossimo Claude Opus a chi addestra modelli linguistici. Yann LeCun non è d’accordo. L’azienda invoca la sicurezza, ma esenta i propri modelli di ricerca. È questa asimmetria ad alimentare",
-      "link": "https://www.ilsole24ore.com/art/time-to-declaude-anthropic-delenda-est-chi-e-contro-limiti-claude-ricerca-sull-ai-AJcPRhoC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-21T10:48:00+00:00"
-    },
-    {
-      "titolo": "Konami è stata hackerata, rubati i dati personali di milioni di utenti",
-      "descrizione": "Fortunatamente password e dettagli finanziari rimangono al sicuro.",
-      "link": "https://www.hdblog.it/games/articoli/n680867/konami-attacco-hacker-dati-utente-rubati/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-21T10:45:00+00:00"
-    },
-    {
-      "titolo": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "descrizione": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "fonte": "WIRED",
-      "data": "2026-12-21T10:45:00+00:00"
-    },
-    {
-      "titolo": "WhatsApp Zap: foto e video che scompaiono dopo 24 ore",
-      "descrizione": "L'ultima trovata di Meta per WhatsApp sono gli Zap: vediamo cos'è la novità, come funziona e quando la caratteristica arriverà per tutti. The post WhatsApp Zap: foto e video che scompaiono dopo 24 ore appeared first on P",
-      "link": "https://www.punto-informatico.it/whatsapp-zap-foto-video-scompaiono-dopo-24-ore/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-21T10:12:21+00:00"
     }
   ]
 }
