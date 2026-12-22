@@ -1,28 +1,36 @@
 {
-  "last_updated": "2026-12-22T14:09:06.378203+00:00",
+  "last_updated": "2026-12-22T23:11:35.738936+00:00",
   "items": [
     {
-      "titolo": "Chiave BitLocker persa: GPT-6.3 Astra ha sbloccato un PC ASUS",
-      "descrizione": "Un PC bloccato da BitLocker dopo un reset del BIOS sarebbe stato sbloccato con l'aiuto di GPT-6.3 Astra. Quali sono i limiti del metodo. The post Chiave BitLocker persa: GPT-6.3 Astra ha sbloccato un PC ASUS appeared fir",
-      "link": "https://www.punto-informatico.it/chiave-bitlocker-persa-gpt-6-3-astra-ha-sbloccato-un-pc-asus/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-22T12:26:20+00:00",
+      "titolo": "Arrivano i Redmi Note 18 in Cina: batterie pazzesche, ottima resistenza",
+      "descrizione": "La batteria meno capiente è da 8.888 mAh!",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681041/redmi-note-18-specifiche-prezzi-novita-xiaomi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-22T17:55:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Gemini, Google ci ripensa e unisce Chat e Attività",
-      "descrizione": "Un po' come OpenAI con ChatGPT.",
-      "link": "https://www.hdblog.it/google/articoli/n680986/google-gemini-unifica-chat-attivita-task-ai/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-22T11:35:00+00:00",
+      "titolo": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+      "descrizione": "You basically need to sign in or start over from scratch.",
+      "link": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-22T16:38:12+00:00",
+      "modello": "copilot"
+    },
+    {
+      "titolo": "I tried Google Home’s big December update – now Santa is a command away",
+      "descrizione": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+      "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-22T21:38:31+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
-      "descrizione": "Anthropic says one of its internal AI agent teams asked another agent for permission 61,435 times in a single day.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ai-agents-bury-themselves-in-bureaucracy-asking-for-permission-61-435-times-in-one-day-and-adding-11-agents-just-for-paperwork-internal-rulebooks-surged-1-200-percent-in-three-weeks",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-22T12:50:00+00:00",
+      "titolo": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "descrizione": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "fonte": "WIRED",
+      "data": "2026-12-22T18:00:43+00:00",
       "modello": "claude"
     },
     {
