@@ -1,20 +1,20 @@
 {
-  "last_updated": "2026-12-23T13:54:39.956672+00:00",
+  "last_updated": "2026-12-23T23:01:38.432367+00:00",
   "items": [
     {
-      "titolo": "GPT-6.3 Astra può capire cosa scrivi a mano dal rumore",
-      "descrizione": "L'esperimento mostra come GPT-6.3 Astra possa riconoscere parole e frasi scritte a mano analizzando i suoni prodotti dalla penna sul foglio. The post GPT-6.3 Astra può capire cosa scrivi a mano dal rumore appeared first",
-      "link": "https://www.punto-informatico.it/gpt-6-3-astra-puo-capire-cosa-scrivi-mano-rumore/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T13:29:30+00:00",
+      "titolo": "ChatGPT batte l'assicurazione: recuperati 2.855 dollari di danni",
+      "descrizione": "Un tamponamento, la polizza che fa muro e l'aiuto di ChatGPT: così una PR di Chicago ha recuperato 2.855 dollari dal carrozziere, nonostante una cifra inventata dall'IA",
+      "link": "https://www.hdmotori.it/rimborso-assicurazione-auto-chatgpt-incidente-michigan/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-23T14:00:41+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Le password salvate in Edge anche su Copilot: Microsoft prepara la sincronizzazione",
-      "descrizione": "Microsoft punta a rendere più semplice il passaggio tra il browser Edge e la navigazione interna di Copilot. Da gennaio 2027 gli utenti potranno scegliere di sincronizzare credenziali, preferenze e...",
-      "link": "https://www.hdblog.it/microsoft/articoli/n681107/app-copilot-sincronizzazione-password-edge/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T11:10:00+00:00",
+      "titolo": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
+      "descrizione": "You basically need to sign in or start over from scratch.",
+      "link": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-22T16:38:12+00:00",
       "modello": "copilot"
     },
     {
@@ -26,11 +26,11 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic OSS Scanner scopre oltre 85.000 vulnerabilità",
-      "descrizione": "Il tool gratuito OSS Scanner di Anthropic ha permesso di trovare 85.077 vulnerabilità in 594 progetti open source negli ultimi due mesi. The post Anthropic OSS Scanner scopre oltre 85.000 vulnerabilità appeared first on",
-      "link": "https://www.punto-informatico.it/anthropic-oss-scanner-scopre-oltre-85-000-vulnerabilita/",
+      "titolo": "AI che si migliora da sola: perché Anthropic teme l’estate 2027?",
+      "descrizione": "L'AI potrebbe arrivare ad auto-migliorarsi da sola entro il 2027. Anthropic introduce una quarantena di 14 giorni per controllare i rischi. The post AI che si migliora da sola: perché Anthropic teme l’estate 2027? appear",
+      "link": "https://www.punto-informatico.it/ai-si-migliora-da-sola-perche-anthropic-teme-estare-2027/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-23T11:36:51+00:00",
+      "data": "2026-12-23T14:31:35+00:00",
       "modello": "claude"
     },
     {
