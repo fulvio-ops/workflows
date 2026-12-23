@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-23T06:05:58.380659+00:00",
+  "last_updated": "2026-12-23T13:54:39.956672+00:00",
   "items": [
     {
-      "titolo": "Arrivano i Redmi Note 18 in Cina: batterie pazzesche, ottima resistenza",
-      "descrizione": "La batteria meno capiente è da 8.888 mAh!",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681041/redmi-note-18-specifiche-prezzi-novita-xiaomi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-22T17:55:00+00:00",
+      "titolo": "GPT-6.3 Astra può capire cosa scrivi a mano dal rumore",
+      "descrizione": "L'esperimento mostra come GPT-6.3 Astra possa riconoscere parole e frasi scritte a mano analizzando i suoni prodotti dalla penna sul foglio. The post GPT-6.3 Astra può capire cosa scrivi a mano dal rumore appeared first",
+      "link": "https://www.punto-informatico.it/gpt-6-3-astra-puo-capire-cosa-scrivi-mano-rumore/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-23T13:29:30+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-      "descrizione": "You basically need to sign in or start over from scratch.",
-      "link": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-22T16:38:12+00:00",
+      "titolo": "Le password salvate in Edge anche su Copilot: Microsoft prepara la sincronizzazione",
+      "descrizione": "Microsoft punta a rendere più semplice il passaggio tra il browser Edge e la navigazione interna di Copilot. Da gennaio 2027 gli utenti potranno scegliere di sincronizzare credenziali, preferenze e...",
+      "link": "https://www.hdblog.it/microsoft/articoli/n681107/app-copilot-sincronizzazione-password-edge/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-23T11:10:00+00:00",
       "modello": "copilot"
     },
     {
-      "titolo": "I tried Google Home’s big December update – now Santa is a command away",
-      "descrizione": "The holiday magic is fun, but new Gemini features and even bug fixes make this smart home update very worthwhile.",
+      "titolo": "I tried Google Home’s big December update – now Gemini gets to the point",
+      "descrizione": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
       "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
       "fonte": "news – ZDNET",
       "data": "2026-12-22T21:38:31+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "descrizione": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "fonte": "WIRED",
-      "data": "2026-12-22T18:00:43+00:00",
+      "titolo": "Anthropic OSS Scanner scopre oltre 85.000 vulnerabilità",
+      "descrizione": "Il tool gratuito OSS Scanner di Anthropic ha permesso di trovare 85.077 vulnerabilità in 594 progetti open source negli ultimi due mesi. The post Anthropic OSS Scanner scopre oltre 85.000 vulnerabilità appeared first on",
+      "link": "https://www.punto-informatico.it/anthropic-oss-scanner-scopre-oltre-85-000-vulnerabilita/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-23T11:36:51+00:00",
       "modello": "claude"
     },
     {
