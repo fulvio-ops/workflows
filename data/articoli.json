@@ -1,6 +1,160 @@
 {
-  "last_updated": "2026-12-24T06:12:11.699639+00:00",
+  "last_updated": "2026-12-24T13:58:00.390797+00:00",
   "items": [
+    {
+      "titolo": "Come Google, anche Meta sa che l’AI sta strozzando i siti web",
+      "descrizione": "Nei documenti desecretati della causa con Entrepreneur, Meta riconosce che i suoi strumenti AI sottraggono traffico ai siti degli editori. The post Come Google, anche Meta sa che l’AI sta strozzando i siti web appeared f",
+      "link": "https://www.punto-informatico.it/meta-ai-strozzando-siti-web/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T13:57:53+00:00"
+    },
+    {
+      "titolo": "Stop alla vendita degli occhiali Meta nei Paesi Bassi",
+      "descrizione": "Fermata la vendita degli occhiali smart di Meta nei Paesi Bassi: sono emerse criticità per la privacy e nella gestione delle registrazioni. The post Stop alla vendita degli occhiali Meta nei Paesi Bassi appeared first on",
+      "link": "https://www.punto-informatico.it/stop-vendita-occhiali-meta-paesi-bassi/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T13:14:30+00:00"
+    },
+    {
+      "titolo": "Export control loophole lets Chinese firms rent AI GPUs inside the US — ex-White House official warns Northern Virginia could become a Chinese AI hub",
+      "descrizione": "Although we haven't seen evidence of this happening, it's still not impossible for a Chinese AI company to use multiple techniques to use AI compute in American data centers.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-24T12:30:00+00:00"
+    },
+    {
+      "titolo": "Migliori offerte Amazon della Vigilia: Blink a 19,99€, Samsung OLED e notebook HP in sconto",
+      "descrizione": "Blink Mini 2K+ a 19,99€, Samsung OLED 48\" a 849€, notebook HP e ASUS, cuffie Beats e Sennheiser: le migliori offerte Amazon del 24 dicembre.",
+      "link": "https://www.hdblog.it/amazon/offerte/n681225/migliori-offerte-amazon-24-dicembre-2026/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T12:10:00+00:00"
+    },
+    {
+      "titolo": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
+      "descrizione": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to power it.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "titolo": "Oppo A7 Ultra ufficiale: batteria record, super robusto e resistente",
+      "descrizione": "Tra sette anni potrebbe avere un'autonomia residua di \"solo\" due giorni pieni, invece di tre. E potrebbe sopravvivere a una caduta anche se siete a bordo di un aereo!",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681224/oppo-a7-ultra-speciifche-immagini-prezzi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T11:50:00+00:00"
+    },
+    {
+      "titolo": "Un monitor della qualità dell'aria con autonomia super, con ESP32",
+      "descrizione": "Grazie anche al display e-ink, riesce a fare fino a 80 giorni lontano dal caricabatteria.",
+      "link": "https://www.hdblog.it/domotica/articoli/n681220/monitor-qualita-aria-esp32-display-e-ink/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T11:20:00+00:00"
+    },
+    {
+      "titolo": "Sam Altman propone un’agenzia federale per la sicurezza AI",
+      "descrizione": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni. The post Sam Altman propone un’agenzia federale per la sicurezza AI",
+      "link": "https://www.punto-informatico.it/sam-altman-propone-agenzia-federale-sicurezza-ai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T11:01:43+00:00"
+    },
+    {
+      "titolo": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
+      "descrizione": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "titolo": "Anthropic introduce restrizioni a ricerca con AI. Altman: serve agenzia federale",
+      "descrizione": "Annuncio di McCandlish: limitazioni al nuovo modello Claude Opus. Il ceo di OpenAI: «Momento delicato che richiede intervento governativo»",
+      "link": "https://www.ilsole24ore.com/art/anthropic-introdurra-restrizioni-ricerca-l-intelligenza-artificiale-AJOqnHwC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-24T10:51:00+00:00"
+    },
+    {
+      "titolo": "Samsung, QD-OLED da 5.200 nit e 83 pollici al CES 2027",
+      "descrizione": "Samsung Display annuncia pannelli QD-OLED più luminosi e il nuovo formato da 83 pollici.",
+      "link": "https://www.hdblog.it/tv/articoli/n681159/samsung-qd-oled-5200-nit-83-pollici-ces-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T10:50:00+00:00"
+    },
+    {
+      "titolo": "Pebble Index 01 Review: The Smart Ring for Voice Notes",
+      "descrizione": "No subscription, no charging, and surprisingly reliable transcription make this $99 ring easy to like—despite the limited warranty.",
+      "link": "https://www.wired.com/review/pebble-index-01/",
+      "fonte": "WIRED",
+      "data": "2026-12-24T10:30:00+00:00"
+    },
+    {
+      "titolo": "Realme 17 Ultra, tanti nuovi dettagli sulla custodia con ventola integrata",
+      "descrizione": "Proprio come OnePlus Turbo 7 Pro.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681213/realme-17-ultra-cover-custodia-ventola/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T10:15:00+00:00"
+    },
+    {
+      "titolo": "Huawei Nova 17 View in arrivo: un altro smartphone \"wide\"",
+      "descrizione": "Tre colori, spiccata somiglianza con il Pura X View, display in formato 16:9,5.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681207/huawei-nova-17-view-smartphone-wide-design/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T09:35:00+00:00"
+    },
+    {
+      "titolo": "SC01: al via gli ordini da 75.000 euro, ma il prezzo scende giorno dopo giorno",
+      "descrizione": "FIPA apre gli ordini della SC01, coupé elettrica da 435 CV con sospensioni push-rod: 100 Launch Edition con prezzo in calo fino a 60.000 euro il 9 gennaio 2027.",
+      "link": "https://www.hdmotori.it/sc01-ordini-prezzo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T09:30:48+00:00"
+    },
+    {
+      "titolo": "Lawnchair porta l'esperienza Pixel su qualsiasi Android: cos'è e come si installa",
+      "descrizione": "Ora con Material 3 Expressive.",
+      "link": "https://www.hdblog.it/android/articoli/n681194/lawnchair-launcher-google-pixel-come-installare/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T09:20:00+00:00"
+    },
+    {
+      "titolo": "NOW a partire da 4,99€: le feste di fine anno iniziano col piede giusto",
+      "descrizione": "Durante le festività di fine anno il pass Entertainment della piattaforma streaming NOW è [affiliate_link link_id=”546″]in offerta a 4,99 euro al mese per dodici mesi[/affiliate_link], il prezzo più basso in assoluto per",
+      "link": "https://www.punto-informatico.it/now-4-99-euro-natale-2026/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T09:14:43+00:00"
+    },
+    {
+      "titolo": "Claude può salvare le password e usarle al posto dell’utente, cosa sapere",
+      "descrizione": "La nuova funzione di Claude permette di salvare credenziali e accedere ai siti automaticamente. Come funziona e quali rischi comporta. The post Claude può salvare le password e usarle al posto dell’utente, cosa sapere ap",
+      "link": "https://www.punto-informatico.it/claude-puo-salvare-password-usarle-al-posto-utente/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T09:05:27+00:00"
+    },
+    {
+      "titolo": "Super Like di Facebook: cos’è e come funziona il nuovo Mi piace",
+      "descrizione": "Vediamo cos'è e come funziona il il Super Like (Super Mi piace) su Facebook, la nuova reazione che sta facendo discutere gli utenti. The post Super Like di Facebook: cos’è e come funziona il nuovo Mi piace appeared first",
+      "link": "https://www.punto-informatico.it/super-like-facebook-come-funziona-nuovo-mi-piace/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T08:45:16+00:00"
+    },
+    {
+      "titolo": "Caffè e cappuccino come al bar con Magnifica Start (ricondizionata) al 52%",
+      "descrizione": "Oggi su eBay c'è questa promozione speciale per avere la macchina per caffè e cappuccio Magnifica Start (ricondizionata) al 52% in meno. The post Caffè e cappuccino come al bar con Magnifica Start (ricondizionata) al 52%",
+      "link": "https://www.punto-informatico.it/caffe-cappuccino-come-bar-con-magnifica-start-ricondizionata-52/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T08:43:29+00:00"
+    },
+    {
+      "titolo": "Auricolari wireless moto buds 2 a un prezzo fuori di testa su Amazon: solo 22€",
+      "descrizione": "Appena 22 euro circa su Amazon e poi accaparrarti i fantastici auricolari wireless moto buds 2, risparmiando 57 euro. The post Auricolari wireless moto buds 2 a un prezzo fuori di testa su Amazon: solo 22€ appeared first",
+      "link": "https://www.punto-informatico.it/auricolari-wireless-moto-buds-2-prezzo-fuori-di-testa-amazon-solo-22e/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T08:23:39+00:00"
+    },
+    {
+      "titolo": "Sei richieste web su dieci arrivano dai bot. Che cosa cambia per chi vive dei clic",
+      "descrizione": "Più chi produce contenuti ogni clic in meno è un’occasione persa per vendere pubblicità o proporre un abbonamento.",
+      "link": "https://www.ilsole24ore.com/art/sei-richieste-web-dieci-arrivano-bot-che-cosa-cambia-chi-vive-clic-AJXaJDvC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-24T08:19:01+00:00"
+    },
     {
       "titolo": "Apple Music in offerta limitata: 3 mesi gratis per i piani Individuale e Famiglia",
       "descrizione": "Per questo Natale Apple ha deciso di offrire [affiliate_link link_id=”3420″]3 mesi gratis di Apple Music[/affiliate_link] ai nuovi clienti che sottoscrivono il piano Individuale o Famiglia. L’offerta è valida fino al 6 g",
@@ -14,160 +168,6 @@
       "link": "https://www.punto-informatico.it/email-crittografata-end-to-end-offerta-proton/",
       "fonte": "Punto Informatico",
       "data": "2026-12-23T18:18:29+00:00"
-    },
-    {
-      "titolo": "Falso sito Regione Toscana distribuisce un malware Android",
-      "descrizione": "Un SMS contiene il link ad un falso sito della Regione Toscana che avvia automaticamente il download di un file APK contenente il malware BTMob RAT. The post Falso sito Regione Toscana distribuisce un malware Android app",
-      "link": "https://www.punto-informatico.it/falso-sito-regione-toscana-distribuisce-malware-android/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T17:53:46+00:00"
-    },
-    {
-      "titolo": "Whoop wants its AI agent to talk to your doctor – here’s how",
-      "descrizione": "Fitness band maker Whoop is investing in advanced AI that could potentially forecast diseases.",
-      "link": "https://www.zdnet.com/health/whoop-ai-agent-doctor/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-23T17:29:40+00:00"
-    },
-    {
-      "titolo": "Nvidia App reportedly rewrites one 5.3MB file about 30,000 times after a single screenshot — Windows logged nearly 7 terabytes of overlay writes in seven weeks",
-      "descrizione": "A bug in the Nvidia App’s overlay reportedly makes it re-index a user’s whole capture gallery after a single screenshot.",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-23T17:00:00+00:00"
-    },
-    {
-      "titolo": "Problema tecnico sulla IIS: previste due passeggiate spaziali",
-      "descrizione": "La NASA ha programmato almeno due passeggiate spaziali per sostituire la pompa non funzionante di uno dei due circuiti di raffreddamento della ISS. The post Problema tecnico sulla IIS: previste due passeggiate spaziali a",
-      "link": "https://www.punto-informatico.it/problema-tecnico-sulla-iis-previste-due-passeggiate-spaziali/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T16:40:11+00:00"
-    },
-    {
-      "titolo": "Chinese firms signed deals for over $512 million of restricted Nvidia chips from 2023 to 2026",
-      "descrizione": "An investigation of publicly available documents reveals that Chinese companies ordered millions of dollars' worth of Nvidia AI chips from 2023 to 2026.",
-      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-firms-signed-deals-for-over-usd512-million-of-restricted-nvidia-chips-from-2023-to-2026-public-stock-exchange-filings-reveal-continued-demand-for-ai-chips-despite-export-controls",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-23T16:40:00+00:00"
-    },
-    {
-      "titolo": "Aruba lancia la Promo Feste: 60% di sconto su Hosting e Domini",
-      "descrizione": "Codice sconto FESTE26 su Aruba per ridurre il costo su siti web, domini ed email personalizzate. The post Aruba lancia la Promo Feste: 60% di sconto su Hosting e Domini appeared first on Punto Informatico .",
-      "link": "https://www.punto-informatico.it/aruba-lancia-la-promo-feste-60-di-sconto-su-hosting-e-domini/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T16:35:12+00:00"
-    },
-    {
-      "titolo": "Subaru brilla nei crash test con cinque modelli: uno di loro viene premiato da 20 anni",
-      "descrizione": "Cinque Subaru del model year 2027 ottengono il Top Safety Pick+: decisivi i risultati dei crash test e dei sistemi per la prevenzione degli incidenti",
-      "link": "https://www.hdmotori.it/subaru-brilla-nei-crash-test/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T16:30:07+00:00"
-    },
-    {
-      "titolo": "Power grid bottlenecks are already slowing China's massive 34-gigawatt AI data center buildout in Inner Mongolia",
-      "descrizione": "Inner Mongolia has abundant electricity generation capacity, but its local power distribution infrastructure cannot expand fast enough to accommodate demand from new data centers.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia-substation-lags-threaten-goals-despite-300-gigawatts-of-power-capacity",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-23T16:20:00+00:00"
-    },
-    {
-      "titolo": "In vendita un raro esemplare di McLaren, l’hypercar è appartenuta al boss della F1",
-      "descrizione": "La McLaren Speedtail è la quarta edizione della McLaren Ultimate Series, dopo la Senna, la P1 e la F1. Un esemplare speciale è in vendita",
-      "link": "https://www.hdmotori.it/vendita-esemplare-mclaren-hypercar-boss-f1/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T16:00:00+00:00"
-    },
-    {
-      "titolo": "Trent'anni fa nasceva la Citroen Saxo elettrica, e non era l'unica alla spina",
-      "descrizione": "Trent’anni fa arrivava una piccola elettrica con batterie al nichel-cadmio, 27 CV e appena 80 km di autonomia, anticipando la mobilità a zero emissioni",
-      "link": "https://www.hdmotori.it/citroen-saxo-elettrica-storia-1996/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T15:30:44+00:00"
-    },
-    {
-      "titolo": "Bugatti, per averla non basta più essere solo ricchi: i segreti del Programme Solitaire",
-      "descrizione": "Nel programma solitario di Bugatti vengono premiati i clienti storici, coloro che hanno dimostrato di avere un attaccamento al marchio",
-      "link": "https://www.hdmotori.it/bugatti-segreti-programme-solitaire/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T15:00:59+00:00"
-    },
-    {
-      "titolo": "Custom AI chips projected to outsell GPUs in 2027 — how AI agents threaten Nvidia’s CUDA moat, why hyperscalers are building their own silicon, and the risk of going custom",
-      "descrizione": "How is the proliferation of custom silicon set to affect AI and HPC markets going forward? And we explore what the future holds for dedicated GPUs.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/custom-ai-chips-projected-to-outsell-gpus-in-2027-how-ai-agents-threaten-nvidias-cuda-moat-why-hyperscalers-are-building-their-own-silicon-and-the-risk-of-going-custom",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-23T15:00:00+00:00"
-    },
-    {
-      "titolo": "WhatsApp supporta la crittografia post-quantistica ibrida",
-      "descrizione": "WhatsApp supporta la crittografia post-quantistica ibrida per le connessioni tra app e server (livello di trasporto) durante le chat one-to-one. The post WhatsApp supporta la crittografia post-quantistica ibrida appeared",
-      "link": "https://www.punto-informatico.it/whatsapp-supporta-la-crittografia-post-quantistica-ibrida/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T14:55:59+00:00"
-    },
-    {
-      "titolo": "Home Assistant OS, arriva l'installer ufficiale per Mac, Linux e Windows",
-      "descrizione": "Procedura di installazione semplificata per PC, server, macchine virtuali e dev board.",
-      "link": "https://www.hdblog.it/windows/articoli/n681134/home-assistant-os-installer-ufficiale-download-app/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T14:40:00+00:00"
-    },
-    {
-      "titolo": "Xiaomi 18 Pro provato: display sul retro compatto e cosa cambia dal Pro Max | VIDEO",
-      "descrizione": "Abbiamo provato la variante compatta della famiglia Xiaomi 18 Pro. Cosa cambia rispetto al Max e come si comporta in viaggio il comodo display posteriore?",
-      "link": "https://www.hdblog.it/smartphone/speciali/n680562/xiaomi-18-pro-prova-test-cosa-cambia-compatto/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T14:31:00+00:00"
-    },
-    {
-      "titolo": "Community-made NoExcuse mod brings 6x ML multi-frame generation and RX 9000 upscaling to AMD RX 6000 and 7000 GPUs",
-      "descrizione": "NoExcuse-FG upscaler blesses AMD 7000 and 6000 cards with ML-powered multi-frame generation up to 6X — SR variant also upgrades FSR upscaling",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/community-made-noexcuse-mod-brings-6x-ml-multi-frame-generation-and-rx-9000-upscaling-to-amd-rx-6000-and-7000-gpus-works-on-rx-9000-cards-too",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-23T14:30:00+00:00"
-    },
-    {
-      "titolo": "ChatGPT batte l'assicurazione: recuperati 2.855 dollari di danni",
-      "descrizione": "Un tamponamento, la polizza che fa muro e l'aiuto di ChatGPT: così una PR di Chicago ha recuperato 2.855 dollari dal carrozziere, nonostante una cifra inventata dall'IA",
-      "link": "https://www.hdmotori.it/rimborso-assicurazione-auto-chatgpt-incidente-michigan/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T14:00:41+00:00"
-    },
-    {
-      "titolo": "Carotina LIA: Lisciani risponde alle polemiche sul giocattolo AI",
-      "descrizione": "Lisciani risponde alle polemiche su Carotina LIA. e contesta il video diffuso sui social: mancano domande e contesto delle risposte. The post Carotina LIA: Lisciani risponde alle polemiche sul giocattolo AI appeared firs",
-      "link": "https://www.punto-informatico.it/carotina-lia-lisciani-risponde-polemiche-giocattolo-ai/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T13:52:24+00:00"
-    },
-    {
-      "titolo": "Nothing Phone (4c), ecco come sarà il nuovo imminente device di Carl Pei",
-      "descrizione": "Debutto in India intorno ai 250 euro?",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681130/nothing-phone-4c-specifiche-immagini-quando/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T13:45:00+00:00"
-    },
-    {
-      "titolo": "NemesIIS: attacco contro due dipartimenti statunitensi",
-      "descrizione": "I server IIS dei Dipartimenti di Giustizia e Stato degli Stati Uniti sono stati colpiti da attacchi effettuati sfruttando la vulnerabilità NemesIIS. The post NemesIIS: attacco contro due dipartimenti statunitensi appeare",
-      "link": "https://www.punto-informatico.it/nemesiis-attacco-contro-due-dipartimenti-statunitensi/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T13:34:53+00:00"
-    },
-    {
-      "titolo": "Stampa 3D, arriva lo strumento per aspirare il vecchio olio motore",
-      "descrizione": "Si chiama Oil Cap Vacuum Tool e permette di aspirare l’olio esausto in modo semplice e pulito, grazie a una pompa a depressione e adattatori",
-      "link": "https://www.hdmotori.it/strumento-aspira-olio-motore-stampa-3d/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T13:30:40+00:00"
-    },
-    {
-      "titolo": "Il phishing non è più scritto male, e le persone se ne stanno accorgendo troppo tardi",
-      "descrizione": "Il modo in cui la maggior parte delle persone riconosceva una truffa online era la scrittura. Un italiano approssimativo, una virgola fuori posto, un tono sbagliato, un “gentile cliente” e...",
-      "link": "https://www.ilsole24ore.com/art/il-phishing-non-e-piu-scritto-male-e-persone-se-ne-stanno-accorgendo-troppo-tardi-AJdEvLvC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-23T13:21:00+00:00"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24T06:12:16.106304+00:00",
+  "last_updated": "2026-12-24T13:58:04.825923+00:00",
   "items": [
     {
-      "titolo": "ChatGPT batte l'assicurazione: recuperati 2.855 dollari di danni",
-      "descrizione": "Un tamponamento, la polizza che fa muro e l'aiuto di ChatGPT: così una PR di Chicago ha recuperato 2.855 dollari dal carrozziere, nonostante una cifra inventata dall'IA",
-      "link": "https://www.hdmotori.it/rimborso-assicurazione-auto-chatgpt-incidente-michigan/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-23T14:00:41+00:00",
+      "titolo": "Sam Altman propone un’agenzia federale per la sicurezza AI",
+      "descrizione": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni. The post Sam Altman propone un’agenzia federale per la sicurezza AI",
+      "link": "https://www.punto-informatico.it/sam-altman-propone-agenzia-federale-sicurezza-ai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-24T11:01:43+00:00",
       "modello": "chatgpt"
     },
     {
@@ -26,20 +26,12 @@
       "modello": "gemini"
     },
     {
-      "titolo": "AI che si migliora da sola: perché Anthropic teme l’estate 2027?",
-      "descrizione": "L'AI potrebbe arrivare ad auto-migliorarsi da sola entro il 2027. Anthropic introduce una quarantena di 14 giorni per controllare i rischi. The post AI che si migliora da sola: perché Anthropic teme l’estate 2027? appear",
-      "link": "https://www.punto-informatico.it/ai-si-migliora-da-sola-perche-anthropic-teme-estare-2027/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-23T14:31:35+00:00",
-      "modello": "claude"
-    },
-    {
-      "titolo": "Open-source AI engine squeezes DeepSeek’s massive 552-billion-parameter AI onto a 12GB RTX 3060 by streaming 80% of it from an SSD",
-      "descrizione": "Magnitude runs a 249GB DeepSeek V4.1 Flash on an RTX 3060 with 12GB of VRAM and 32GB of RAM by reading most of it from an SSD.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/open-source-ai-engine-squeezes-deepseeks-massive-552-billion-parameter-ai-onto-a-12gb-rtx-3060-by-streaming-80-percent-of-it-from-an-ssd-claims-6-tokens-per-second-with-just-32gb-of-ram",
+      "titolo": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
+      "descrizione": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-21T15:10:00+00:00",
-      "modello": "altri"
+      "data": "2026-12-24T13:00:00+00:00",
+      "modello": "claude"
     }
   ]
 }
