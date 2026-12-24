@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T23:01:34.187230+00:00",
+  "last_updated": "2026-12-24T06:12:11.699639+00:00",
   "items": [
     {
       "titolo": "Apple Music in offerta limitata: 3 mesi gratis per i piani Individuale e Famiglia",
@@ -7,6 +7,13 @@
       "link": "https://www.punto-informatico.it/apple-music-3-mesi-gratis-piani-individuale-famiglia/",
       "fonte": "Punto Informatico",
       "data": "2026-12-23T20:11:49+00:00"
+    },
+    {
+      "titolo": "E-mail premium crittografata end-to-end a 1€ al mese con Proton Mail",
+      "descrizione": "Per tutelare la privacy delle proprie conversazioni è possibile affidarsi a Proton Mail, servizio che consente di ottenere una [affiliate_link link_id=”4955″]e-mail premium crittografata end-to-end a 1 euro per il primo",
+      "link": "https://www.punto-informatico.it/email-crittografata-end-to-end-offerta-proton/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-23T18:18:29+00:00"
     },
     {
       "titolo": "Falso sito Regione Toscana distribuisce un malware Android",
@@ -161,13 +168,6 @@
       "link": "https://www.ilsole24ore.com/art/il-phishing-non-e-piu-scritto-male-e-persone-se-ne-stanno-accorgendo-troppo-tardi-AJdEvLvC",
       "fonte": "Il Sole 24 ORE - Tecnologia",
       "data": "2026-12-23T13:21:00+00:00"
-    },
-    {
-      "titolo": "Latest SteamOS preview makes Nvidia GPUs workable at last",
-      "descrizione": "Valve bills SteamOS 3.10.2 as \"a small update,\" but Reddit users say it unlocks near-stable Nvidia GPU support and doesn't require any hacky workarounds. It's a meaningful step toward the out-of-the-box Team Green suppor",
-      "link": "https://www.tomshardware.com/software/linux/latest-steamos-preview-makes-nvidia-gpus-workable-at-last-near-stable-support-comes-with-the-caveat-of-an-awkward-installation-process",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-23T13:18:13+00:00"
     }
   ]
 }
