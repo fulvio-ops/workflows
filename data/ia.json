@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-24T13:58:04.825923+00:00",
+  "last_updated": "2026-12-24T22:59:19.373994+00:00",
   "items": [
     {
-      "titolo": "Sam Altman propone un’agenzia federale per la sicurezza AI",
-      "descrizione": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni. The post Sam Altman propone un’agenzia federale per la sicurezza AI",
-      "link": "https://www.punto-informatico.it/sam-altman-propone-agenzia-federale-sicurezza-ai/",
+      "titolo": "OpenAI ripristina l’uso del modello AI che organizza matrimoni",
+      "descrizione": "Dopo aver implementato misure più restrittive, OpenAI ha ripristinato l'uso interno del modello EIM-1 che aveva organizzato un matrimonio virtuale. The post OpenAI ripristina l’uso del modello AI che organizza matrimoni",
+      "link": "https://www.punto-informatico.it/openai-ripristina-uso-modello-ai-organizza-matrimoni/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-24T11:01:43+00:00",
+      "data": "2026-12-24T16:53:49+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,19 +18,19 @@
       "modello": "copilot"
     },
     {
-      "titolo": "I tried Google Home’s big December update – now Gemini gets to the point",
-      "descrizione": "From a little holiday magic to new automations, there’s plenty to like about Google’s smart home update.",
-      "link": "https://www.zdnet.com/home-and-office/google-home-gemini-december-update/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-22T21:38:31+00:00",
+      "titolo": "Gemini ora può cercare e riassumere le chat di Google Messaggi",
+      "descrizione": "Parte una beta negli USA per accedere alle conversazioni con Gemini.",
+      "link": "https://www.hdblog.it/google/articoli/n681162/gemini-google-messaggi-ricerca-riassunto-chat-beta/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T17:15:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average — MacBook Pro could run AI as capable as Claude Fable 5 by mid-2027",
-      "descrizione": "Epoch AI finds open models that fit on a 48GB MacBook Pro matched frontier AI an average of 11.2 months later.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/a-macbook-pro-could-run-ai-as-capable-as-claude-fable-5-by-mid-2027-laptop-sized-models-are-five-to-seven-months-behind-on-coding-and-science-but-more-than-two-years-behind-on-facts",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-24T13:00:00+00:00",
+      "titolo": "Anthropic, modelli AI possono eludere i controlli: i risultati di METR",
+      "descrizione": "Due valutazioni indipendenti rilevano limiti nel monitoraggio dei modelli interni.",
+      "link": "https://www.hdblog.it/sicurezza/articoli/n681164/anthropic-metr-modelli-ai-controlli-rischi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-24T16:35:00+00:00",
       "modello": "claude"
     }
   ]
