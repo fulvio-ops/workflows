@@ -1,8 +1,22 @@
 {
-  "last_updated": "2026-12-25T13:54:43.324339+00:00",
+  "last_updated": "2026-12-25T22:58:56.536858+00:00",
   "items": [
     {
-      "titolo": "Nexi: «Rilevato un accesso non autorizzato a uno dei nostri sistemi»",
+      "titolo": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+      "descrizione": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
+      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "titolo": "OPPO Reno16 F 5G: batteria molto grande, fotocamera nitida e prezzo abbordabile",
+      "descrizione": "L'OPPO Reno16 F 5G ha una batteria da 6500 mAh, un sensore principale della fotocamera da 50 MP ed è tuo a meno di 400€. The post OPPO Reno16 F 5G: batteria molto grande, fotocamera nitida e prezzo abbordabile appeared f",
+      "link": "https://www.punto-informatico.it/oppo-reno16-f-5g-batteria-molto-grande-fotocamera-nitida-prezzo-abbordabile/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-25T13:59:07+00:00"
+    },
+    {
+      "titolo": "Nexi: «Accesso non autorizzato a uno dei nostri sistemi: coinvolte solo 42mila transazioni»",
       "descrizione": "«Lo scorso 10 dicembre abbiamo rilevato un accesso non autorizzato a uno dei nostri sistemi e abbiamo immediatamente adottato le necessarie misure di contenimento. Le analisi condotte hanno consentito di...",
       "link": "https://www.ilsole24ore.com/art/nexi-rilevato-accesso-non-autorizzato-uno-nostri-sistemi-AJO0GvwC",
       "fonte": "Il Sole 24 ORE - Tecnologia",
@@ -114,13 +128,6 @@
       "data": "2026-12-24T17:15:00+00:00"
     },
     {
-      "titolo": "Galaxy S23 FE, finalmente parte la beta di One UI 9.0 con Android 17",
-      "descrizione": "Samsung ha avviato il programma di test in India e Corea del Sud.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681169/samsung-galaxy-s23-fe-one-ui-9-beta-android-17/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T16:15:00+00:00"
-    },
-    {
       "titolo": "Just the Links disattiva i riassunti AI e mostra i link",
       "descrizione": "Just the Links è l'estensione sviluppata dalla EFF che rimuove i riassunti AI da Bing e Google Search, mostrando solo l'elenco dei siti web. The post Just the Links disattiva i riassunti AI e mostra i link appeared first",
       "link": "https://www.punto-informatico.it/just-the-links-disattiva-riassunti-ai-mostra-link/",
@@ -161,13 +168,6 @@
       "link": "https://www.tomshardware.com/monitors/gaming-monitors/annoyed-by-gigabytes-automatic-oled-monitor-dimming-modder-fixes-feature-with-a-one-byte-ai-firmware-mod-unlocks-static-control-though-bricking-and-burn-in-risks-remain",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-24T14:10:00+00:00"
-    },
-    {
-      "titolo": "Come Google, anche Meta sa che l’AI sta strozzando i siti web",
-      "descrizione": "Nei documenti desecretati della causa con Entrepreneur, Meta riconosce che i suoi strumenti AI sottraggono traffico ai siti degli editori. The post Come Google, anche Meta sa che l’AI sta strozzando i siti web appeared f",
-      "link": "https://www.punto-informatico.it/meta-ai-strozzando-siti-web/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-24T13:57:53+00:00"
     }
   ]
 }

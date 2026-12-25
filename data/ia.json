@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-25T13:54:46.394920+00:00",
+  "last_updated": "2026-12-25T22:59:00.539562+00:00",
   "items": [
     {
-      "titolo": "ChatGPT e Codex ora generano musica, effetti sonori e voci",
-      "descrizione": "OpenAI introduce la generazione audio da testo nei piani a pagamento.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n681243/chatgpt-codex-sound-generazione-audio-musica/",
+      "titolo": "Meta sapeva cosa stava facendo con l'uso dell'AI a scapito degli editori",
+      "descrizione": "Ne parlano alcuni documenti desecretati",
+      "link": "https://www.hdblog.it/mercato/articoli/n681282/meta-ai-editori-documenti-segreti/",
       "fonte": "HDblog.it",
-      "data": "2026-12-25T07:25:00+00:00",
+      "data": "2026-12-25T16:30:00+00:00",
       "modello": "chatgpt"
     },
     {
@@ -26,7 +26,7 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash — ‘What if I stole this guy’s game?’, dev fears more AI copycats will follow",
+      "titolo": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
       "descrizione": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
       "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
       "fonte": "Latest from Tom's Hardware",
