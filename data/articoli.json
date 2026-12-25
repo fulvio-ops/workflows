@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-24T22:59:14.987077+00:00",
+  "last_updated": "2026-12-25T06:09:15.761549+00:00",
   "items": [
+    {
+      "titolo": "Conto corrente online a zero spese per tutto il 2027 con SelfyConto",
+      "descrizione": "In questi ultimi giorni dell’anno si è parlato spesso del conto corrente, per via della misura contenuta nella manovra finanziaria per il 2027 che prevede lo stop allo stipendio su conto cointestato. Una discussione che",
+      "link": "https://www.punto-informatico.it/fintech/conti/conto-corrente-online-zero-spese-2027-selfyconto/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-25T06:00:22+00:00"
+    },
     {
       "titolo": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
       "descrizione": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
@@ -161,13 +168,6 @@
       "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-24T11:00:00+00:00"
-    },
-    {
-      "titolo": "Anthropic introduce restrizioni a ricerca con AI. Altman: serve agenzia federale",
-      "descrizione": "Annuncio di McCandlish: limitazioni al nuovo modello Claude Opus. Il ceo di OpenAI: «Momento delicato che richiede intervento governativo»",
-      "link": "https://www.ilsole24ore.com/art/anthropic-introdurra-restrizioni-ricerca-l-intelligenza-artificiale-AJOqnHwC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-24T10:51:00+00:00"
     }
   ]
 }
