@@ -1,6 +1,90 @@
 {
-  "last_updated": "2026-12-25T06:09:15.761549+00:00",
+  "last_updated": "2026-12-25T13:54:43.324339+00:00",
   "items": [
+    {
+      "titolo": "Nexi: «Rilevato un accesso non autorizzato a uno dei nostri sistemi»",
+      "descrizione": "«Lo scorso 10 dicembre abbiamo rilevato un accesso non autorizzato a uno dei nostri sistemi e abbiamo immediatamente adottato le necessarie misure di contenimento. Le analisi condotte hanno consentito di...",
+      "link": "https://www.ilsole24ore.com/art/nexi-rilevato-accesso-non-autorizzato-uno-nostri-sistemi-AJO0GvwC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-25T12:53:00+00:00"
+    },
+    {
+      "titolo": "iPad Air OLED da 11 pollici, avviata la produzione dei display",
+      "descrizione": "BOE avrebbe avviato la produzione in serie dei pannelli OLED per il prossimo iPad Air da 11 pollici.",
+      "link": "https://www.hdblog.it/tablet/articoli/n681256/ipad-air-oled-11-boe-produzione-display/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T11:55:00+00:00"
+    },
+    {
+      "titolo": "Everything to Look for When Buying a New Laptop Right Now",
+      "descrizione": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
+      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
+      "fonte": "WIRED",
+      "data": "2026-12-25T10:30:00+00:00"
+    },
+    {
+      "titolo": "This Is What a Quantum Guitar Sounds Like",
+      "descrizione": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
+      "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
+      "fonte": "WIRED",
+      "data": "2026-12-25T10:00:00+00:00"
+    },
+    {
+      "titolo": "Windows 11, SSD più veloci con il supporto nativo NVMe",
+      "descrizione": "Microsoft prepara un nuovo stack di archiviazione per Windows 11.",
+      "link": "https://www.hdblog.it/hardware/articoli/n681246/windows-11-nvme-nativo-ssd-prestazioni/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T09:55:00+00:00"
+    },
+    {
+      "titolo": "Siri AI, limiti giornalieri anche per sveglie e promemoria",
+      "descrizione": "Diversi utenti segnalano blocchi anche per le richieste più semplici.",
+      "link": "https://www.hdblog.it/apple/articoli/n681247/siri-ai-limiti-sveglie-promemoria/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T08:55:00+00:00"
+    },
+    {
+      "titolo": "Mercedes-AMG, la firma sotto il cofano sopravvive al V8: cosa cambia sulla GT elettrica",
+      "descrizione": "La nuova GT 4 porte elettrica conserva la targhetta firmata tipica delle AMG, ma il nome inciso non appartiene più a chi ha assemblato il motore",
+      "link": "https://www.hdmotori.it/mercedes-amg-firma-motore-elettrico/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T08:00:41+00:00"
+    },
+    {
+      "titolo": "Ray-Ban e Oakley Meta, stop alle vendite nei Paesi Bassi",
+      "descrizione": "Il tribunale di Amsterdam blocca le vendite degli occhiali Meta per motivi di privacy.",
+      "link": "https://www.hdblog.it/indossabili/articoli/n681271/ray-ban-oakley-meta-stop-vendite-paesi-bassi-privacy/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T07:55:00+00:00"
+    },
+    {
+      "titolo": "Natale con MediaWorld: scatta il 15% di sconto con Carta CLUB",
+      "descrizione": "Dal 25 al 28 dicembre sconto del 15% da MediaWorld con Carta CLUB su tech, GTA VI e casa, più il preordine esclusivo del volante PS5 MOZA R5S Pro.",
+      "link": "https://www.hdblog.it/hardware/articoli/n680541/natale-mediaworld-sconto-carta-club/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T07:31:00+00:00"
+    },
+    {
+      "titolo": "ChatGPT e Codex ora generano musica, effetti sonori e voci",
+      "descrizione": "OpenAI introduce la generazione audio da testo nei piani a pagamento.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681243/chatgpt-codex-sound-generazione-audio-musica/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T07:25:00+00:00"
+    },
+    {
+      "titolo": "iPhone 18, Apple potrebbe scendere a compromessi per contenere il prezzo",
+      "descrizione": "Scopriamo quali.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681269/iphone-18-rumor-tagli-display-ram-batteria-prezzo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T07:05:00+00:00"
+    },
+    {
+      "titolo": "Nothing Phone (4c) è pronto: economico e in arrivo già a dicembre",
+      "descrizione": "Lancio fissato per l'India.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681267/nothing-phone-4c-economico-lancio-data-2026-design/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-25T06:55:00+00:00"
+    },
     {
       "titolo": "Conto corrente online a zero spese per tutto il 2027 con SelfyConto",
       "descrizione": "In questi ultimi giorni dell’anno si è parlato spesso del conto corrente, per via della misura contenuta nella manovra finanziaria per il 2027 che prevede lo stop allo stipendio su conto cointestato. Una discussione che",
@@ -9,18 +93,11 @@
       "data": "2026-12-25T06:00:22+00:00"
     },
     {
-      "titolo": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+      "titolo": "Nvidia AI chips hit glut in the wake of fresh US government restrictions",
       "descrizione": "New government restrictions on AI chip exports have created a sudden high-supply window for Nvidia chips, disrupting operations for resellers and brokers who'd export chips to Chinese companies.",
       "link": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-24T21:30:00+00:00"
-    },
-    {
-      "titolo": "Buyer opens used MSI GTX 1650 to find double-sided tape ‘cooling’ the VRAM chips — uneven strips sit atop leftover thermal pad material",
-      "descrizione": "A Redditor repasting a second-hand MSI GeForce GTX 1650 Ventus found double-sided tape on the card’s VRAM.",
-      "link": "https://www.tomshardware.com/pc-components/gpus/used-msi-geforce-gtx-1650-teardown-uncovers-double-sided-tape-cooling-the-vram-uneven-strips-sit-atop-worn-thermal-pads",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-24T20:30:00+00:00"
     },
     {
       "titolo": "Slitta in panne in autostrada: a soccorrere Babbo Natale ci pensa la Polizia di Stato",
@@ -58,13 +135,6 @@
       "data": "2026-12-24T15:18:33+00:00"
     },
     {
-      "titolo": "iPhone 18, Air 2 e 18e: i modellini anticipano il design. Il base somiglia a un Galaxy S26",
-      "descrizione": "Cambio di design dopo anni di \"pillola\"?",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681239/iphone-18-18e-air-2-design-fotocamere-dummy-2027/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T14:50:00+00:00"
-    },
-    {
       "titolo": "Cosa c’è nel futuro di DAZN: vendita, IPO o Disney?",
       "descrizione": "DAZN starebbe valutando la vendita, una quotazione in borsa o nuove partnership: le ipotesi sul futuro della piattaforma e dell'azienda. The post Cosa c’è nel futuro di DAZN: vendita, IPO o Disney? appeared first on Punt",
       "link": "https://www.punto-informatico.it/futuro-dazn-vendita-ipo-disney/",
@@ -77,20 +147,6 @@
       "link": "https://www.punto-informatico.it/cyber-resilience-act-cyber-solidarity-act-versioni-italiane/",
       "fonte": "Punto Informatico",
       "data": "2026-12-24T14:46:18+00:00"
-    },
-    {
-      "titolo": "Honor Robot Phone avrà un erede: ecco cosa sappiamo",
-      "descrizione": "Dovrebbe arrivare a meno di un anno di distanza dal lancio del primo.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681234/honor-robot-phone--2-uscita-primavera-2027-leak/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T14:40:00+00:00"
-    },
-    {
-      "titolo": "Tesla, incidente mortale con Autopilot attivo: quegli 11 secondi al centro delle accuse",
-      "descrizione": "Negli Stati Uniti una nuova causa contro Tesla riaccende le polemiche sull’Autopilot dopo un incidente mortale contro il rimorchio di un camion",
-      "link": "https://www.hdmotori.it/autopilot-tesla-incidente-mortale-causa/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T14:30:36+00:00"
     },
     {
       "titolo": "Scegliere il film per la Vigilia: su Disney+ c’è Mamma, ho perso l’aereo",
@@ -112,62 +168,6 @@
       "link": "https://www.punto-informatico.it/meta-ai-strozzando-siti-web/",
       "fonte": "Punto Informatico",
       "data": "2026-12-24T13:57:53+00:00"
-    },
-    {
-      "titolo": "Stop alla vendita degli occhiali Meta nei Paesi Bassi",
-      "descrizione": "Fermata la vendita degli occhiali smart di Meta nei Paesi Bassi: sono emerse criticità per la privacy e nella gestione delle registrazioni. The post Stop alla vendita degli occhiali Meta nei Paesi Bassi appeared first on",
-      "link": "https://www.punto-informatico.it/stop-vendita-occhiali-meta-paesi-bassi/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-24T13:14:30+00:00"
-    },
-    {
-      "titolo": "Porsche, nel video di Natale c'è un \"indizio\": arriva una nuova 930?",
-      "descrizione": "A vent'anni dal celebre video del 2006, il nuovo spot Porsche accende le ipotesi dei fan su una serie speciale ispirata alla storica 930 Turbo degli anni Settanta.",
-      "link": "https://www.hdmotori.it/porsche-video-930/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T13:00:57+00:00"
-    },
-    {
-      "titolo": "Migliori offerte Amazon della Vigilia: Blink a 19,99€, Samsung OLED e notebook HP in sconto",
-      "descrizione": "Blink Mini 2K+ a 19,99€, Samsung OLED 48\" a 849€, notebook HP e ASUS, cuffie Beats e Sennheiser: le migliori offerte Amazon del 24 dicembre.",
-      "link": "https://www.hdblog.it/amazon/offerte/n681225/migliori-offerte-amazon-24-dicembre-2026/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T12:10:00+00:00"
-    },
-    {
-      "titolo": "Utility sues 14 landowners to force high-voltage power line for Meta's $50 billion Hyperion AI data center",
-      "descrizione": "Entergy has sued 14 owners of land in Lincoln Parish, 50 miles from Meta's north Louisiana Hyperion data center, in an attempt to force through the building of a high-voltage transmission line to power it.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/utility-sues-14-landowners-to-power-metas-usd50-billion-hyperion-ai-data-center-entergy-initially-offered-farmers-less-than-usd2-000-for-power-lines",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-24T12:00:00+00:00"
-    },
-    {
-      "titolo": "Oppo A7 Ultra ufficiale: batteria record, super robusto e resistente",
-      "descrizione": "Tra sette anni potrebbe avere un'autonomia residua di \"solo\" due giorni pieni, invece di tre. E potrebbe sopravvivere a una caduta anche se siete a bordo di un aereo!",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681224/oppo-a7-ultra-speciifche-immagini-prezzi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T11:50:00+00:00"
-    },
-    {
-      "titolo": "Un monitor della qualità dell'aria con autonomia super, con ESP32",
-      "descrizione": "Grazie anche al display e-ink, riesce a fare fino a 80 giorni lontano dal caricabatteria.",
-      "link": "https://www.hdblog.it/domotica/articoli/n681220/monitor-qualita-aria-esp32-display-e-ink/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T11:20:00+00:00"
-    },
-    {
-      "titolo": "Sam Altman propone un’agenzia federale per la sicurezza AI",
-      "descrizione": "Sam Altman (CEO di OpenAI) ha suggerito la creazione di un'agenzia federale che introduca limiti alle capacità dei modelli AI in base a standard comuni. The post Sam Altman propone un’agenzia federale per la sicurezza AI",
-      "link": "https://www.punto-informatico.it/sam-altman-propone-agenzia-federale-sicurezza-ai/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-24T11:01:43+00:00"
-    },
-    {
-      "titolo": "Working Nvidia AI servers declared 'destroyed in a fire' smuggled to China as scrap",
-      "descrizione": "A new smuggling method has emerged, with Nvidia servers making their way to China.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/nvidia-servers-that-were-destroyed-in-a-fire-reportedly-turn-up-in-china-in-great-condition-smugglers-may-have-found-a-way-to-bypass-export-controls",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-24T11:00:00+00:00"
     }
   ]
 }
