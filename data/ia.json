@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-26T05:59:00.344841+00:00",
+  "last_updated": "2026-12-26T13:13:50.588044+00:00",
   "items": [
     {
-      "titolo": "Meta sapeva cosa stava facendo con l'uso dell'AI a scapito degli editori",
-      "descrizione": "Ne parlano alcuni documenti desecretati",
-      "link": "https://www.hdblog.it/mercato/articoli/n681282/meta-ai-editori-documenti-segreti/",
+      "titolo": "ChatGPT e Codex, addio al supporto per i Mac Intel dal 15 gennaio",
+      "descrizione": "OpenAI interrompe il supporto ufficiale ai Mac con processore Intel.",
+      "link": "https://www.hdblog.it/apple/articoli/n681252/chatgpt-codex-fine-supporto-mac-intel/",
       "fonte": "HDblog.it",
-      "data": "2026-12-25T16:30:00+00:00",
+      "data": "2026-12-26T07:55:00+00:00",
       "modello": "chatgpt"
     },
     {
-      "titolo": "Copilot users must sign in to its new app by Dec. 31 – or else, warns Microsoft",
-      "descrizione": "You basically need to sign in or start over from scratch.",
-      "link": "https://www.zdnet.com/innovation/copilot-users-new-app-deadline-microsoft/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-22T16:38:12+00:00",
+      "titolo": "Windows 11, Microsoft ha riscritto l’app Foto con Claude e Copilot",
+      "descrizione": "La nuova Galleria di Foto è stata realizzata con agenti AI e tecnologie web.",
+      "link": "https://www.hdblog.it/microsoft/articoli/n681254/windows-11-foto-claude-copilot-webview/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T06:55:00+00:00",
       "modello": "copilot"
     },
     {
-      "titolo": "Gemini ora può cercare e riassumere le chat di Google Messaggi",
-      "descrizione": "Parte una beta negli USA per accedere alle conversazioni con Gemini.",
-      "link": "https://www.hdblog.it/google/articoli/n681162/gemini-google-messaggi-ricerca-riassunto-chat-beta/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-24T17:15:00+00:00",
+      "titolo": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "descrizione": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "fonte": "WIRED",
+      "data": "2026-12-26T10:30:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
-      "descrizione": "xQc rips off an upcoming Steam game using Claude and has the original game's indie developer \"disappointed and stressed out\"",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-25T13:29:07+00:00",
+      "titolo": "Windows 11, Microsoft ha riscritto l’app Foto con Claude e Copilot",
+      "descrizione": "La nuova Galleria di Foto è stata realizzata con agenti AI e tecnologie web.",
+      "link": "https://www.hdblog.it/microsoft/articoli/n681254/windows-11-foto-claude-copilot-webview/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T06:55:00+00:00",
       "modello": "claude"
     }
   ]
