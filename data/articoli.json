@@ -1,6 +1,48 @@
 {
-  "last_updated": "2026-12-26T13:13:48.500167+00:00",
+  "last_updated": "2026-12-26T21:55:02.806676+00:00",
   "items": [
+    {
+      "titolo": "Galaxy A58, il prossimo medio gamma di Samsung si avvicina: cosa sappiamo",
+      "descrizione": "Il lancio è atteso per il primo trimestre del 2027.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681319/samsung-galaxy-a58-certificazione-lancio-2027/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T18:15:00+00:00"
+    },
+    {
+      "titolo": "Samsung, prima foto dal vivo del Googlebook \"Origin\" da 14 pollici",
+      "descrizione": "Non svela molto, bisogna dire, ma almeno sappiamo che le cose si muovono.",
+      "link": "https://www.hdblog.it/portatili/articoli/n681317/samsung-googlebook-prima-foto-reale-leak/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T17:15:00+00:00"
+    },
+    {
+      "titolo": "iPhone 20 sarà più sottile e leggero ma avrà una batteria più grande per i rumor",
+      "descrizione": "I primi rumor sono promettenti.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681312/iphone-20-sottile-leggero-batteria-design-leak/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T14:20:00+00:00"
+    },
+    {
+      "titolo": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "descrizione": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "titolo": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
+      "descrizione": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-26T13:30:00+00:00"
+    },
+    {
+      "titolo": "Hisense E8T e E8T Pro, TV RGB Mini LED fino a 10.000 nit e 360 Hz",
+      "descrizione": "Hisense presenta in Cina le serie E8T ed E8T Pro con tecnologia RGB Mini LED, fino a 100 pollici e 10.000 nit di picco.",
+      "link": "https://www.hdblog.it/tv/articoli/n681263/hisense-e8t-pro-rgb-mini-led-10000-nit-360-hz/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T12:55:00+00:00"
+    },
     {
       "titolo": "Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2",
       "descrizione": "Gli auricolari wireless OPPO Enco Clip2 combinano l'AI e la conduzione ossea per audio e chiamate perfette e comfort impareggiabile. The post Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2 appeare",
@@ -9,7 +51,14 @@
       "data": "2026-12-26T12:45:45+00:00"
     },
     {
-      "titolo": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’ — Open-IOV dev alleges conflict of interest, is told to ‘stop harassing this project’",
+      "titolo": "IQOO 16R in dirittura d'arrivo: specifiche tecniche e prime immagini",
+      "descrizione": "Sembra un nuovo campione di fascia medio/alta con un ottimo rapporto prezzo/prestazioni.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681310/iqoo-16r-specifiche-immagini-quando/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-26T12:45:00+00:00"
+    },
+    {
+      "titolo": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
       "descrizione": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
       "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
       "fonte": "Latest from Tom's Hardware",
@@ -23,7 +72,7 @@
       "data": "2026-12-26T12:00:47+00:00"
     },
     {
-      "titolo": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod — tool replaces startup logo with deeper real-time diagnostics than stock Windows",
+      "titolo": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
       "descrizione": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
       "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
       "fonte": "Latest from Tom's Hardware",
@@ -44,7 +93,7 @@
       "data": "2026-12-26T11:31:00+00:00"
     },
     {
-      "titolo": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy — Snapmaker’s Arm Mali-G52 GPU powers built-in 480 x 320 display, Quake III and Diablo also playable via USB controller",
+      "titolo": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
       "descrizione": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in scr",
       "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
       "fonte": "Latest from Tom's Hardware",
@@ -86,27 +135,6 @@
       "data": "2026-12-26T09:55:00+00:00"
     },
     {
-      "titolo": "ChatGPT e Codex, addio al supporto per i Mac Intel dal 15 gennaio",
-      "descrizione": "OpenAI interrompe il supporto ufficiale ai Mac con processore Intel.",
-      "link": "https://www.hdblog.it/apple/articoli/n681252/chatgpt-codex-fine-supporto-mac-intel/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T07:55:00+00:00"
-    },
-    {
-      "titolo": "La prima kei car ibrida è di Daihatsu: come funziona la nuova tecnologia",
-      "descrizione": "Il nuovo sistema e-Smart Hybrid debutta sulle piccole giapponesi: promette consumi ridotti, fino a 1.000 km di autonomia e nessuna ricarica alla presa",
-      "link": "https://www.hdmotori.it/daihatsu-prima-kei-car-ibrida/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T07:00:30+00:00"
-    },
-    {
-      "titolo": "Windows 11, Microsoft ha riscritto l’app Foto con Claude e Copilot",
-      "descrizione": "La nuova Galleria di Foto è stata realizzata con agenti AI e tecnologie web.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n681254/windows-11-foto-claude-copilot-webview/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T06:55:00+00:00"
-    },
-    {
       "titolo": "Media maker Maxell cheers 47% boom in CD and DVD sales",
       "descrizione": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
       "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
@@ -128,13 +156,6 @@
       "data": "2026-12-25T12:53:00+00:00"
     },
     {
-      "titolo": "iPad Air OLED da 11 pollici, avviata la produzione dei display",
-      "descrizione": "BOE avrebbe avviato la produzione in serie dei pannelli OLED per il prossimo iPad Air da 11 pollici.",
-      "link": "https://www.hdblog.it/tablet/articoli/n681256/ipad-air-oled-11-boe-produzione-display/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-25T11:55:00+00:00"
-    },
-    {
       "titolo": "Everything to Look for When Buying a New Laptop Right Now",
       "descrizione": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
       "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
@@ -147,27 +168,6 @@
       "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
       "fonte": "WIRED",
       "data": "2026-12-25T10:00:00+00:00"
-    },
-    {
-      "titolo": "Windows 11, SSD più veloci con il supporto nativo NVMe",
-      "descrizione": "Microsoft prepara un nuovo stack di archiviazione per Windows 11.",
-      "link": "https://www.hdblog.it/hardware/articoli/n681246/windows-11-nvme-nativo-ssd-prestazioni/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-25T09:55:00+00:00"
-    },
-    {
-      "titolo": "Siri AI, limiti giornalieri anche per sveglie e promemoria",
-      "descrizione": "Diversi utenti segnalano blocchi anche per le richieste più semplici.",
-      "link": "https://www.hdblog.it/apple/articoli/n681247/siri-ai-limiti-sveglie-promemoria/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-25T08:55:00+00:00"
-    },
-    {
-      "titolo": "Conto corrente online a zero spese per tutto il 2027 con SelfyConto",
-      "descrizione": "In questi ultimi giorni dell’anno si è parlato spesso del conto corrente, per via della misura contenuta nella manovra finanziaria per il 2027 che prevede lo stop allo stipendio su conto cointestato. Una discussione che",
-      "link": "https://www.punto-informatico.it/fintech/conti/conto-corrente-online-zero-spese-2027-selfyconto/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-25T06:00:22+00:00"
     }
   ]
 }
