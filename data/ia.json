@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-27T05:51:25.721062+00:00",
+  "last_updated": "2026-12-27T13:25:53.954014+00:00",
   "items": [
     {
-      "titolo": "Logitech G Pro X2 Rapid review: Surprisingly refined but still mainstream",
-      "descrizione": "Logitech's G Pro X2 Rapid keyboard features a solid build and a refined typing experience, as well as a built-in OLED screen for adjusting settings without G Hub and up to an 8,000 Hz polling rate. But it's still a mains",
-      "link": "https://www.tomshardware.com/peripherals/gaming-keyboards/logitech-g-pro-x2-rapid-review",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T17:00:00+00:00",
+      "titolo": "L'AI riproduce un vinile senza giradischi: basta la videocamera dello smartphone",
+      "descrizione": "GPT 6.3-Astra di OpenAI colpisce (e stupisce) ancora.",
+      "link": "https://www.hdblog.it/altadefinizione/articoli/n681347/openai-gpt-6-3-astra-dischi-vinile-videocamera/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T11:25:00+00:00",
       "modello": "chatgpt"
     },
     {
@@ -26,11 +26,11 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Claude, i progetti ora possono comunicare tra loro",
-      "descrizione": "Anthropic sperimenta lo scambio di messaggi tra progetti in Claude.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n681249/claude-progetti-comunicazione-beta/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T13:55:00+00:00",
+      "titolo": "It’s Official. I’m a Widget Guy Now",
+      "descrizione": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "fonte": "WIRED",
+      "data": "2026-12-27T10:30:00+00:00",
       "modello": "claude"
     }
   ]

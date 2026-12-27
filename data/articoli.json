@@ -1,6 +1,104 @@
 {
-  "last_updated": "2026-12-27T05:51:20.359854+00:00",
+  "last_updated": "2026-12-27T13:25:49.307495+00:00",
   "items": [
+    {
+      "titolo": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
+      "descrizione": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
+      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T13:12:08+00:00"
+    },
+    {
+      "titolo": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
+      "descrizione": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
+      "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T13:00:00+00:00"
+    },
+    {
+      "titolo": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
+      "descrizione": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T12:40:00+00:00"
+    },
+    {
+      "titolo": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "descrizione": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
+      "link": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T12:00:00+00:00"
+    },
+    {
+      "titolo": "Huawei Nova 17 SE avrà una batteria super: 40% in più di capacità in un solo anno",
+      "descrizione": "Potrebbe arrivare addirittura a 12.000 mAh.",
+      "link": "https://www.hdblog.it/huawei/articoli/n681348/huawei-nova-17-se-batteria-record-capacita/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T11:55:00+00:00"
+    },
+    {
+      "titolo": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
+      "descrizione": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
+      "link": "https://www.wired.com/story/best-air-quality-monitors/",
+      "fonte": "WIRED",
+      "data": "2026-12-27T11:05:00+00:00"
+    },
+    {
+      "titolo": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "descrizione": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
+      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
+      "fonte": "WIRED",
+      "data": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "titolo": "It’s Official. I’m a Widget Guy Now",
+      "descrizione": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "fonte": "WIRED",
+      "data": "2026-12-27T10:30:00+00:00"
+    },
+    {
+      "titolo": "Windows 11, Microsoft rilascia sfondi gratuiti ispirati al mitico \"Bliss\" di Windows XP",
+      "descrizione": "Un omaggio alla community degli Insider di cui tutti possono beneficiare. E senza AI!",
+      "link": "https://www.hdblog.it/microsoft/articoli/n681336/windows-11-sfondo-bliss-xp-minimal-insider/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T09:25:00+00:00"
+    },
+    {
+      "titolo": "Nuova MG ZS: come si evolverà il SUV cinese nel 2027",
+      "descrizione": "Il SUV cinese più venduto in Italia si rinnova nel 2027 con modifiche estetiche, un abitacolo rivisto e una nuova motorizzazione ibrida ricaricabile",
+      "link": "https://www.hdmotori.it/mg-zs-2027-cosa-aspettarsi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T09:00:43+00:00"
+    },
+    {
+      "titolo": "Intel Open Image Denoise 3.0 alpha, ricostruzione delle immagini con AI",
+      "descrizione": "Intel rilascia la prima alpha di Open Image Denoise 3.0 con nuovi filtri neurali, denoising temporale e upscaling.",
+      "link": "https://www.hdblog.it/intel/articoli/n681262/intel-open-image-denoise-3-0-alpha/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T08:55:00+00:00"
+    },
+    {
+      "titolo": "OpenAI riprende i test di EIM-1, chiarito cosa è andato storto",
+      "descrizione": "OpenAI riprende i test interni di EIM-1 con condizioni più restrittive.",
+      "link": "https://www.hdblog.it/sicurezza/articoli/n681244/openai-eim1-ripresa-test-sicurezza/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T07:55:00+00:00"
+    },
+    {
+      "titolo": "DJI, la FCC blocca anche i droni e le fotocamere rimarchiati",
+      "descrizione": "Nuove restrizioni negli Stati Uniti per nove aziende legate a DJI.",
+      "link": "https://www.hdblog.it/droni/articoli/n681250/dji-fcc-divieto-droni-marchi-alternativi/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T06:55:00+00:00"
+    },
+    {
+      "titolo": "Apple Music: 3 mesi gratuiti per i nuovi iscritti entro il 6 gennaio",
+      "descrizione": "Apple Music è in offerta per un periodo di tempo limitato. La promozione, in scadenza il prossimo 6 gennaio, [affiliate_link link_id=”3420″]consente ai nuovi iscritti di beneficiare di 3 mesi gratuiti[/affiliate_link], p",
+      "link": "https://www.punto-informatico.it/apple-music-3-mesi-gratuiti-nuovi-iscritti-entro-6-gennaio/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-27T06:00:26+00:00"
+    },
     {
       "titolo": "Galaxy A58, il prossimo medio gamma di Samsung si avvicina: cosa sappiamo",
       "descrizione": "Il lancio è atteso per il primo trimestre del 2027.",
@@ -37,25 +135,11 @@
       "data": "2026-12-26T13:30:00+00:00"
     },
     {
-      "titolo": "Hisense E8T e E8T Pro, TV RGB Mini LED fino a 10.000 nit e 360 Hz",
-      "descrizione": "Hisense presenta in Cina le serie E8T ed E8T Pro con tecnologia RGB Mini LED, fino a 100 pollici e 10.000 nit di picco.",
-      "link": "https://www.hdblog.it/tv/articoli/n681263/hisense-e8t-pro-rgb-mini-led-10000-nit-360-hz/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T12:55:00+00:00"
-    },
-    {
       "titolo": "Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2",
       "descrizione": "Gli auricolari wireless OPPO Enco Clip2 combinano l'AI e la conduzione ossea per audio e chiamate perfette e comfort impareggiabile. The post Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2 appeare",
       "link": "https://www.punto-informatico.it/suono-avvolgente-comfort-con-auricolari-wireless-oppo-enco-clip2/",
       "fonte": "Punto Informatico",
       "data": "2026-12-26T12:45:45+00:00"
-    },
-    {
-      "titolo": "IQOO 16R in dirittura d'arrivo: specifiche tecniche e prime immagini",
-      "descrizione": "Sembra un nuovo campione di fascia medio/alta con un ottimo rapporto prezzo/prestazioni.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681310/iqoo-16r-specifiche-immagini-quando/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T12:45:00+00:00"
     },
     {
       "titolo": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
@@ -65,25 +149,11 @@
       "data": "2026-12-26T12:15:00+00:00"
     },
     {
-      "titolo": "Bugatti EB110 Super Sport di Schumacher all'asta: stima 7-8 milioni",
-      "descrizione": "La Bugatti EB110 Super Sport del 1994 appartenuta a Michael Schumacher va all'asta da RM Sotheby's a Parigi il 3 febbraio: ecco la storia e la stima milionaria.",
-      "link": "https://www.hdmotori.it/bugatti-eb110-super-sport-schumacher-asta-parigi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T12:00:47+00:00"
-    },
-    {
       "titolo": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
       "descrizione": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
       "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-26T11:50:00+00:00"
-    },
-    {
-      "titolo": "Redmi Turbo 6 Pro Max di nome e di fatto: batteria enorme e display a 185 Hz per i rumor",
-      "descrizione": "Redmi alza ancora l'asticella.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681306/redmi-turbo-6-pro-max-batteria-schermo-specifiche/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T11:31:00+00:00"
     },
     {
       "titolo": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
@@ -98,76 +168,6 @@
       "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-26T11:00:00+00:00"
-    },
-    {
-      "titolo": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
-      "descrizione": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
-      "link": "https://www.wired.com/review/uuna-tek-iauto-handwriting-machine/",
-      "fonte": "WIRED",
-      "data": "2026-12-26T11:00:00+00:00"
-    },
-    {
-      "titolo": "Social Media Is Experiencing Its Big Tobacco Moment",
-      "descrizione": "Five years after Frances Haugen blew the whistle on Meta, social media companies are being compelled for the first time to make wholesale changes to better protect kids on their platforms.",
-      "link": "https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/",
-      "fonte": "WIRED",
-      "data": "2026-12-26T11:00:00+00:00"
-    },
-    {
-      "titolo": "Xbox Series S diventa una console portatile con schermo AMOLED",
-      "descrizione": "Un modder ha trasformato una Xbox Series S in una console portatile con display AMOLED, batteria e due SSD.",
-      "link": "https://www.hdblog.it/microsoft/articoli/n681260/xbox-series-s-portatile-modder-amoled/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T10:55:00+00:00"
-    },
-    {
-      "titolo": "150 euro di multa per una sveglia troppo alta",
-      "descrizione": "Un uomo in Austria è stato multato di 150 euro perché la sua sveglia disturbava i vicini: ora può fare ricorso contro la sanzione. The post 150 euro di multa per una sveglia troppo alta appeared first on Punto Informatic",
-      "link": "https://www.punto-informatico.it/150-euro-multa-sveglia-troppo-alta/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-26T10:00:39+00:00"
-    },
-    {
-      "titolo": "Neutrino-2, il modello AI da 26 miliardi di parametri in soli 4,8 GB",
-      "descrizione": "Fermion Research presenta Neutrino-2, un modello di ragionamento compresso che funziona anche sui Mac con Apple Silicon.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n681257/neutrino-2-ai-26b-4-8-gb/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T09:55:00+00:00"
-    },
-    {
-      "titolo": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "descrizione": "Iconic blank media mogul Maxell has taken to social media to cheer a reported boom in the sales of CDs and DVDs, which are as much as 47% up according to a large UK charity.",
-      "link": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "titolo": "OPPO Reno16 F 5G: batteria molto grande, fotocamera nitida e prezzo abbordabile",
-      "descrizione": "L'OPPO Reno16 F 5G ha una batteria da 6500 mAh, un sensore principale della fotocamera da 50 MP ed è tuo a meno di 400€. The post OPPO Reno16 F 5G: batteria molto grande, fotocamera nitida e prezzo abbordabile appeared f",
-      "link": "https://www.punto-informatico.it/oppo-reno16-f-5g-batteria-molto-grande-fotocamera-nitida-prezzo-abbordabile/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-25T13:59:07+00:00"
-    },
-    {
-      "titolo": "Nexi: «Accesso non autorizzato a uno dei nostri sistemi: coinvolte solo 42mila transazioni»",
-      "descrizione": "«Lo scorso 10 dicembre abbiamo rilevato un accesso non autorizzato a uno dei nostri sistemi e abbiamo immediatamente adottato le necessarie misure di contenimento. Le analisi condotte hanno consentito di...",
-      "link": "https://www.ilsole24ore.com/art/nexi-rilevato-accesso-non-autorizzato-uno-nostri-sistemi-AJO0GvwC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-25T12:53:00+00:00"
-    },
-    {
-      "titolo": "Everything to Look for When Buying a New Laptop Right Now",
-      "descrizione": "Shopping for a laptop can be infuriating. Here’s how to sift through the acronyms, storage options, and extra features to find the best one for you.",
-      "link": "https://www.wired.com/story/how-to-buy-the-right-laptop-for-you/",
-      "fonte": "WIRED",
-      "data": "2026-12-25T10:30:00+00:00"
-    },
-    {
-      "titolo": "This Is What a Quantum Guitar Sounds Like",
-      "descrizione": "A metal musician and physics professor built a quantum guitar, the sound of which is manipulated by a qubit in a synthesizer. Here’s how it works.",
-      "link": "https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/",
-      "fonte": "WIRED",
-      "data": "2026-12-25T10:00:00+00:00"
     }
   ]
 }
