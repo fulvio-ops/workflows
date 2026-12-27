@@ -1,29 +1,85 @@
 {
-  "last_updated": "2026-12-27T13:25:49.307495+00:00",
+  "last_updated": "2026-12-27T22:20:37.114506+00:00",
   "items": [
     {
-      "titolo": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve — shaky truce period was used to get people to safety",
+      "titolo": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
+      "descrizione": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
+      "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T18:25:00+00:00"
+    },
+    {
+      "titolo": "Fallout 4 è stato decompilato al 100%, fioccano già le mod con RT e DLSS",
+      "descrizione": "Framerate raddoppiato grazie a DLSS e DirectX 12.",
+      "link": "https://www.hdblog.it/windows/articoli/n681357/fallout-4-decompilato-modding-ai-dlss-ray-tracing/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T16:25:00+00:00"
+    },
+    {
+      "titolo": "JBL GO Essential 2 a 27€: il miglior prezzo per uno speaker Bluetooth portatile",
+      "descrizione": "JBL GO Essential 2 è uno straordinario speaker Bluetooth portatile resistente all'acqua e alla polvere che oggi puoi avere a soli 27€ circa. The post JBL GO Essential 2 a 27€: il miglior prezzo per uno speaker Bluetooth",
+      "link": "https://www.punto-informatico.it/jbl-go-essential-2-27e-miglior-prezzo-per-speaker-bluetooth-portatile/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-27T16:22:04+00:00"
+    },
+    {
+      "titolo": "Redmi Turbo 6, ecco le presunte specifiche tecniche: qualche downgrade",
+      "descrizione": "Migliorano batteria e fotocamera, ma la piattaforma hardware fa un passo indietro.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681354/redmi-turbo-6-batteria-chip-fotocamere-colori/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T15:55:00+00:00"
+    },
+    {
+      "titolo": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
+      "descrizione": "The PS5 only allows certain devices to negotiate DisplayPort communication on the front USB-C port; this homebrew lets users add devices to that list.",
+      "link": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T15:40:00+00:00"
+    },
+    {
+      "titolo": "Honor 800 Series, tante novità in arrivo: un Pro Max e un \"Wide\"",
+      "descrizione": "Prime indiscrezioni sui prossimi device di fascia medio/alta della società cinese.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681352/honor-800-pro-max-wide-novita-smartphone/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T15:30:00+00:00"
+    },
+    {
+      "titolo": "Blocco esportazioni chip in Cina: conseguenze globali",
+      "descrizione": "La Cina ha minacciato ritorsioni se Donald Trump firmerà il pacchetto di leggi che introducono restrizioni per le esportazioni di chip e macchinari. The post Blocco esportazioni chip in Cina: conseguenze globali appeared",
+      "link": "https://www.punto-informatico.it/blocco-esportazioni-chip-cina-conseguenze-globali/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-27T15:05:42+00:00"
+    },
+    {
+      "titolo": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
+      "descrizione": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "titolo": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
       "descrizione": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
       "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-27T13:12:08+00:00"
     },
     {
-      "titolo": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays — Intel and AMD deals start at $899.99",
+      "titolo": "Honor Magic V7 sarà \"wide\": batteria da oltre 7.000 mAh e piega quasi invisibile",
+      "descrizione": "Nuovi rumor dalla Cina anticipano dettagli del prossimo foldable Honor.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681351/honor-magic-v7-batteria-7000mah-display-piega/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-27T13:10:00+00:00"
+    },
+    {
+      "titolo": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
       "descrizione": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
       "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
       "fonte": "Latest from Tom's Hardware",
       "data": "2026-12-27T13:00:00+00:00"
     },
     {
-      "titolo": "Chinese MiniMax AI model designed a 55nm AI accelerator with China-made chip software — claims up to 7.86 times the energy efficiency of Nvidia’s RTX PRO 6000, though it has only run on FPGAs",
-      "descrizione": "MiniMax says its M4 model used seven Chinese EDA tools to lay out a 55nm AI accelerator that has been tested on FPGAs.",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/chinese-minimax-ai-model-designed-a-55nm-ai-accelerator-with-china-made-chip-software-claims-up-to-7-86-times-the-energy-efficiency-of-nvidias-rtx-pro-6000-though-it-has-only-run-on-fpgas",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T12:40:00+00:00"
-    },
-    {
-      "titolo": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables — Finland, NATO allies monitored ship until it entered the Atlantic without inciden t",
+      "titolo": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables",
       "descrizione": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
       "link": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
       "fonte": "Latest from Tom's Hardware",
@@ -112,62 +168,6 @@
       "link": "https://www.hdblog.it/portatili/articoli/n681317/samsung-googlebook-prima-foto-reale-leak/",
       "fonte": "HDblog.it",
       "data": "2026-12-26T17:15:00+00:00"
-    },
-    {
-      "titolo": "iPhone 20 sarà più sottile e leggero ma avrà una batteria più grande per i rumor",
-      "descrizione": "I primi rumor sono promettenti.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681312/iphone-20-sottile-leggero-batteria-design-leak/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T14:20:00+00:00"
-    },
-    {
-      "titolo": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-      "descrizione": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T14:00:00+00:00"
-    },
-    {
-      "titolo": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
-      "descrizione": "Companies that exceed rare earth quotas by over 30% face shutdowns in China as CCP tightens regulations.",
-      "link": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T13:30:00+00:00"
-    },
-    {
-      "titolo": "Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2",
-      "descrizione": "Gli auricolari wireless OPPO Enco Clip2 combinano l'AI e la conduzione ossea per audio e chiamate perfette e comfort impareggiabile. The post Suono avvolgente e comfort con gli auricolari wireless OPPO Enco Clip2 appeare",
-      "link": "https://www.punto-informatico.it/suono-avvolgente-comfort-con-auricolari-wireless-oppo-enco-clip2/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-26T12:45:45+00:00"
-    },
-    {
-      "titolo": "Nvidia engineer rejects free GeForce GPU-sharing driver for the Linux kernel, calls its developer’s email ‘nonsensical LLM word salad’",
-      "descrizione": "Nova maintainer Alexandre Courbot rejects Open-IOV’s in-kernel GPU-sharing driver for GeForce cards, saying it belongs in user space.",
-      "link": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-engineer-rejects-free-geforce-gpu-sharing-driver-for-the-linux-kernel-calls-its-developers-email-nonsensical-llm-word-salad-open-iov-dev-alleges-conflict-of-interest-is-told-to-stop-harassing-this-project",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T12:15:00+00:00"
-    },
-    {
-      "titolo": "Windows 11 gets Linux-inspired verbose boot and shutdown logging via new NTDEV mod",
-      "descrizione": "New verbose Windows 11 tool shows 'everything happening behind it, from the power button to the desktop and back again, on a real boot log.'",
-      "link": "https://www.tomshardware.com/software/windows/windows-11-gets-linux-inspired-verbose-boot-and-shutdown-logging-via-new-ntdev-mod-tool-replaces-startup-logo-with-deeper-real-time-diagnostics-than-stock-windows",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T11:50:00+00:00"
-    },
-    {
-      "titolo": "Best Puffer Jacket (2026): Patagonia, Arc’teryx, REI",
-      "descrizione": "Our favorite down puffer jackets will keep you warm in the backcountry and around town.",
-      "link": "https://www.wired.com/gallery/the-best-puffer-jacket/",
-      "fonte": "WIRED",
-      "data": "2026-12-26T11:31:00+00:00"
-    },
-    {
-      "titolo": "3D printer running Doom 3 at 30 FPS is a different kind of 3DBenchy",
-      "descrizione": "Firmware developers have enabled a whole new level of 3D printer benchmarking after they shared the code to run classic PC games like Doom 3, Quake III, and Diablo with Hellfire on their 3D printer’s SoC and built-in scr",
-      "link": "https://www.tomshardware.com/3d-printing/3d-printer-running-doom-3-at-30-fps-is-a-different-kind-of-3dbenchy-snapmakers-arm-mali-g52-gpu-powers-built-in-480-x-320-display-quake-iii-and-diablo-also-playable-via-usb-controller",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T11:00:00+00:00"
     }
   ]
 }
