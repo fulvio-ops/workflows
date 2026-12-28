@@ -1,173 +1,173 @@
 {
-  "last_updated": "2026-12-28T06:44:13.867273+00:00",
+  "last_updated": "2026-12-28T22:32:33.480947+00:00",
   "items": [
     {
-      "titolo": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
-      "descrizione": "MSI's budget-friendly gaming laptop combines a 144 Hz Full HD display, Ryzen 7 processor, and Nvidia RTX 5070 graphics.",
-      "link": "https://www.tomshardware.com/pc-components/msis-rtx-5070-gaming-laptop-gets-massive-usd900-price-cut-at-best-buy-grab-the-thin-and-light-cyborg-a15-ai-for-just-usd1-199",
+      "titolo": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+      "descrizione": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a ke",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T18:25:00+00:00"
+      "data": "2026-12-28T20:00:00+00:00"
     },
     {
-      "titolo": "Fallout 4 è stato decompilato al 100%, fioccano già le mod con RT e DLSS",
-      "descrizione": "Framerate raddoppiato grazie a DLSS e DirectX 12.",
-      "link": "https://www.hdblog.it/windows/articoli/n681357/fallout-4-decompilato-modding-ai-dlss-ray-tracing/",
+      "titolo": "Recensione Lenovo IdeaPad Vibe 14, il MacBook Neo ha fatto scuola?",
+      "descrizione": "Abbiamo provato il Lenovo IdeaPad Vibe, un'alternativa Windows al MacBook Neo di Apple, qui vi raccontiamo come è andata",
+      "link": "https://www.hdblog.it/hardware/recensioni/n681102/lenovo-ideapad-vibe-14-prezzo-test-video/",
       "fonte": "HDblog.it",
-      "data": "2026-12-27T16:25:00+00:00"
+      "data": "2026-12-28T19:00:00+00:00"
     },
     {
-      "titolo": "JBL GO Essential 2 a 27€: il miglior prezzo per uno speaker Bluetooth portatile",
-      "descrizione": "JBL GO Essential 2 è uno straordinario speaker Bluetooth portatile resistente all'acqua e alla polvere che oggi puoi avere a soli 27€ circa. The post JBL GO Essential 2 a 27€: il miglior prezzo per uno speaker Bluetooth",
-      "link": "https://www.punto-informatico.it/jbl-go-essential-2-27e-miglior-prezzo-per-speaker-bluetooth-portatile/",
+      "titolo": "iPhone 20 Pro e Pro Max più grandi fuori e dentro: crescerà anche la batteria per i rumor",
+      "descrizione": "Un po' più larghi per incrementare l'autonomia?",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681470/iphone-20-pro-max-batteria-6000-mah-dimensioni/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T18:25:00+00:00"
+    },
+    {
+      "titolo": "Honor X90 Pro Max, ci siamo quasi: ecco quando arriva il \"mostro\" da 13.500 mAh",
+      "descrizione": "Un voletto fino in Cina per vantarsi di avere il device con la batteria più assurda di sempre?",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681472/honor-x90-pro-max-data-uscita-colori-quando/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T18:06:00+00:00"
+    },
+    {
+      "titolo": "U.S.-sanctioned Irish Kinahan cartel allegedly bribed senior Nvidia employee for AI chips for Middle Eastern supply chain",
+      "descrizione": "Nvidia's Middle Eastern supply chain may have been infiltrated by the Kinahan cartel amid claims that a senior employee has been bribed in exchange for the company's AI chips.",
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/u-s-sanctioned-irish-kinahan-cartel-allegedly-bribed-senior-nvidia-employee-for-ai-chips-for-middle-eastern-supply-chain-report-cites-usd100-000-cash-payment-perks-and-fixer-photo",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-28T17:35:00+00:00"
+    },
+    {
+      "titolo": "Le nuove batterie Toyota promettono una rivoluzione: 1000 km in 10 min di ricarica",
+      "descrizione": "Le batterie a stato solido promettono 1.000 km e ricariche rapide: Toyota punta alla produzione dal 2027, ma inizialmente saranno per pochi modelli",
+      "link": "https://www.hdmotori.it/batterie-toyota-1000-km-ricarica/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T17:30:03+00:00"
+    },
+    {
+      "titolo": "Tesla Aero Cargo Box: spazio extra per Model Y, ma non è \"regalato\"",
+      "descrizione": "Tesla lancia l'Aero Cargo Box per Model Y e Model Y L: 370 litri di capacità, forma sagomata sul tetto e prezzo da 1.250 dollari più spedizione",
+      "link": "https://www.hdmotori.it/tesla-aero-cargo-box-model-y-prezzo-caratteristiche/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T17:00:12+00:00"
+    },
+    {
+      "titolo": "Si riaccendono le voci sul futuro di Leclerc: Aston Martin alla porta",
+      "descrizione": "Lawrence Stroll sogna ancora il pilota monegasco e sarebbe pronto a puntare su di lui per riportare Aston Martin ai vertici della Formula 1",
+      "link": "https://www.hdmotori.it/leclerc-futuro-aston-martin/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T16:30:36+00:00"
+    },
+    {
+      "titolo": "Torrent di EZTV con malware finiscono su The Pirate Bay",
+      "descrizione": "Su The Pirate Bay sono stati caricati quasi 100 file Torrent di serie TV contenenti un malware per Windows distribuiti inizialmente tramite il sito EZTV. The post Torrent di EZTV con malware finiscono su The Pirate Bay a",
+      "link": "https://www.punto-informatico.it/torrent-eztv-malware-finiscono-the-pirate-bay/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-27T16:22:04+00:00"
+      "data": "2026-12-28T16:22:01+00:00"
     },
     {
-      "titolo": "Redmi Turbo 6, ecco le presunte specifiche tecniche: qualche downgrade",
-      "descrizione": "Migliorano batteria e fotocamera, ma la piattaforma hardware fa un passo indietro.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681354/redmi-turbo-6-batteria-chip-fotocamere-colori/",
+      "titolo": "Hacker, la nuova tendenza è prendere di mira gli yacht di lusso",
+      "descrizione": "Per spiare i proprietari ed estorcere denaro",
+      "link": "https://www.hdblog.it/sicurezza/articoli/n681425/hacker-yacht-di-lusso/",
       "fonte": "HDblog.it",
-      "data": "2026-12-27T15:55:00+00:00"
+      "data": "2026-12-28T16:20:00+00:00"
     },
     {
-      "titolo": "PS5 homebrew unlocks DisplayPort output on the front USB-C port",
-      "descrizione": "The PS5 only allows certain devices to negotiate DisplayPort communication on the front USB-C port; this homebrew lets users add devices to that list.",
-      "link": "https://www.tomshardware.com/video-games/playstation/ps5-homebrew-unlocks-displayport-output-on-the-front-usb-c-port-native-payload-lets-users-add-custom-adapters-beyond-vr-headsets",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T15:40:00+00:00"
-    },
-    {
-      "titolo": "Honor 800 Series, tante novità in arrivo: un Pro Max e un \"Wide\"",
-      "descrizione": "Prime indiscrezioni sui prossimi device di fascia medio/alta della società cinese.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681352/honor-800-pro-max-wide-novita-smartphone/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T15:30:00+00:00"
-    },
-    {
-      "titolo": "Blocco esportazioni chip in Cina: conseguenze globali",
-      "descrizione": "La Cina ha minacciato ritorsioni se Donald Trump firmerà il pacchetto di leggi che introducono restrizioni per le esportazioni di chip e macchinari. The post Blocco esportazioni chip in Cina: conseguenze globali appeared",
-      "link": "https://www.punto-informatico.it/blocco-esportazioni-chip-cina-conseguenze-globali/",
+      "titolo": "Kena Mobile rilancia con 200 giga a 4,99 euro e 300 giga a 5,99 euro con un mese omaggio",
+      "descrizione": "Passare a Kena da Iliad, CoopVoce, Sky Mobile e altri operatori conviene: come funzionano le due offerte con 5G su rete TIM. The post Kena Mobile rilancia con 200 giga a 4,99 euro e 300 giga a 5,99 euro con un mese omagg",
+      "link": "https://www.punto-informatico.it/kena-mobile-rilancia-con-200-giga-a-499-euro-e-300-giga-a-599-euro-con-un-mese-omaggio/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-27T15:05:42+00:00"
+      "data": "2026-12-28T16:10:56+00:00"
     },
     {
-      "titolo": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
-      "descrizione": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T14:00:00+00:00"
-    },
-    {
-      "titolo": "Ukraine used ground drones to save four civilians from the front-line 'kill zone' on Christmas Eve",
-      "descrizione": "On Christmas Eve, Ukraine sent two ground drones to rescue four civilians from the dangerous ‘kill zone’ near the front lines held against Russian forces.",
-      "link": "https://www.tomshardware.com/tech-industry/drones/ukraine-used-ground-drones-to-save-four-civilians-from-the-front-line-kill-zone-on-christmas-eve-shaky-truce-period-was-used-to-get-people-to-safety",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T13:12:08+00:00"
-    },
-    {
-      "titolo": "Honor Magic V7 sarà \"wide\": batteria da oltre 7.000 mAh e piega quasi invisibile",
-      "descrizione": "Nuovi rumor dalla Cina anticipano dettagli del prossimo foldable Honor.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681351/honor-magic-v7-batteria-7000mah-display-piega/",
+      "titolo": "Subaru scrive il futuro sportivo: dal Nürburgring al Rally in Giappone",
+      "descrizione": "La Casa delle Pleiadi rilancia le attività in pista e nei rally: cinque programmi per sviluppare tecnologie, prestazioni e piacere di guida",
+      "link": "https://www.hdmotori.it/subaru-programma-sportivo-2027/",
       "fonte": "HDblog.it",
-      "data": "2026-12-27T13:10:00+00:00"
+      "data": "2026-12-28T16:00:06+00:00"
     },
     {
-      "titolo": "Save up to $1,000 on RTX 50-series gaming laptops over the holidays",
-      "descrizione": "The best gaming laptop deals available over the holiday season. Nvidia graphics solutions and a choice of AMD or Intel-based CPUs.",
-      "link": "https://www.tomshardware.com/laptops/gaming-laptops/save-up-to-usd1-000-on-rtx-50-series-gaming-laptops-over-the-holidays-intel-and-amd-deals-start-at-usd899-99",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T13:00:00+00:00"
-    },
-    {
-      "titolo": "‘Whistleblower’ warns of Russian shadow tanker plot to sabotage undersea cables",
-      "descrizione": "The seafarer claimed to have \"intimate knowledge\" of the Russian shadow vessel that reportedly planned to conduct the attack.",
-      "link": "https://www.tomshardware.com/networking/whistleblower-warns-of-russian-shadow-tanker-plot-to-sabotage-undersea-cables-finland-nato-allies-monitored-ship-until-it-entered-the-atlantic-without-incident",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T12:00:00+00:00"
-    },
-    {
-      "titolo": "Huawei Nova 17 SE avrà una batteria super: 40% in più di capacità in un solo anno",
-      "descrizione": "Potrebbe arrivare addirittura a 12.000 mAh.",
-      "link": "https://www.hdblog.it/huawei/articoli/n681348/huawei-nova-17-se-batteria-record-capacita/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T11:55:00+00:00"
-    },
-    {
-      "titolo": "The Best Air Quality Monitor for Outdoors and Indoors in 2026",
-      "descrizione": "These WIRED-tested indoor and outdoor air quality monitors give you insights into your home’s air quality, warn of potentially harmful pollutant levels, and help keep tabs on your environment.",
-      "link": "https://www.wired.com/story/best-air-quality-monitors/",
-      "fonte": "WIRED",
-      "data": "2026-12-27T11:05:00+00:00"
-    },
-    {
-      "titolo": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
-      "descrizione": "After two years of the executive branch flexing its investigative powers, Congress finally gets a chance to show off its own. It’s time for the Trump administration to lawyer up.",
-      "link": "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/",
-      "fonte": "WIRED",
-      "data": "2026-12-27T11:00:00+00:00"
-    },
-    {
-      "titolo": "It’s Official. I’m a Widget Guy Now",
-      "descrizione": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "fonte": "WIRED",
-      "data": "2026-12-27T10:30:00+00:00"
-    },
-    {
-      "titolo": "Windows 11, Microsoft rilascia sfondi gratuiti ispirati al mitico \"Bliss\" di Windows XP",
-      "descrizione": "Un omaggio alla community degli Insider di cui tutti possono beneficiare. E senza AI!",
-      "link": "https://www.hdblog.it/microsoft/articoli/n681336/windows-11-sfondo-bliss-xp-minimal-insider/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T09:25:00+00:00"
-    },
-    {
-      "titolo": "Nuova MG ZS: come si evolverà il SUV cinese nel 2027",
-      "descrizione": "Il SUV cinese più venduto in Italia si rinnova nel 2027 con modifiche estetiche, un abitacolo rivisto e una nuova motorizzazione ibrida ricaricabile",
-      "link": "https://www.hdmotori.it/mg-zs-2027-cosa-aspettarsi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T09:00:43+00:00"
-    },
-    {
-      "titolo": "Intel Open Image Denoise 3.0 alpha, ricostruzione delle immagini con AI",
-      "descrizione": "Intel rilascia la prima alpha di Open Image Denoise 3.0 con nuovi filtri neurali, denoising temporale e upscaling.",
-      "link": "https://www.hdblog.it/intel/articoli/n681262/intel-open-image-denoise-3-0-alpha/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T08:55:00+00:00"
-    },
-    {
-      "titolo": "OpenAI riprende i test di EIM-1, chiarito cosa è andato storto",
-      "descrizione": "OpenAI riprende i test interni di EIM-1 con condizioni più restrittive.",
-      "link": "https://www.hdblog.it/sicurezza/articoli/n681244/openai-eim1-ripresa-test-sicurezza/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T07:55:00+00:00"
-    },
-    {
-      "titolo": "DJI, la FCC blocca anche i droni e le fotocamere rimarchiati",
-      "descrizione": "Nuove restrizioni negli Stati Uniti per nove aziende legate a DJI.",
-      "link": "https://www.hdblog.it/droni/articoli/n681250/dji-fcc-divieto-droni-marchi-alternativi/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-27T06:55:00+00:00"
-    },
-    {
-      "titolo": "Apple Music: 3 mesi gratuiti per i nuovi iscritti entro il 6 gennaio",
-      "descrizione": "Apple Music è in offerta per un periodo di tempo limitato. La promozione, in scadenza il prossimo 6 gennaio, [affiliate_link link_id=”3420″]consente ai nuovi iscritti di beneficiare di 3 mesi gratuiti[/affiliate_link], p",
-      "link": "https://www.punto-informatico.it/apple-music-3-mesi-gratuiti-nuovi-iscritti-entro-6-gennaio/",
+      "titolo": "ArredissimA nel mirino di AGCM per comunicazioni ingannevoli",
+      "descrizione": "L'AGCM apre un'istruttoria su ArredissimA per possibili offerte ingannevoli su mobili, sconti e finanziamenti presentati come a termine. The post ArredissimA nel mirino di AGCM per comunicazioni ingannevoli appeared firs",
+      "link": "https://www.punto-informatico.it/arredissima-agcm-comunicazioni-ingannevoli/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-27T06:00:26+00:00"
+      "data": "2026-12-28T15:53:35+00:00"
     },
     {
-      "titolo": "Galaxy A58, il prossimo medio gamma di Samsung si avvicina: cosa sappiamo",
-      "descrizione": "Il lancio è atteso per il primo trimestre del 2027.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681319/samsung-galaxy-a58-certificazione-lancio-2027/",
+      "titolo": "Nio presenta il sistema che accelera per evitare il tamponamento",
+      "descrizione": "La tecnologia controlla i veicoli in arrivo e, se ci sono le condizioni, accelera per evitare l’urto: testata per oltre 10 milioni di chilometri",
+      "link": "https://www.hdmotori.it/nio-sistema-anti-tamponamento/",
       "fonte": "HDblog.it",
-      "data": "2026-12-26T18:15:00+00:00"
+      "data": "2026-12-28T15:30:51+00:00"
     },
     {
-      "titolo": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
-      "descrizione": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "titolo": "Violet Phone è un telefono da 99 dollari con OS AI",
+      "descrizione": "Uno smartphone da 99 dollari basato su un sistema operativo open creato con l'AI, ma mancano funzioni essenziali: il progetto Violet Phone. The post Violet Phone è un telefono da 99 dollari con OS AI appeared first on Pu",
+      "link": "https://www.punto-informatico.it/violet-phone-telefono-99-dollari-os-ai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-28T15:25:20+00:00"
+    },
+    {
+      "titolo": "Claude scopre in una foto scattata dallo spazio un test nucleare cinese",
+      "descrizione": "Un ricercatore dell’azienda statunitense di intelligenza artificiale Anthropic ha individuato, in alcune fotografie scattate dagli astronauti della missione Apollo 8 della Nasa durante il viaggio di ritorno dalla Luna ne",
+      "link": "https://www.ilsole24ore.com/art/claude-scopre-una-foto-scattata-spazio-test-nucleare-cinese-AJNtIxyC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-28T15:19:00+00:00"
+    },
+    {
+      "titolo": "Megaspeed: trasferimento illegale di server con chip NVIDIA",
+      "descrizione": "Le autorità di Singapore hanno accusato Megaspeed di aver cospirato con Aperia per vendere 576 server con chip NVIDIA H800 a Superphi. The post Megaspeed: trasferimento illegale di server con chip NVIDIA appeared first o",
+      "link": "https://www.punto-informatico.it/megaspeed-trasferimento-illegale-server-chip-nvidia/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-28T15:12:46+00:00"
+    },
+    {
+      "titolo": "Cappotto e abiti imbottiti: perché è meglio non usarli alla guida",
+      "descrizione": "Il cappotto imbottito può compromettere la sicurezza e l’efficacia della cintura: ecco perché è meglio toglierlo prima di mettersi alla guida",
+      "link": "https://www.hdmotori.it/cappotto-abiti-pesanti-guida/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T15:00:30+00:00"
+    },
+    {
+      "titolo": "realme 17 Ultra: smartphone e custodia con ventola integrata nelle immagini dal vivo",
+      "descrizione": "Debutto atteso a breve.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681435/realme-17-ultra-custodia-ventola-immagini/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T14:50:00+00:00"
+    },
+    {
+      "titolo": "Nuovo progetto online per il 2027? La soluzione all inclusive di Hostinger è in offerta",
+      "descrizione": "Chi ha in mente un nuovo progetto online per il 2027 potrebbe trovare nel piano Grow di Hostinger una soluzione interessante. Dedicato ai professionisti, permette di creare, lanciare, vendere e crescere con un singolo pa",
+      "link": "https://www.punto-informatico.it/hostinger-grow-offerta/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-28T14:39:04+00:00"
+    },
+    {
+      "titolo": "Visione artificiale e ricostruzione 3D: l’IA traccia la rotta delle procedure operatorie mininvasive",
+      "descrizione": "Dal riconoscimento automatico degli strumenti fino al calcolo della traiettoria in tempo reale: l’intelligenza artificiale sta cambiando gli iter chirurgici, verso cateteri guidati da robot sempre più autonomi.",
+      "link": "https://www.ilsole24ore.com/art/visione-artificiale-e-ricostruzione-3d-l-ia-traccia-rotta-procedure-operatorie-mininvasive-AJZY9tyC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-28T14:02:13+00:00"
+    },
+    {
+      "titolo": "GTA 6, medici chiedono di rimuovere la violenza negli ospedali",
+      "descrizione": "L'American College of Emergency Physicians critica GTA 6 e chiede a Rockstar di rimuovere le scene violente ambientate negli ospedali. The post GTA 6, medici chiedono di rimuovere la violenza negli ospedali appeared firs",
+      "link": "https://www.punto-informatico.it/gta-6-medici-chiedono-rimuovere-violenza-ospedali/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-28T13:50:44+00:00"
+    },
+    {
+      "titolo": "Nvidia’s AI chips now use more EUV capacity for memory than for GPU dies, by one estimate",
+      "descrizione": "Epoch AI estimates that HBM accounts for about 58% of the EUV exposures behind Nvidia’s 2026 AI chips.",
+      "link": "https://www.tomshardware.com/tech-industry/semiconductors/nvidia-ai-chips-set-to-account-for-up-to-9-percent-of-all-total-euv-capacity-by-q2-2027-with-more-than-half-dedicated-to-memory-production-report-claims-hbm-production-comes-into-focus-as-ai-demand-continues-to-swell",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-26T14:00:00+00:00"
+      "data": "2026-12-28T13:50:00+00:00"
+    },
+    {
+      "titolo": "Claude invia una mail che doveva restare segreta, il pasticcio",
+      "descrizione": "Gli assistenti AI sono sempre più autonomi, ma possono ancora sbagliare. Il caso di Claude, che invia una mail contro le istruzioni ricevute. The post Claude invia una mail che doveva restare segreta, il pasticcio appear",
+      "link": "https://www.punto-informatico.it/claude-invia-una-mail-che-doveva-restare-segreta-il-pasticcio/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-28T13:30:32+00:00"
     }
   ]
 }

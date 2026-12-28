@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-28T06:44:18.331080+00:00",
+  "last_updated": "2026-12-28T22:32:37.513698+00:00",
   "items": [
     {
-      "titolo": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
-      "descrizione": "Nvidia to become a frontier AI model company and rent out its AI chips, therefore compete with AWS, OpenAI, and others.",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-27T14:00:00+00:00",
+      "titolo": "Le nuove batterie Toyota promettono una rivoluzione: 1000 km in 10 min di ricarica",
+      "descrizione": "Le batterie a stato solido promettono 1.000 km e ricariche rapide: Toyota punta alla produzione dal 2027, ma inizialmente saranno per pochi modelli",
+      "link": "https://www.hdmotori.it/batterie-toyota-1000-km-ricarica/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T17:30:03+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,20 +18,28 @@
       "modello": "copilot"
     },
     {
-      "titolo": "Gemini Live parla come un alieno, Google si scusa e prepara una correzione",
-      "descrizione": "In alcune conversazioni la voce diventa incomprensibile per poi tornare normale.",
-      "link": "https://www.hdblog.it/google/articoli/n681349/gemini-live-voce-aliena-audio-google/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-28T05:35:00+00:00",
+      "titolo": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "descrizione": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "fonte": "WIRED",
+      "data": "2026-12-26T10:30:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "It’s Official. I’m a Widget Guy Now",
-      "descrizione": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "fonte": "WIRED",
-      "data": "2026-12-27T10:30:00+00:00",
+      "titolo": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'",
+      "descrizione": "In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-28T16:27:53+00:00",
       "modello": "claude"
+    },
+    {
+      "titolo": "Mistral AI conferma accesso ad alcune sandbox di Vibe",
+      "descrizione": "Mistral AI ha confermato l'accesso non autorizzato ad alcune sandbox di Vibe Code e Vibe Work sul cloud, ma ci sono pochi dettagli sul furto dei dati. The post Mistral AI conferma accesso ad alcune sandbox di Vibe appear",
+      "link": "https://www.punto-informatico.it/mistral-ai-conferma-accesso-alcune-sandbox-vibe/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-28T17:17:37+00:00",
+      "modello": "altri"
     }
   ]
 }
