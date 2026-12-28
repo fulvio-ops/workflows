@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T22:20:37.114506+00:00",
+  "last_updated": "2026-12-28T06:44:13.867273+00:00",
   "items": [
     {
       "titolo": "MSI's RTX 5070 gaming laptop gets massive $900 price cut at Best Buy",
@@ -163,11 +163,11 @@
       "data": "2026-12-26T18:15:00+00:00"
     },
     {
-      "titolo": "Samsung, prima foto dal vivo del Googlebook \"Origin\" da 14 pollici",
-      "descrizione": "Non svela molto, bisogna dire, ma almeno sappiamo che le cose si muovono.",
-      "link": "https://www.hdblog.it/portatili/articoli/n681317/samsung-googlebook-prima-foto-reale-leak/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-26T17:15:00+00:00"
+      "titolo": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+      "descrizione": "Fermion Research’s Neutrino-2 shrinks Thinking Machines Lab’s Inkling 2 Mini to 4.8GB, small enough for a 16GB MacBook Air.",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-26T14:00:00+00:00"
     }
   ]
 }

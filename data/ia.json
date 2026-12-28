@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T22:20:41.895833+00:00",
+  "last_updated": "2026-12-28T06:44:18.331080+00:00",
   "items": [
     {
       "titolo": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades",
@@ -18,11 +18,11 @@
       "modello": "copilot"
     },
     {
-      "titolo": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "descrizione": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "fonte": "WIRED",
-      "data": "2026-12-26T10:30:00+00:00",
+      "titolo": "Gemini Live parla come un alieno, Google si scusa e prepara una correzione",
+      "descrizione": "In alcune conversazioni la voce diventa incomprensibile per poi tornare normale.",
+      "link": "https://www.hdblog.it/google/articoli/n681349/gemini-live-voce-aliena-audio-google/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-28T05:35:00+00:00",
       "modello": "gemini"
     },
     {
