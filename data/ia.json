@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-28T22:32:37.513698+00:00",
+  "last_updated": "2026-12-29T07:14:33.612160+00:00",
   "items": [
     {
-      "titolo": "Le nuove batterie Toyota promettono una rivoluzione: 1000 km in 10 min di ricarica",
-      "descrizione": "Le batterie a stato solido promettono 1.000 km e ricariche rapide: Toyota punta alla produzione dal 2027, ma inizialmente saranno per pochi modelli",
-      "link": "https://www.hdmotori.it/batterie-toyota-1000-km-ricarica/",
+      "titolo": "ChatGPT, spunta un lettore Spotify per ascoltare brani senza uscire",
+      "descrizione": "OpenAI starebbe testando un lettore integrato per ascoltare interi brani di Spotify e gestire i preferiti direttamente nella chat.",
+      "link": "https://www.hdblog.it/applicazioni/articoli/n681452/chatgpt-spotify-lettore-musicale-integrato/",
       "fonte": "HDblog.it",
-      "data": "2026-12-28T17:30:03+00:00",
+      "data": "2026-12-29T06:05:00+00:00",
       "modello": "chatgpt"
     },
     {
@@ -26,11 +26,11 @@
       "modello": "gemini"
     },
     {
-      "titolo": "Anthropic engineer says Claude 'should be allowed to kill in some circumstances'",
-      "descrizione": "In a now-deleted X post, Anthropic engineer Michael Graczyk said that Claude \"should be allowed to kill in some circumstances,\" with guardrails similar to those employed for police, the military, or governments. The post",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-28T16:27:53+00:00",
+      "titolo": "Anche le app Android e iOS di Claude raccoglievano dati",
+      "descrizione": "Anthropic conferma la raccolta di dati anche dalle app mobile di Claude: il test antiabuso è stato disattivato e sarà rimosso a breve. The post Anche le app Android e iOS di Claude raccoglievano dati appeared first on Pu",
+      "link": "https://www.punto-informatico.it/app-android-ios-claude-raccoglievano-dati/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-29T07:00:05+00:00",
       "modello": "claude"
     },
     {

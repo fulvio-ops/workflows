@@ -1,6 +1,20 @@
 {
-  "last_updated": "2026-12-28T22:32:33.480947+00:00",
+  "last_updated": "2026-12-29T07:14:30.458858+00:00",
   "items": [
+    {
+      "titolo": "Anche le app Android e iOS di Claude raccoglievano dati",
+      "descrizione": "Anthropic conferma la raccolta di dati anche dalle app mobile di Claude: il test antiabuso è stato disattivato e sarà rimosso a breve. The post Anche le app Android e iOS di Claude raccoglievano dati appeared first on Pu",
+      "link": "https://www.punto-informatico.it/app-android-ios-claude-raccoglievano-dati/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-29T07:00:05+00:00"
+    },
+    {
+      "titolo": "Fra agenti AI, governance dei dati e velocità di risposta: la cybersecurity nel 2027",
+      "descrizione": "L’intelligenza artificiale ha già cambiato il modo in cui si attacca e ci si difende, ma soprattutto è entrata nei processi aziendali con agenti capaci di consultare informazioni, usare applicazioni...",
+      "link": "https://www.ilsole24ore.com/art/fra-agenti-ai-governance-dati-e-velocita-risposta-cybersecurity-2027-AJFabvyC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-29T06:37:33+00:00"
+    },
     {
       "titolo": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
       "descrizione": "An AI-powered traffic light control system caused a traffic jam at a busy intersection in a Montréal suburb during the holiday rush. Saint-Jérôme city officials attribute the failure to unexpected traffic volumes at a ke",
@@ -93,13 +107,6 @@
       "data": "2026-12-28T15:53:35+00:00"
     },
     {
-      "titolo": "Nio presenta il sistema che accelera per evitare il tamponamento",
-      "descrizione": "La tecnologia controlla i veicoli in arrivo e, se ci sono le condizioni, accelera per evitare l’urto: testata per oltre 10 milioni di chilometri",
-      "link": "https://www.hdmotori.it/nio-sistema-anti-tamponamento/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-28T15:30:51+00:00"
-    },
-    {
       "titolo": "Violet Phone è un telefono da 99 dollari con OS AI",
       "descrizione": "Uno smartphone da 99 dollari basato su un sistema operativo open creato con l'AI, ma mancano funzioni essenziali: il progetto Violet Phone. The post Violet Phone è un telefono da 99 dollari con OS AI appeared first on Pu",
       "link": "https://www.punto-informatico.it/violet-phone-telefono-99-dollari-os-ai/",
@@ -119,20 +126,6 @@
       "link": "https://www.punto-informatico.it/megaspeed-trasferimento-illegale-server-chip-nvidia/",
       "fonte": "Punto Informatico",
       "data": "2026-12-28T15:12:46+00:00"
-    },
-    {
-      "titolo": "Cappotto e abiti imbottiti: perché è meglio non usarli alla guida",
-      "descrizione": "Il cappotto imbottito può compromettere la sicurezza e l’efficacia della cintura: ecco perché è meglio toglierlo prima di mettersi alla guida",
-      "link": "https://www.hdmotori.it/cappotto-abiti-pesanti-guida/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-28T15:00:30+00:00"
-    },
-    {
-      "titolo": "realme 17 Ultra: smartphone e custodia con ventola integrata nelle immagini dal vivo",
-      "descrizione": "Debutto atteso a breve.",
-      "link": "https://www.hdblog.it/smartphone/articoli/n681435/realme-17-ultra-custodia-ventola-immagini/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-28T14:50:00+00:00"
     },
     {
       "titolo": "Nuovo progetto online per il 2027? La soluzione all inclusive di Hostinger è in offerta",
@@ -168,6 +161,13 @@
       "link": "https://www.punto-informatico.it/claude-invia-una-mail-che-doveva-restare-segreta-il-pasticcio/",
       "fonte": "Punto Informatico",
       "data": "2026-12-28T13:30:32+00:00"
+    },
+    {
+      "titolo": "Megaspeed, the embattled former Nvidia customer, charged by Singapore over claimed $162 million in AI server movements",
+      "descrizione": "Megaspeed, a former Nvidia customer, faced charges in Singapore over an alleged conspiracy to transfer 576 AI servers worth $161.84 million.",
+      "link": "https://www.tomshardware.com/tech-industry/big-tech/singapore-charges-former-nvidia-customer-megaspeed-over-usd162-million-ai-server-smuggling-conspiracy-embattled-firm-faces-fines-up-to-twice-the-alleged-fraud-proceeds",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-28T13:28:14+00:00"
     }
   ]
 }
