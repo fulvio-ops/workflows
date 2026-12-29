@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-29T07:14:33.612160+00:00",
+  "last_updated": "2026-12-29T20:00:48.086398+00:00",
   "items": [
     {
-      "titolo": "ChatGPT, spunta un lettore Spotify per ascoltare brani senza uscire",
-      "descrizione": "OpenAI starebbe testando un lettore integrato per ascoltare interi brani di Spotify e gestire i preferiti direttamente nella chat.",
-      "link": "https://www.hdblog.it/applicazioni/articoli/n681452/chatgpt-spotify-lettore-musicale-integrato/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T06:05:00+00:00",
+      "titolo": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers",
+      "descrizione": "Anthropic, OpenAI, and other tech companies are spending hundreds of thousands of dollars on people who will help make their data centers more acceptable to surrounding communities.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-29T14:15:49+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,28 +18,20 @@
       "modello": "copilot"
     },
     {
-      "titolo": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "descrizione": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "fonte": "WIRED",
-      "data": "2026-12-26T10:30:00+00:00",
+      "titolo": "Google conferma furto del codice di due modelli Gemini",
+      "descrizione": "Google ha confermato il furto del codice di Gemini 4 Hydrogen e Gemini 4 Carbon durante un'intrusione all'ambiente di test avvenuta il 24 e 25 dicembre. The post Google conferma furto del codice di due modelli Gemini app",
+      "link": "https://www.punto-informatico.it/google-conferma-furto-codice-due-modelli-gemini/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-29T16:32:23+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Anche le app Android e iOS di Claude raccoglievano dati",
-      "descrizione": "Anthropic conferma la raccolta di dati anche dalle app mobile di Claude: il test antiabuso è stato disattivato e sarà rimosso a breve. The post Anche le app Android e iOS di Claude raccoglievano dati appeared first on Pu",
-      "link": "https://www.punto-informatico.it/app-android-ios-claude-raccoglievano-dati/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T07:00:05+00:00",
+      "titolo": "Claude Desktop, il controllo occulto sui pc riapre la partita su privacy e Gdpr",
+      "descrizione": "Scoperto il codice “Umber Finch” per scovare gli account falsi: era in grado di leggere fino a 136 parametri di sistema. La società ferma il test e promette la cancellazione dei dati",
+      "link": "https://www.ilsole24ore.com/art/claude-desktop-controllo-occulto-pc-riapre-partita-privacy-e-gdpr-AJgzHozC",
+      "fonte": "Il Sole 24 ORE - Tecnologia",
+      "data": "2026-12-29T14:37:40+00:00",
       "modello": "claude"
-    },
-    {
-      "titolo": "Mistral AI conferma accesso ad alcune sandbox di Vibe",
-      "descrizione": "Mistral AI ha confermato l'accesso non autorizzato ad alcune sandbox di Vibe Code e Vibe Work sul cloud, ma ci sono pochi dettagli sul furto dei dati. The post Mistral AI conferma accesso ad alcune sandbox di Vibe appear",
-      "link": "https://www.punto-informatico.it/mistral-ai-conferma-accesso-alcune-sandbox-vibe/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-28T17:17:37+00:00",
-      "modello": "altri"
     }
   ]
 }
