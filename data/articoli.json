@@ -1,173 +1,173 @@
 {
-  "last_updated": "2026-12-30T06:36:42.259635+00:00",
+  "last_updated": "2026-12-30T19:37:22.385438+00:00",
   "items": [
     {
-      "titolo": "Samsung al CES 2027 con 15 startup: robotica, AI e un esoscheletro",
-      "descrizione": "Samsung porterà 15 startup al CES 2027: tra i progetti un dispositivo robotico per il ginocchio e nuovi strumenti basati sull’AI.",
-      "link": "https://www.hdblog.it/samsung/articoli/n681534/samsung-ces-2027-startup-c-lab-robotica-esoscheletro/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-30T05:35:00+00:00"
-    },
-    {
-      "titolo": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
-      "descrizione": "ZDNET is joining CNET, PCMag, Mashable, and Lifehacker to recognize the most innovative tech at CES 2027. Nominations are now open.",
-      "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
-      "fonte": "news – ZDNET",
-      "data": "2026-12-29T21:01:49+00:00"
-    },
-    {
-      "titolo": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
-      "descrizione": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-29T20:49:42+00:00"
-    },
-    {
-      "titolo": "Samsung Display ed Everysight insieme per i display degli occhiali AR",
-      "descrizione": "Samsung Display ed Everysight proveranno la nuova tecnologia sui Maverick AI. Il prototipo è atteso nella prima metà del 2027.",
-      "link": "https://www.hdblog.it/indossabili/articoli/n681532/samsung-display-everysight-occhiali-ar-oledos/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T16:55:00+00:00"
-    },
-    {
-      "titolo": "BYD vuole produrre auto negli USA, ma rischia di essere esclusa dal mercato fino al 2042",
-      "descrizione": "Stella Li apre alla produzione di automobili BYD negli Stati Uniti. Il Congresso americano ha però approvato un divieto che riguarda anche le auto prodotte localmente",
-      "link": "https://www.hdmotori.it/byd-produzione-usa-divieti/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T16:00:02+00:00"
-    },
-    {
-      "titolo": "NVIDIA prepara un modello AI Nemotron da 2.000 miliardi di parametri",
-      "descrizione": "Secondo il ricercatore George Grigorev, il modello di punta è previsto nel 2027 e avrà circa 100 miliardi di parametri attivi per token.",
-      "link": "https://www.hdblog.it/nvidia/articoli/n681453/nvidia-nemotron-2000-miliardi-parametri-2027/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T15:40:00+00:00"
-    },
-    {
-      "titolo": "Falso SPID da riattivare, la truffa arriva fino al conto bancario",
-      "descrizione": "Segnalata una nuova truffa a tema SPID: un falso sito raccoglie dati personali, credenziali bancarie e codici SMS per accedere ai conti. The post Falso SPID da riattivare, la truffa arriva fino al conto bancario appeared",
-      "link": "https://www.punto-informatico.it/falso-spid-riattivare-truffa-arriva-fino-conto-bancario/",
+      "titolo": "Raccolta dati: confermata sanzione di 25 milioni per Meta",
+      "descrizione": "Meta ha rinunciato all'azione legale contro la sanzione di 25 milioni di euro inflitta dal Garante della privacy per la raccolta illecita dei dati. The post Raccolta dati: confermata sanzione di 25 milioni per Meta appea",
+      "link": "https://www.punto-informatico.it/raccolta-dati-confermata-sanzione-25-milioni-meta/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-29T15:28:51+00:00"
+      "data": "2026-12-30T18:32:00+00:00"
     },
     {
-      "titolo": "Gli hacker hanno rubato a Google il codice di due versioni di Gemini",
-      "descrizione": "Un hacker ha sottratto copie del codice di due modelli di intelligenza artificiale reaizzati da Google, Gemini 4 Hydrogen e Gemini 4 Carbon. Si tratta di uno dei primi casi...",
-      "link": "https://www.ilsole24ore.com/art/gli-hacker-hanno-rubato-google-codice-due-versioni-gemini-AJs1JyzC",
+      "titolo": "Early Moore Threads S180 RT performance falls short of its paper potential — new Chinese flagship card trades blows with the RTX 5060 in ray-traced 3DMark Speed Way test",
+      "descrizione": "Moore Threads' brand-new S180 GPU trades blows with the RTX 5080 on paper, but an early performance result from the ray-traced 3DMark Speed Way benchmark puts its RT performance closer to that of the entry-level RTX 5060",
+      "link": "https://www.tomshardware.com/pc-components/gpus/early-moore-threads-s180-rt-performance-falls-short-of-its-paper-potential-new-chinese-flagship-card-trades-blows-with-the-rtx-5060-in-ray-traced-3dmark-speed-way-test",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-30T18:15:00+00:00"
+    },
+    {
+      "titolo": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "descrizione": "The intersection of chip smuggling and legitimate businesses highlight the complexity that U.S. export controls face.",
+      "link": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-30T17:45:00+00:00"
+    },
+    {
+      "titolo": "TV Samsung, una modalità AI attenua i suoni per chi è ipersensibile",
+      "descrizione": "Samsung ha sviluppato Sensory-Friendly Mode, una funzione AI che riconosce e attenua selettivamente i suoni potenzialmente fastidiosi.",
+      "link": "https://www.hdblog.it/tv/articoli/n681459/samsung-tv-sensory-friendly-mode-autismo-ai/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T17:15:00+00:00"
+    },
+    {
+      "titolo": "Australian engineer takes 451 MPH drone speed world record with 3D-printed, bullet-shaped quadcopter — acclaimed drone pilot teamed up with Bambu Lab to secure the printers and funding needed to realize his winning desig",
+      "descrizione": "3D printer maker Bambu Lab is crowing about its successful Let’s Make It Fund drone race. Aerospace engineer Ben Biggs won the event with his Blackbird drone achieving a top speed of 727.4 km/h (451 mph) in a two-way ave",
+      "link": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-30T17:09:48+00:00"
+    },
+    {
+      "titolo": "Stellantis rivoluziona l'abitacolo: il cruscotto lo personalizzi tu",
+      "descrizione": "Un brevetto USA svela l'idea di Stellantis: un binario alimentato lungo la plancia per agganciare e spostare smartphone, comandi, bocchette e portaoggetti senza cavi",
+      "link": "https://www.hdmotori.it/stellantis-brevetto-binario-elettrico-cruscotto/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T17:00:10+00:00"
+    },
+    {
+      "titolo": "Gemini, in arrivo l’invio di file ai dispositivi vicini con Quick Share",
+      "descrizione": "Gemini potrebbe trovare i documenti e inviarli ai dispositivi vicini via Quick Share.",
+      "link": "https://www.hdblog.it/google/articoli/n681584/gemini-quick-share-invio-file/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T16:55:00+00:00"
+    },
+    {
+      "titolo": "Kawasaki: per il CEO i robot umanoidi non servono nelle catene di montaggio",
+      "descrizione": "Secondo il CEO di Kawasaki, per i compiti ripetitivi delle fabbriche sono più adatti i robot specializzati.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681592/kawasaki-ceo-robot-umanoidi-fabbriche-robot-specializzati/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T16:15:00+00:00"
+    },
+    {
+      "titolo": "Ford Fiesta elettrica si farà: anche in versione ST da 215 CV?",
+      "descrizione": "Ford rilancia in Europa dopo il crollo delle vendite: addio a Explorer e Capri nel 2028, arrivano le nuove elettriche su base Renault 5, il WRC e una possibile ST",
+      "link": "https://www.hdmotori.it/ford-fiesta-elettrica-piattaforma-renault-5-versione-st/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T16:00:58+00:00"
+    },
+    {
+      "titolo": "Killzone 3 arriva su PC con un porting non ufficiale: 4K e 120 fps",
+      "descrizione": "K3XPC permette di eseguire Killzone 3 nativamente su PC con Vulkan, supporto 4K, 120 fps e HDR.",
+      "link": "https://www.hdblog.it/sony/articoli/n681594/killzone-3-pc-porting-nativo-k3xpc-4k-120fps/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T15:50:00+00:00"
+    },
+    {
+      "titolo": "Handheld enthusiast taps the NPU for frame generation on the ROG Xbox Ally X — Ally FrameGen reduces FPS losses and input lag compared to GPU-based frame generation on Ryzen AI Z2 Extreme",
+      "descrizione": "An enthusiast wanted more FPS without cranking up the power on their ROG Xbox Ally X, so they let the underutilized NPU handle frame generation.",
+      "link": "https://www.tomshardware.com/video-games/handheld-gaming/handheld-enthusiast-taps-the-npu-for-frame-generation-on-the-rog-xbox-ally-x-ally-framegen-reduces-fps-losses-and-input-lag-compared-to-gpu-based-frame-generation-on-ryzen-ai-z2-extreme",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-30T15:45:11+00:00"
+    },
+    {
+      "titolo": "L’India ordina alle banche di hackerarsi prima che lo faccia l’AI",
+      "descrizione": "La Reserve Bank of India, la banca centrale indiana, ha ordinato agli istituti di credito di simulare cyberattacchi contro se stessi. La circolare è partita la settimana scorsa e doveva restare riservata. Ma qualcuno ha",
+      "link": "https://www.punto-informatico.it/india-ordina-banche-hackerarsi-prima-ai/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-30T15:30:26+00:00"
+    },
+    {
+      "titolo": "Hostinger taglia i prezzi fino all’85%: creare sito, e-commerce e prenotazioni con AI parte da 1,99 euro al mese",
+      "descrizione": "Sito web, dominio gratis e agente AI per automatizzare il lavoro. The post Hostinger taglia i prezzi fino all’85%: creare sito, e-commerce e prenotazioni con AI parte da 1,99 euro al mese appeared first on Punto Informat",
+      "link": "https://www.punto-informatico.it/hostinger-taglia-i-prezzi-fino-all85-creare-sito-e-commerce-e-prenotazioni-con-ai-parte-da-199-euro-al-mese/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-30T15:01:06+00:00"
+    },
+    {
+      "titolo": "Linux: deepin 27 in download con il ritorno della Fashion Mode",
+      "descrizione": "deepin 27 è la nuova versione della distro Linux basata su Debian con assistente AI, interfaccia migliorata e diverse ottimizzazioni. The post Linux: deepin 27 in download con il ritorno della Fashion Mode appeared first",
+      "link": "https://www.punto-informatico.it/linux-deepin-27-download-ritorno-fashion-mode/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-30T14:49:32+00:00"
+    },
+    {
+      "titolo": "Playstation, come sono cambiate le regole della privacy e sull’uso dell’Ai?",
+      "descrizione": "Anche chi ha comprato una PlayStation soltanto per giocare, magari l’ha regalata ai propri figli, potrebbe contribuire con i suoi dati allo sviluppo dell’intelligenza artificiale. Senza avere mai utilizzato un...",
+      "link": "https://www.ilsole24ore.com/art/playstation-come-sono-cambiate-regole-privacy-e-sull-uso-dell-ai-AJb3Lp0C",
       "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-29T15:27:37+00:00"
+      "data": "2026-12-30T14:33:59+00:00"
     },
     {
-      "titolo": "Samsung al CES 2027: pompe di calore ad altissima efficienza, AI e nuove soluzioni HVAC",
-      "descrizione": "Tecnologia e risparmio energetico: ecco le nuove proposte Samsung al CES di Las Vegas.",
-      "link": "https://www.hdblog.it/samsung/articoli/n681567/samsung-hvac-novita-ces-2027-ehs-quint/",
+      "titolo": "Android e crittografia post-quantistica: cosa cambia da gennaio 2027",
+      "descrizione": "Google porta la crittografia post-quantistica su Android 12 e successivi da gennaio 2027. Ecco cos'è, come funziona e perché serve. The post Android e crittografia post-quantistica: cosa cambia da gennaio 2027 appeared f",
+      "link": "https://www.punto-informatico.it/android-crittografia-post-quantistica-cosa-cambia-gennaio-2027/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-30T14:10:48+00:00"
+    },
+    {
+      "titolo": "Sam Altman si costruisce un bunker, perché?",
+      "descrizione": "Sam Altman sta ristrutturando la sua villa da 15,7 milioni di dollari come un rifugio autosufficiente. Ecco cosa sappiamo. The post Sam Altman si costruisce un bunker, perché? appeared first on Punto Informatico .",
+      "link": "https://www.punto-informatico.it/sam-altman-si-costruisce-un-bunker-perche/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-30T13:53:35+00:00"
+    },
+    {
+      "titolo": "Problemi con Poste il 30 dicembre: tutti gli aggiornamenti (risolto)",
+      "descrizione": "Nel pomeriggio di oggi, mercoledì 30 dicembre 2026, in molti stanno segnalando problemi con i servizi di Poste Italiane e Postepay. The post Problemi con Poste il 30 dicembre: tutti gli aggiornamenti (risolto) appeared f",
+      "link": "https://www.punto-informatico.it/problemi-poste-postepay-30122026/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-30T13:49:36+00:00"
+    },
+    {
+      "titolo": "Catch è l'app per chiamare ed essere chiamati senza paura di disturbare",
+      "descrizione": "\"Disturbo?\": una domanda che Catch vuole eliminare.",
+      "link": "https://www.hdblog.it/android/articoli/n681654/catch-app-telefonate-disponibilita-chiamate-beta/",
       "fonte": "HDblog.it",
-      "data": "2026-12-29T15:20:00+00:00"
+      "data": "2026-12-30T13:20:00+00:00"
     },
     {
-      "titolo": "Kioxia Exceria G3 4TB SSD review: PCIe 5.0 Speed, QLC Limits",
-      "descrizione": "Kioxia’s Exceria G3 brings PCIe 5.0 speeds to the value end of the market and our ample 4TB sample proved capable in bursty, everyday use, but the drive has the usual QLC caveats and lackluster performance in some areas.",
-      "link": "https://www.tomshardware.com/pc-components/ssds/kioxia-exceria-g3-4tb-ssd-review",
+      "titolo": "HMD G55 Pro ufficiale: è lo smartphone con la batteria più grande del brand",
+      "descrizione": "La sua versione standard era stata avvistata di recente da Evan Blass.",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681648/hmd-g55-pro-caratteristiche-prezzo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T13:10:00+00:00"
+    },
+    {
+      "titolo": "Come guidare in inverno: affrontare il freddo in tutta sicurezza",
+      "descrizione": "Dagli pneumatici alle catene, passando per visibilità e stile di guida: tutti i consigli per affrontare freddo, neve e ghiaccio senza rischi",
+      "link": "https://www.hdmotori.it/focus/curiosita/guidare-inverno-regole-sicurezza/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T13:00:56+00:00"
+    },
+    {
+      "titolo": "Free tool gives Nvidia RTX 20-series and 16-series cards the Resizable BAR support Nvidia never did — RTX 2070 owner reports 17% higher FPS in Dead Space remake after driver tweaks",
+      "descrizione": "Scorpion’s Rebar enables Resizable BAR on Nvidia GeForce RTX 20- and GTX 16-series graphics cards from a USB stick, with no BIOS flash required.",
+      "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-gives-nvidia-rtx-20-series-and-16-series-cards-the-resizable-bar-support-nvidia-never-did-rtx-2070-owner-reports-17-percent-higher-fps-in-dead-space-remake-after-driver-tweaks",
       "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-29T15:03:14+00:00"
+      "data": "2026-12-30T13:00:00+00:00"
     },
     {
-      "titolo": "Samsung Galaxy Buds3 e 4 Pro diventano apparecchi acustici: al via il rilascio",
-      "descrizione": "Samsung introduce sui Galaxy Buds3 Pro e Buds4 Pro il test dell'udito e la funzione apparecchio acustico. Si parte dagli Stati Uniti.",
-      "link": "https://www.hdblog.it/indossabili/articoli/n681560/samsung-galaxy-buds3-4-pro-apparecchi-acustici/",
+      "titolo": "Lo smartphone \"wide\" di Honor sarà così: filtrano design, fotocamere e batteria",
+      "descrizione": "Specifiche di fascia alta. Anzi, \"larga\".",
+      "link": "https://www.hdblog.it/smartphone/articoli/n681651/honor-800-wide-200-mp-batteria-leak-design/",
       "fonte": "HDblog.it",
-      "data": "2026-12-29T14:45:00+00:00"
+      "data": "2026-12-30T12:50:00+00:00"
     },
     {
-      "titolo": "Claude Desktop, il controllo occulto sui pc riapre la partita su privacy e Gdpr",
-      "descrizione": "Scoperto il codice “Umber Finch” per scovare gli account falsi: era in grado di leggere fino a 136 parametri di sistema. La società ferma il test e promette la cancellazione dei dati",
-      "link": "https://www.ilsole24ore.com/art/claude-desktop-controllo-occulto-pc-riapre-partita-privacy-e-gdpr-AJgzHozC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-29T14:37:40+00:00"
-    },
-    {
-      "titolo": "Voleva vedere la partita, gli rubano 13.400 dal conto Postepay",
-      "descrizione": "Una falsa pagina per vedere il calcio in streaming gli ha sottratto migliaia di euro dal conto Postepay: la truffa è partita da Facebook. The post Voleva vedere la partita, gli rubano 13.400 dal conto Postepay appeared f",
-      "link": "https://www.punto-informatico.it/voleva-vedere-partita-rubano-13400-conto-postepay/",
+      "titolo": "Farmaci sviluppati con l’AI, pochi superano gli studi clinici",
+      "descrizione": "Solo il 19,5% dei farmaci sviluppati con l'AI supera la fase 2 degli studi clinici, ma anche l'industria tradizionale fatica. The post Farmaci sviluppati con l’AI, pochi superano gli studi clinici appeared first on Punto",
+      "link": "https://www.punto-informatico.it/farmaci-sviluppati-ai-pochi-superano-studi-clinici/",
       "fonte": "Punto Informatico",
-      "data": "2026-12-29T14:33:25+00:00"
-    },
-    {
-      "titolo": "Fujifilm X-T6 e XF 50-140mm F2.8 II provati: pixel AF bianchi e X-Processor 6 bastano?",
-      "descrizione": "La migliore degli XT degli ultimi anni?",
-      "link": "https://www.hdblog.it/fotografia/recensioni/n680894/recensione-fujifilm-x-t6-prova-xf-50-140mm-f28-ii/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T14:31:00+00:00"
-    },
-    {
-      "titolo": "GM brevetta il volante personalizzabile: si potranno cambiare pulsanti e impugnature",
-      "descrizione": "General Motors studia un volante con pulsanti, joystick e impugnature intercambiabili. I comandi potranno essere trasferiti anche sulla plancia",
-      "link": "https://www.hdmotori.it/gm-brevetta-volante-personalizzabile/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T14:30:26+00:00"
-    },
-    {
-      "titolo": "NORA, il robot umanoide cinese che vuole diventare una star",
-      "descrizione": "NORA è il robot umanoide di AgiBot pensato per spettacoli, parchi a tema e negozi. Canta, suona il piano e balla oltre trenta stili. The post NORA, il robot umanoide cinese che vuole diventare una star appeared first on",
-      "link": "https://www.punto-informatico.it/nora-robot-umanoide-cinese-vuole-diventare-star/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T14:29:10+00:00"
-    },
-    {
-      "titolo": "Google AI Pro, abbonamenti annullati senza preavviso: segnalazioni anche in Italia",
-      "descrizione": "Diversi abbonati a Google AI Pro segnalano cancellazioni e rimborsi mai richiesti. Coinvolti anche utenti italiani, ancora ignote le cause.",
-      "link": "https://www.hdblog.it/google/articoli/n681556/google-ai-pro-abbonamenti-annullati-italia/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T14:10:00+00:00"
-    },
-    {
-      "titolo": "Quali novità ci aspettano nel 2027: tutti i nuovi modelli in arrivo",
-      "descrizione": "Alfa Romeo, Fiat, Volkswagen, BMW e tanti marchi cinesi preparano nuovi modelli: ecco tutte le auto in arrivo nel corso del 2027",
-      "link": "https://www.hdmotori.it/nuove-auto-2027-modelli/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T14:00:46+00:00"
-    },
-    {
-      "titolo": "Crea un gioco di rally con Claude Opus 5.6 in meno di 24 ore",
-      "descrizione": "Uno youtuber ha chiesto a Claude Opus 5.6 un gioco di rally realistico e, in meno di 24 ore, ha ottenuto Scandinavian Flick, The post Crea un gioco di rally con Claude Opus 5.6 in meno di 24 ore appeared first on Punto I",
-      "link": "https://www.punto-informatico.it/crea-gioco-rally-claude-opus-5-6-meno-24-ore/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T13:45:39+00:00"
-    },
-    {
-      "titolo": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
-      "descrizione": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
-      "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "titolo": "FaceStealer: tool AI e ingegneria sociale per rubare criptovalute",
-      "descrizione": "I cybercriminali nordcoreani usano vari tool AI delle aziende statunitensi e l'ingegneria sociale per rubare credenziali, criptovalute e dati sensibili. The post FaceStealer: tool AI e ingegneria sociale per rubare cript",
-      "link": "https://www.punto-informatico.it/facestealer-tool-ai-ingegneria-sociale-rubare-criptovalute/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T12:27:10+00:00"
-    },
-    {
-      "titolo": "Spotify, arrivano SMS e app per il login anche per gli ascoltatori",
-      "descrizione": "Spotify sta estendendo agli ascoltatori la verifica in due passaggi con app di autenticazione e SMS, finora riservata agli artisti. Cosa cambia. The post Spotify, arrivano SMS e app per il login anche per gli ascoltatori",
-      "link": "https://www.punto-informatico.it/spotify-sms-app-login-anche-ascoltatori/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T11:53:52+00:00"
-    },
-    {
-      "titolo": "CXMT non è più nella blacklist del Pentagono: assist per Apple?",
-      "descrizione": "CXMT, quarto produttore mondiale di memorie, non è più nella blacklist del Pentagono, quindi Apple potrebbe acquistare i chip cinesi senza rischi. The post CXMT non è più nella blacklist del Pentagono: assist per Apple?",
-      "link": "https://www.punto-informatico.it/cxmt-blacklist-pentagono-assist-apple/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T11:29:51+00:00"
-    },
-    {
-      "titolo": "Get Ready for AI in Your Brain",
-      "descrizione": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.",
-      "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "fonte": "WIRED",
-      "data": "2026-12-29T11:00:00+00:00"
+      "data": "2026-12-30T12:06:16+00:00"
     }
   ]
 }

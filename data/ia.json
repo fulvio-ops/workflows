@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-30T06:36:45.943782+00:00",
+  "last_updated": "2026-12-30T19:37:25.921528+00:00",
   "items": [
     {
-      "titolo": "Big Tech offers up to $295,000 a year salaries for community managers to win over residents near data centers",
-      "descrizione": "Anthropic, OpenAI, and other tech companies are spending hundreds of thousands of dollars on people who will help make their data centers more acceptable to surrounding communities.",
-      "link": "https://www.tomshardware.com/tech-industry/data-centers/big-tech-offers-up-to-usd295-000-a-year-salaries-for-community-managers-to-win-over-residents-near-data-centers-anthropic-openai-and-meta-ramp-up-local-outreach-amid-over-500-bans-and-moratoriums",
-      "fonte": "Latest from Tom's Hardware",
-      "data": "2026-12-29T14:15:49+00:00",
+      "titolo": "Marlin-4B, l’AI locale da 2,6 GB che genera 115 token al secondo",
+      "descrizione": "SimeronAI pubblica Marlin-4B, un modello AI compatto basato su Qwen3.5 e ottimizzato per la rapidità.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681599/marlin-4b-ai-locale-2-6-gb-115-token-secondo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T16:35:00+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,11 +18,11 @@
       "modello": "copilot"
     },
     {
-      "titolo": "Google conferma furto del codice di due modelli Gemini",
-      "descrizione": "Google ha confermato il furto del codice di Gemini 4 Hydrogen e Gemini 4 Carbon durante un'intrusione all'ambiente di test avvenuta il 24 e 25 dicembre. The post Google conferma furto del codice di due modelli Gemini app",
-      "link": "https://www.punto-informatico.it/google-conferma-furto-codice-due-modelli-gemini/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T16:32:23+00:00",
+      "titolo": "Gemini, in arrivo l’invio di file ai dispositivi vicini con Quick Share",
+      "descrizione": "Gemini potrebbe trovare i documenti e inviarli ai dispositivi vicini via Quick Share.",
+      "link": "https://www.hdblog.it/google/articoli/n681584/gemini-quick-share-invio-file/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T16:55:00+00:00",
       "modello": "gemini"
     },
     {
@@ -32,6 +32,14 @@
       "fonte": "Il Sole 24 ORE - Tecnologia",
       "data": "2026-12-29T14:37:40+00:00",
       "modello": "claude"
+    },
+    {
+      "titolo": "Marlin-4B, l’AI locale da 2,6 GB che genera 115 token al secondo",
+      "descrizione": "SimeronAI pubblica Marlin-4B, un modello AI compatto basato su Qwen3.5 e ottimizzato per la rapidità.",
+      "link": "https://www.hdblog.it/tecnologia/articoli/n681599/marlin-4b-ai-locale-2-6-gb-115-token-secondo/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T16:35:00+00:00",
+      "modello": "altri"
     }
   ]
 }
