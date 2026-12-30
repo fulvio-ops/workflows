@@ -1,6 +1,27 @@
 {
-  "last_updated": "2026-12-29T20:00:43.241761+00:00",
+  "last_updated": "2026-12-30T06:36:42.259635+00:00",
   "items": [
+    {
+      "titolo": "Samsung al CES 2027 con 15 startup: robotica, AI e un esoscheletro",
+      "descrizione": "Samsung porterà 15 startup al CES 2027: tra i progetti un dispositivo robotico per il ginocchio e nuovi strumenti basati sull’AI.",
+      "link": "https://www.hdblog.it/samsung/articoli/n681534/samsung-ces-2027-startup-c-lab-robotica-esoscheletro/",
+      "fonte": "HDblog.it",
+      "data": "2026-12-30T05:35:00+00:00"
+    },
+    {
+      "titolo": "ZDNET will help judge the official Best of CES 2027 awards – here’s how to enter",
+      "descrizione": "ZDNET is joining CNET, PCMag, Mashable, and Lifehacker to recognize the most innovative tech at CES 2027. Nominations are now open.",
+      "link": "https://www.zdnet.com/tech/official-best-of-ces-2027-awards-how-to-submit/",
+      "fonte": "news – ZDNET",
+      "data": "2026-12-29T21:01:49+00:00"
+    },
+    {
+      "titolo": "Elon Musk denies that SpaceXSI gets discounts from Nvidia on AI hardware — ‘We’re paying the same price as everyone else’, says CEO, but doesn't address other possible perks",
+      "descrizione": "SpaceXSI CEO Elon Musk has denied that his company receives discounts from Nvidia on the company's AI GPUs, although he didn't address whether the company is getting other forms of preferential treatment.",
+      "link": "https://www.tomshardware.com/tech-industry/data-centers/elon-musk-denies-that-spacexsi-gets-discounts-from-nvidia-on-ai-hardware-were-paying-the-same-price-as-everyone-else-says-ceo-but-doesnt-address-other-possible-perks",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-29T20:49:42+00:00"
+    },
     {
       "titolo": "Samsung Display ed Everysight insieme per i display degli occhiali AR",
       "descrizione": "Samsung Display ed Everysight proveranno la nuova tecnologia sui Maverick AI. Il prototipo è atteso nella prima metà del 2027.",
@@ -114,13 +135,6 @@
       "data": "2026-12-29T13:45:39+00:00"
     },
     {
-      "titolo": "Rivian R2 mette la divisa: da SUV d'avventura a volante della polizia",
-      "descrizione": "L'allestitore californiano HedFleet trasforma la Rivian R2 in volante da pattuglia con dotazione tattica su misura. Dai documenti di Greenfield spunta anche il prezzo",
-      "link": "https://www.hdmotori.it/rivian-r2pd-adventure-patrol-auto-polizia-prezzo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-29T13:30:17+00:00"
-    },
-    {
       "titolo": "Free tool unlocks disabled CUDA cores on RTX 40-series GPUs without a VBIOS flash",
       "descrizione": "Modders are enabling disabled CUDA cores on Nvidia GeForce RTX 40-series GPUs with the free nv-uefi-unlocker tool.",
       "link": "https://www.tomshardware.com/pc-components/gpus/free-tool-unlocks-disabled-cuda-cores-on-rtx-40-series-gpus-without-a-vbios-flash-rtx-4080-hits-rtx-4080-super-core-count-while-rtx-4050-laptop-gains-20-percent-more-cores",
@@ -154,20 +168,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
       "fonte": "WIRED",
       "data": "2026-12-29T11:00:00+00:00"
-    },
-    {
-      "titolo": "La Corea del Nord si finanzia rubando criptovalute",
-      "descrizione": "La Corea del Nord avrebbe sottratto criptovalute per oltre 6,5 miliardi di euro nel 2026, anche grazie a strumenti basati sull'AI. The post La Corea del Nord si finanzia rubando criptovalute appeared first on Punto Infor",
-      "link": "https://www.punto-informatico.it/fintech/criptovalute/corea-nord-finanzia-rubando-criptovalute/",
-      "fonte": "Punto Informatico",
-      "data": "2026-12-29T10:55:04+00:00"
-    },
-    {
-      "titolo": "AT&T Review: Reliable Service, No Frills",
-      "descrizione": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
-      "link": "https://www.wired.com/review/att-wireless/",
-      "fonte": "WIRED",
-      "data": "2026-12-29T10:30:00+00:00"
     }
   ]
 }
