@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-31T06:30:58.702335+00:00",
+  "last_updated": "2026-12-31T19:54:15.688160+00:00",
   "items": [
     {
-      "titolo": "Marlin-4B, l’AI locale da 2,6 GB che genera 115 token al secondo",
-      "descrizione": "SimeronAI pubblica Marlin-4B, un modello AI compatto basato su Qwen3.5 e ottimizzato per la rapidità.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n681599/marlin-4b-ai-locale-2-6-gb-115-token-secondo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-30T16:35:00+00:00",
+      "titolo": "Il 2027 che ci aspetta: con l’AI, stiamo cambiando anche noi",
+      "descrizione": "Ci aspetta un 2027 dominato dall'intelligenza artificiale e dalle implicazioni che porta con sé il rapido sviluppo di questa tecnologia. The post Il 2027 che ci aspetta: con l’AI, stiamo cambiando anche noi appeared firs",
+      "link": "https://www.punto-informatico.it/il-2027-che-ci-aspetta-con-lai-stiamo-cambiando-anche-noi/",
+      "fonte": "Punto Informatico",
+      "data": "2026-12-31T14:58:31+00:00",
       "modello": "chatgpt"
     },
     {
@@ -18,28 +18,20 @@
       "modello": "copilot"
     },
     {
-      "titolo": "Gemini, in arrivo l’invio di file ai dispositivi vicini con Quick Share",
-      "descrizione": "Gemini potrebbe trovare i documenti e inviarli ai dispositivi vicini via Quick Share.",
-      "link": "https://www.hdblog.it/google/articoli/n681584/gemini-quick-share-invio-file/",
+      "titolo": "Anthropic nel mirino degli hacker: sventati attacchi simili a quello contro Google Gemini",
+      "descrizione": "A svelarlo è il CEO Dario Amodei: ecco cos'è successo.",
+      "link": "https://www.hdblog.it/google/articoli/n681767/anthropic-attacchi-hacker-bloccati-furto-codice/",
       "fonte": "HDblog.it",
-      "data": "2026-12-30T16:55:00+00:00",
+      "data": "2026-12-31T17:10:00+00:00",
       "modello": "gemini"
     },
     {
-      "titolo": "Claude Desktop, il controllo occulto sui pc riapre la partita su privacy e Gdpr",
-      "descrizione": "Scoperto il codice “Umber Finch” per scovare gli account falsi: era in grado di leggere fino a 136 parametri di sistema. La società ferma il test e promette la cancellazione dei dati",
-      "link": "https://www.ilsole24ore.com/art/claude-desktop-controllo-occulto-pc-riapre-partita-privacy-e-gdpr-AJgzHozC",
-      "fonte": "Il Sole 24 ORE - Tecnologia",
-      "data": "2026-12-29T14:37:40+00:00",
+      "titolo": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware — proposed classes cover Free, Pro, Max, and Ultra accounts checked between December 15 and 27",
+      "descrizione": "Two Claude subscribers filed a proposed class action against Anthropic on December 30 in the Northern District of California, alleging that the company used Claude Desktop updates to secretly install Umber Finch, a hidde",
+      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "fonte": "Latest from Tom's Hardware",
+      "data": "2026-12-31T17:32:23+00:00",
       "modello": "claude"
-    },
-    {
-      "titolo": "Marlin-4B, l’AI locale da 2,6 GB che genera 115 token al secondo",
-      "descrizione": "SimeronAI pubblica Marlin-4B, un modello AI compatto basato su Qwen3.5 e ottimizzato per la rapidità.",
-      "link": "https://www.hdblog.it/tecnologia/articoli/n681599/marlin-4b-ai-locale-2-6-gb-115-token-secondo/",
-      "fonte": "HDblog.it",
-      "data": "2026-12-30T16:35:00+00:00",
-      "modello": "altri"
     }
   ]
 }
